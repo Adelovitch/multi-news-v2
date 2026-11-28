@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-11-28T12:16:20.638970+00:00",
+  "updated_at": "2026-11-28T20:16:40.853910+00:00",
   "press_updated_at": "2026-11-28T12:16:20.638970+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Rocket Lab abrirá un complejo de lanzamiento en Alaska",
+      "url": "http://www.microsiervos.com/archivo/espacio/rocket-lab-complejo-lanzamiento-alaska.html",
+      "description": "Rocket Lab, cuyo cohete Electrón acaba de alcanzar –y ya superar– los cien lanzamientos ha anunciado que  está trabajando para abrir un complejo de lanzamiento en Alaska.\n\nEsto la dotará de seis plataformas repartidas en cuatro complejos de lanzamiento:\n\n\nLC 1: Nueva Zelanda, con  2 plataformas para lanzamientos del El",
+      "date": "2026-11-28T17:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Ariane Group y Bic sacan una colección de bolígrafos de cuatro colores basados en los Ariane 4, 5 y 6",
+      "url": "http://www.microsiervos.com/archivo/espacio/boligrafos-bic-cuatro-colores-cohetes-ariane-4-5-6.html",
+      "description": "Ariane Group (la de los cohetes) y Bic (la de los bolis) han anunciado esta semana una colaboración mediante la que han sacado al mercado una colección de tres bolígrafos de esos de cuatro colores de toda la vida que incorporan diseños basados en los cohetes Ariane 4, 5 y 6.\n\nPor lo visto la colección ya está a la vent",
+      "date": "2026-11-28T13:30:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/BolisBicAriane.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "Frases"
+      ],
+      "title": "Singulari-ya",
+      "url": "http://www.microsiervos.com/archivo/frases-citas/singulari-ya.html",
+      "description": "El momento actual —esta última semana— se parece mucho a cómo siempre me habría imaginado que sería el comienzo de la singularidad de la IA, tanto en su aspecto como en la sensación que transmitiría.– Scott Aaronson, informático teórico en teoría de la complejidady computación cuántica. 26 de noviembre de 2026(vía Ingr",
+      "date": "2026-11-28T12:55:36+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "Juegos y Diversión"
+      ],
+      "title": "King −Man: un juego de palabras en el que las matemáticas también cuentan",
+      "url": "http://www.microsiervos.com/archivo/juegos-y-diversion/king-man-juego-matematico-palabras.html",
+      "description": "La idea de King −Man me ha parecido de lo más ingeniosa y el juego tampoco es demasiado difícil. Básicamente muestra unas palabras con las que hay que operar matemáticamente: un Rey al que se resta Hombre y se suma +Mujer sería Reina. El número de términos varía y las temáticas pueden ser de lo más variadas.\n\nEste jueg",
+      "date": "2026-11-28T12:29:57+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/king-man.webp",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "Agência Lusa",
@@ -1781,6 +1841,21 @@
       "language": "fr",
       "image": "https://www.radiofrance.fr/pikapi/images/70430c1b-40cf-486d-9061-4ad864bb26b5/720x405?webp=false",
       "kind": "radio"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Ciencia"
+      ],
+      "title": "A pesar de lo que digan Venkatesa Chandrasekaran y GPT-6 Astra parece que la teoría de la gravedad de Einstein y la mecánica cuántica siguen sin hablarse",
+      "url": "http://www.microsiervos.com/archivo/ciencia/chandrasekaran-gpt-gravedad-einstein-mecanica-cuantica-no-solucionadas.html",
+      "description": "Vivimos en una época en la que parece que día sí y día también alguien encuentra la solución a un problemón científico con la ayuda de la IA. Esta semana, sin ir más lejos, lo petó An algebraic quantization of gravity from the null cone, un paper del físico Venkatesa Chandrasekaran que dice que con la ayuda de GPT-6 As",
+      "date": "2026-11-28T11:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/PaperChandrasekaran.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -13055,21 +13130,6 @@
       "kind": "magazine"
     },
     {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "El Ariane 6 vuelve a volar para colocar en órbita 36 satélites de la constelación Leo de Amazon de acceso a Internet",
-      "url": "http://www.microsiervos.com/archivo/espacio/ariane-6-vuelve-volar-36-satelites-leo-amazon.html",
-      "description": "No es que estuviera oficialmente fuera de servicio pero el Ariane 6 volvía hoy al vuelo tras una pequeña pausa para poner en órbita 36 satélites de la constelación Leo de acceso a Internet de Amazon.\n\nEra el décimo lanzamiento de la carrera del Ariane 6, en este caso en la configuración con cuatro propulsores laterales",
-      "date": "2026-11-24T18:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/DespliegueSatelitesLeoAriane6.webp",
-      "kind": "magazine"
-    },
-    {
       "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppnzlx.mp3",
       "author": "",
       "categories": [],
@@ -13095,21 +13155,6 @@
       "source": "La Chronique Spatiale",
       "language": "fr",
       "image": "https://lachroniquespatiale.com/wp-content/uploads/2026/11/Decollage-300x186.png",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Economía"
-      ],
-      "title": "La moneda del billón de dólares, un truco legal para salvar la economía estadounidense si fuera necesario",
-      "url": "http://www.microsiervos.com/archivo/economia/moneda-billon-dolares-truco-legal.html",
-      "description": "Escuchando uno de esos podcasts cuyo nombre soy incapaz de recordar porque hace ya tiempo, me encontré con el curioso concepto/hackeo legal de la moneda del billón* de dólares. Es algo que se popularizó en 2011 con motivo de una absurda paradoja de la política estadounidense: el Congreso puede aprobar unos gastos, pero",
-      "date": "2026-11-24T16:23:53+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/1T-dollar.webp",
       "kind": "magazine"
     },
     {
@@ -13209,21 +13254,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "La cápsula de carga Progress MS-36 viaja Rumbo a la Estación Espacial Internacional aunque no podrá ser descargada a través del módulo Zvezda",
-      "url": "http://www.microsiervos.com/archivo/espacio/lanzada-capsula-carga-progress-ms-36.html",
-      "description": "Un cohete Soyuz-2.1b lanzó esta mañana la cápsula de carga Progress MS-36 (Progress 97 para la NASA) rumbo a la Estación Espacial Internacional (EEI). Lleva a bordo 2,8 toneladas de carga. Su llegada está prevista para el jueves poco después del mediodía.\n\nSu carga incluye 327 kilogramos de materiales y consumibles par",
-      "date": "2026-11-24T15:30:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/Teledroid.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Karin Schlott",
       "categories": [
         "DNA",
@@ -13299,21 +13329,6 @@
       "source": "Genbeta",
       "language": "es",
       "image": "https://i.blogs.es/2eeb53/gatos/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Inteligencia artificial"
-      ],
-      "title": "LibreAGI, el arca de Noé de los modelos de inteligencia artificial",
-      "url": "http://www.microsiervos.com/archivo/ia/libreagi-llm-modelos-ia.html",
-      "description": "La gente de LibreAGI ha tenido la feliz idea de crear un archivo de modelos de inteligencia artificial utilizando BitTorrent. Es un tracker privado al que se accede previa solicitud, en el que los participantes quieren vivas copias de todos los modelos de pesos abiertos, especialmente aquellos que corren mayor riesgo d",
-      "date": "2026-11-24T14:00:29+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/libreagi.webp",
       "kind": "magazine"
     },
     {
@@ -14239,21 +14254,6 @@
       "source": "ScienceDaily",
       "language": "en",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Internet"
-      ],
-      "title": "Los «tubos de internet» que comenzaron como el error de un analfabeto digital y terminaron convertidos en meme",
-      "url": "http://www.microsiervos.com/archivo/internet/tubos-internet-meme.html",
-      "description": "Los únicos tubos de internet son como estos, una coloridas tuberías de entrada y salida de agua en un centro de datos de Google en The Dalles, Oregón (EE.UU.) / Foto: Datacenters.Google\n\nAl actualizar hoy las apps del móvil me apareció un clásico que YouTube lleva años repitiendo:\n\n\n\nEn YouTube no son los únicos: hay o",
-      "date": "2026-11-23T21:06:06+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/the-dalles-pipes.webp",
       "kind": "magazine"
     },
     {
@@ -16662,11 +16662,11 @@
     {
       "source": "Microsiervos",
       "kind": "magazine",
-      "ok": false,
-      "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2026-11-28T12:16:20.638970+00:00",
-      "success_at": "2026-11-27T12:42:30.923909+00:00",
-      "last_slot": "2026-11-27:magazine"
+      "ok": true,
+      "count": 15,
+      "updated_at": "2026-11-28T20:16:40.853910+00:00",
+      "success_at": "2026-11-28T20:16:40.853910+00:00",
+      "last_slot": "2026-11-28:magazine"
     },
     {
       "source": "Xataka",
@@ -16781,7 +16781,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-11-28T12:16:20.638970+00:00",
+      "updated_at": "2026-11-28T20:16:40.853910+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -16862,7 +16862,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-11-28T12:16:20.638970+00:00",
+      "updated_at": "2026-11-28T20:16:40.853910+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17029,5 +17029,5 @@
       "last_slot": "2026-11-27:magazine"
     }
   ],
-  "refreshed_sources": 47
+  "refreshed_sources": 1
 }
