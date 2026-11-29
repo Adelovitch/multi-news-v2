@@ -1,7 +1,44 @@
 {
-  "updated_at": "2026-11-29T09:20:29.394744+00:00",
+  "updated_at": "2026-11-29T17:59:09.113954+00:00",
   "press_updated_at": "2026-11-29T09:20:29.394744+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Ana Clara Caielli Barreiro",
+      "categories": [
+        "Sociedade",
+        "faculdade",
+        "Política nacional",
+        "universidade"
+      ],
+      "title": "Cotistas e não cotistas têm o mesmo engajamento acadêmico ao fim da graduação, mostra estudo",
+      "url": "https://super.abril.com.br/sociedade/cotistas-e-nao-cotistas-tem-o-mesmo-engajamento-academico-ao-fim-da-graduacao-mostra-estudo/",
+      "description": "Pesquisa foi feita com mais de 11 mil ex-alunos de 18 universidades federais do Brasil.",
+      "date": "2026-11-29T15:00:50+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_Cotistas-e-nao-cotistas-tem-mesmos-niveis-de-capital-academico-ao-fim-da-graduacao_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Carbinatto",
+      "categories": [
+        "Ciência",
+        "Animais de estimação - Cães",
+        "cães",
+        "Comportamento animal",
+        "NOVA ZELÂNDIA"
+      ],
+      "title": "A curiosa história do huntaway, o cão pastor da Nova Zelândia que late excepcionalmente alto",
+      "url": "https://super.abril.com.br/ciencia/a-curiosa-historia-do-huntaway-o-cao-pastor-da-nova-zelandia-que-late-excepcionalmente-alto/",
+      "description": "Origem envolve a expansão do Império Britânico e um desafio à preferência por cães silenciosos que guiavam as ovelhas apenas pelo olhar.",
+      "date": "2026-11-29T11:37:39+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_huntaway-pastor-da-nova-zelandia-que-late-alto_site.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "Redazione FqMagazine",
@@ -375,6 +412,25 @@
       "language": "fr",
       "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjExZmEyYzU3YmE4NjUzM2U1OTIxM2ExZTQ5MTljYzE4NDA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9349e3d579e894fa9e20fcc585635e71b77b05b966bd33b8d516d518a4e5b790",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Mundo Estranho",
+        "cérebro",
+        "Comportamento",
+        "Internet",
+        "mente"
+      ],
+      "title": "É verdade que 95% dos pensamentos que temos todo dia são negativos?",
+      "url": "https://super.abril.com.br/mundo-estranho/e-verdade-que-95-dos-pensamentos-que-temos-todo-dia-sao-negativos/",
+      "description": "Não acredite em tudo que você lê na internet",
+      "date": "2026-11-29T09:01:53+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_e-verdade-que-95-dos-pensamentos-que-temos-todo-dia-sao-negativos_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -5007,6 +5063,24 @@
     },
     {
       "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "História",
+        "beethoven",
+        "doenças",
+        "MÚSICA CLÁSSICA"
+      ],
+      "title": "O mistério por trás da saúde frágil de Beethoven, de acordo com seus fios de cabelos",
+      "url": "https://super.abril.com.br/historia/o-misterio-por-tras-da-saude-fragil-de-beethoven-de-acordo-com-seus-fios-de-cabelos/",
+      "description": "Entre dores gastrointestinais, cirrose e surdez, o compositor mais famoso de todos os tempos tinha problemas que a ciência ainda tenta entender.",
+      "date": "2026-11-28T23:00:30+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_-DNA-do-cabelo-de-Beethoven-revelou-uma-surpresa-200-anos-depois_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "franceinfo la nuit du dimanche 29 novembre 2026",
@@ -5401,6 +5475,25 @@
       "language": "fr",
       "image": "https://s.rfi.fr/media/display/31735e26-eb70-11f1-99e4-81bc2b1dcd65/w:1024/p:16x9/AP26332608194844.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Ciência",
+        "ASTROS",
+        "estrela",
+        "fusão",
+        "GALÁXIA"
+      ],
+      "title": "James Webb flagra estrela gigante “devorando” estrela vizinha",
+      "url": "https://super.abril.com.br/ciencia/james-webb-flagra-estrela-gigante-devorando-estrela-vizinha/",
+      "description": "Na galáxia de Andrômeda, uma supergigante engoliu sua estrela companheira. É primeiro registro já feito de uma fusão desse tipo.",
+      "date": "2026-11-28T21:00:15+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_James-Webb-flagra-estrela-devorando-outra-estrela_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -6512,6 +6605,25 @@
     },
     {
       "audio_url": "",
+      "author": "Bruno Carbinatto",
+      "categories": [
+        "Saúde",
+        "Alimentação saudável",
+        "alimentos",
+        "Câncer",
+        "Câncer de Mama"
+      ],
+      "title": "Substância presente na linhaça pode proteger contra diabetes e outros problemas",
+      "url": "https://super.abril.com.br/saude/substancia-presente-na-linhaca-pode-proteger-contra-diabetes-e-outros-problemas/",
+      "description": "A lignana aparece em nova pesquisa como protetora contra o diabetes tipo 2; saiba como incluir fontes dessa substância no seu cardápio.",
+      "date": "2026-11-28T17:00:57+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_Substancia-presente-na-linhaca-protege-contra-diabetes-e-outros-problemas_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "L’info du jour | 28 novembre 2026 - Soir",
@@ -7189,6 +7301,25 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/11/beaver-winter-food-storage-lead.png?quality=85",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Ciência",
+        "Aquecimento global",
+        "INPE /INSTITUTO NACIONAL DE PESQUISAS ESPACIAIS/",
+        "mudanças climáticas",
+        "raios"
+      ],
+      "title": "Quantidade de raios pode mais que dobrar até 2100 devido ao aquecimento global",
+      "url": "https://super.abril.com.br/ciencia/quantidade-de-raios-pode-mais-que-dobrar-ate-2100-devido-ao-aquecimento-global/",
+      "description": "Estudo projeta que descargas elétricas que atingem o solo podem ficar de 76% a 140% mais frequentes até o fim do século.",
+      "date": "2026-11-28T15:00:32+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_numero-raios-dobrar-2100-devido-mudancas-climaticas_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11844,23 +11975,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Sociedade",
-        "Grécia",
-        "Leite e derivados"
-      ],
-      "title": "O que tem de grego no iogurte grego?",
-      "url": "https://super.abril.com.br/coluna/oraculo/o-que-tem-de-grego-no-iogurte-grego/",
-      "description": "Na Grécia, a receita é chamada de \"straggisto\", que significa apenas “coado”.",
-      "date": "2026-11-26T15:00:32+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_493_Oraculo_Iogurte_grego.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Álvaro García M.",
       "categories": [],
       "title": "Qué Apple Watch comprar en 2026. Guía para elegir el reloj más adecuado para ti",
@@ -11898,23 +12012,6 @@
       "source": "Sciences et Avenir",
       "language": "fr",
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/26/cover-r4x3w1200-6b085928e8da8-c1df4e09d29fa47a4cdd2d1ff28abdeb6e51a48d-jpg.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Cultura",
-        "Games",
-        "Nintendo"
-      ],
-      "title": "“Pikmin 4” ganha versão com mais conteúdo para o Nintendo Switch 2",
-      "url": "https://super.abril.com.br/coluna/bruno-garattoni/pikmin-4-ganha-versao-com-mais-conteudo-para-o-nintendo-switch-2/",
-      "description": "Jogo de estratégia roda em resolução 4K, pode ser compartilhado localmente ou pela internet, traz comandos de voz e novo modo com 72 desafios; leia análise",
-      "date": "2026-11-26T14:00:44+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2023/07/SI_453_Playlist_pikmin_site-1.jpg",
       "kind": "magazine"
     },
     {
@@ -12159,44 +12256,6 @@
     },
     {
       "audio_url": "",
-      "author": "Ana Clara Caielli Barreiro",
-      "categories": [
-        "Ciência",
-        "Austrália",
-        "BIODIVERSIDADE",
-        "Biologia",
-        "CORAL"
-      ],
-      "title": "Doze espécies de corais voltaram a existir para a ciência após décadas",
-      "url": "https://super.abril.com.br/ciencia/12-especies-de-corais-voltaram-a-existir-para-a-ciencia-apos-decadas/",
-      "description": "Pesquisadores compararam exemplares de museu com corais coletados nos locais originais e revalidaram a existência de espécies que haviam sido descartadas.",
-      "date": "2026-11-26T10:00:00+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_Cientistas-ressuscitaram-12-especies-extintas-Grande-Barreira-Corais_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "asteroide",
-        "espaço",
-        "missão",
-        "NASA"
-      ],
-      "title": "Por onde anda o primeiro asteroide desviado pela Nasa, 4 anos depois",
-      "url": "https://super.abril.com.br/ciencia/por-onde-anda-o-primeiro-asteroide-desviado-pela-nasa-4-anos-depois/",
-      "description": "Imagens da sonda europeia Hera revelam cratera e centenas de detritos em Dimorphos, atingido em 2022.",
-      "date": "2026-11-26T09:00:03+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_onde-anda-asteroide-que-Nasa-desviou-4-anos-depois_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [
         "Astronomie & Physik"
@@ -12266,62 +12325,6 @@
       "source": "bild der wissenschaft",
       "language": "de",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Ana Clara Caielli Barreiro",
-      "categories": [
-        "Ciência",
-        "anfíbio",
-        "LIVRO DOS RECORDES",
-        "sapo"
-      ],
-      "title": "Existe uma rã brasileira menor que uma ervilha: conheça o menor anfíbio do mundo",
-      "url": "https://super.abril.com.br/ciencia/existe-uma-ra-brasileira-menor-que-uma-ervilha-conheca-o-menor-anfibio-do-mundo/",
-      "description": "Endêmico da Bahia, o sapinho-pulga mede a partir de 6,5 milímetros e conquistou o título no Livro dos Recordes.",
-      "date": "2026-11-25T23:00:09+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_sapo-brasileiro-menor-que-uma-ervilha-CAPA_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "China",
-        "missão",
-        "Paquistão",
-        "Viagem ao espaço"
-      ],
-      "title": "O primeiro estrangeiro em uma estação espacial da China: quem é o piloto?",
-      "url": "https://super.abril.com.br/ciencia/o-primeiro-estrangeiro-em-uma-estacao-espacial-da-china-quem-e-o-piloto/",
-      "description": "Viagem de Muhammad Zeeshan Ali é resultado de acordo firmado entre os dois países em 2025.",
-      "date": "2026-11-25T22:00:02+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_primeiro-estrangeiro-estacao-espacial-China-e-piloto-paquistanes_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Sociedade",
-        "Combustível",
-        "DIPLOMACIA",
-        "mudanças climáticas",
-        "Poluição"
-      ],
-      "title": "Por que a COP31 terminou sem acordo? Culpa (em parte) da regra do consenso",
-      "url": "https://super.abril.com.br/sociedade/por-que-a-cop31-terminou-sem-acordo-culpa-em-parte-da-regra-do-consenso/",
-      "description": "A conferência do clima de 2026 acabou sem seu principal documento político. Entenda como funciona a regra das decisões – e por que é tão difícil propor outra",
-      "date": "2026-11-25T21:00:23+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_Por-que-a-COP31-fracassou_site.jpg",
       "kind": "magazine"
     },
     {
@@ -16690,7 +16693,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-11-29T09:20:29.394744+00:00",
+      "updated_at": "2026-11-29T17:59:09.113954+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -16771,7 +16774,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-11-29T09:20:29.394744+00:00",
+      "updated_at": "2026-11-29T17:59:09.113954+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -16915,9 +16918,9 @@
       "kind": "magazine",
       "ok": true,
       "count": 50,
-      "updated_at": "2026-11-28T12:16:20.638970+00:00",
-      "success_at": "2026-11-28T12:16:20.638970+00:00",
-      "last_slot": "2026-11-28:magazine"
+      "updated_at": "2026-11-29T17:59:09.113954+00:00",
+      "success_at": "2026-11-29T17:59:09.113954+00:00",
+      "last_slot": "2026-11-29:magazine"
     },
     {
       "source": "Pplware",
@@ -16938,5 +16941,5 @@
       "last_slot": "2026-11-27:magazine"
     }
   ],
-  "refreshed_sources": 47
+  "refreshed_sources": 1
 }
