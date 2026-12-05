@@ -1,7 +1,307 @@
 {
-  "updated_at": "2026-12-04T15:49:39.827864+00:00",
-  "press_updated_at": "2026-12-04T15:49:39.827864+00:00",
+  "updated_at": "2026-12-05T03:53:16.788798+00:00",
+  "press_updated_at": "2026-12-05T03:53:16.788798+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+      "description": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says.",
+      "date": "2026-12-05T03:10:28+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+      "description": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+      "date": "2026-12-05T03:04:37+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "ICC hears testimony linking ex-Philippines president to death squads",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+      "description": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+      "date": "2026-12-05T02:27:54+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "description": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+      "date": "2026-12-05T02:14:48+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+      "description": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+      "date": "2026-12-05T01:21:19+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "description": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+      "date": "2026-12-05T00:00:00+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "description": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+      "date": "2026-12-04T23:47:16+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+      "description": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+      "date": "2026-12-04T23:45:38+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+      "description": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+      "date": "2026-12-04T23:02:12+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+      "description": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "date": "2026-12-04T21:50:58+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+      "description": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+      "date": "2026-12-04T21:35:44+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Daughter of Uzbekistan’s president elected governing party leader",
+      "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+      "description": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
+      "date": "2026-12-04T21:33:05+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+      "description": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+      "date": "2026-12-04T21:31:42+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+      "description": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "date": "2026-12-04T21:30:18+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
+      "description": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
+      "date": "2026-12-04T21:27:47+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Colombia arrests three linked to bombing attacks on media outlets",
+      "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+      "description": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
+      "date": "2026-12-04T21:12:19+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss",
+      "description": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
+      "date": "2026-12-04T21:05:05+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News Analysis"
+      ],
+      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+      "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+      "description": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
+      "date": "2026-12-04T21:04:24+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+      "description": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+      "date": "2026-12-04T21:02:42+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "As the number of billionaires rises, how are they spending their wealth?",
+      "url": "https://www.aljazeera.com/news/2026/12/4/as-the-number-of-billionaires-rises-how-are-they-spending-their-wealth?traffic_source=rss",
+      "description": "A survey of billionaires finds growing interest in stocks and less appetite for art",
+      "date": "2026-12-04T21:00:56+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
     {
       "audio_url": "",
       "author": "EL PAÍS",
@@ -8570,36 +8870,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Opinions"
-      ],
-      "title": "Israeli settlers want to rid the Holy Land of Christians",
-      "url": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
-      "description": "Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.",
-      "date": "2026-12-04T06:48:59+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Opinions"
-      ],
-      "title": "The Gambia’s Barrow seeks re-election on a broken promise",
-      "url": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
-      "description": "The president is seeking a third term under the constitution he repeatedly pledged to replace.",
-      "date": "2026-12-04T06:47:39+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Jean-Sébastien Zanchi",
       "categories": [
         "Écouteurs",
@@ -8789,21 +9059,6 @@
       "source": "RFI",
       "language": "fr",
       "image": "https://s.rfi.fr/media/display/589c9ffa-ef06-11f1-b942-bb901a9e300d/w:1024/p:16x9/Pakistan-Russie-infox-Une.png",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Quail farming becoming a lifeline for families in Gaza Strip",
-      "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-      "description": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living.",
-      "date": "2026-12-04T06:14:51+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -9122,36 +9377,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News Analysis"
-      ],
-      "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
-      "description": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
-      "date": "2026-12-04T05:24:06+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-      "description": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
-      "date": "2026-12-04T05:22:45+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "RFI",
       "categories": [
         "Europe"
@@ -9181,21 +9406,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-      "description": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
-      "date": "2026-12-04T05:12:21+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
       "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
@@ -9204,21 +9414,6 @@
       "source": "BBC World",
       "language": "en",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-      "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
-      "description": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over an exhibit.",
-      "date": "2026-12-04T05:07:15+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -9273,21 +9468,6 @@
       "source": "BBC World",
       "language": "en",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
-      "description": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
-      "date": "2026-12-04T04:36:06+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -9350,21 +9530,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "AI enables mass surveillance and profiling of the public, study warns",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
-      "description": "AI agents are eroding 'practical obscurity' that made mass surveillance impractical in the past, researchers say.",
-      "date": "2026-12-04T04:20:32+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "TV5MONDE Info",
       "categories": [],
       "title": "L'ex-candidat de l'opposition Gonzalez Urrutia de retour au Venezuela",
@@ -9392,36 +9557,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-      "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
-      "description": "Heatwave comes as Australia braces for a severe El Nino this summer, raising fears of a challenging bushfire season.",
-      "date": "2026-12-04T03:50:26+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
-      "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-      "description": "Journalist Mikhail Akinchenko, who works for sanctioned TV network Channel One, has been taken into custody by ICE.",
-      "date": "2026-12-04T03:27:17+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
       "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
@@ -9431,21 +9566,6 @@
       "language": "en",
       "image": "",
       "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
-      "description": "Venezuelan opposition leader Edmundo Gonzalez has returned home after two years in exile.",
-      "date": "2026-12-04T03:07:38+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
     },
     {
       "audio_url": "",
@@ -9476,51 +9596,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-      "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
-      "description": "Salvadoran forces help local units to capture a power facility and coastguard headquarters in a gang-controlled area.",
-      "date": "2026-12-04T02:23:24+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
-      "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
-      "description": "Brock Dahl resigns as legal adviser amid expected congressional probes into the Trump administration's foreign policy.",
-      "date": "2026-12-04T02:21:36+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News Analysis"
-      ],
-      "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
-      "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
-      "description": "The vote came hours after Carney unveiled a climate plan and conceded Canada would miss its 2030 emissions target.",
-      "date": "2026-12-04T02:03:44+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Number of billionaires hits record high, banking giant says",
       "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
@@ -9534,21 +9609,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Salvadorans join Haitian forces to retake strategic sites from gangs",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs?traffic_source=rss",
-      "description": "Haitian and El Salvadoran troops have retaken key sites in a gang-controlled area near Port-au-Prince.",
-      "date": "2026-12-04T01:47:51+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Carney abandons 2030 climate target as his major projects bill advances",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
@@ -9557,51 +9617,6 @@
       "source": "BBC World",
       "language": "en",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Trump issues 63 pardons and commutations, White House says",
-      "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
-      "description": "The Republican leader has issued the highest number of pardons since President Bill Clinton during his second term.",
-      "date": "2026-12-04T01:22:39+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Can Ghana turn its raw commodities into industrial wealth?",
-      "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
-      "description": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
-      "date": "2026-12-04T00:48:55+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Clashes in Beirut as Hezbollah protests enter third day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
-      "description": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
-      "date": "2026-12-04T00:35:06+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -9663,21 +9678,6 @@
       "source": "El Mundo",
       "language": "es",
       "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963235930996.jpg",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "description": "Saudi coalition says its air defences intercept another Houthi missile targeting Riyadh for the second consecutive day.",
-      "date": "2026-12-04T00:00:00+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -16561,9 +16561,9 @@
       "kind": "presse",
       "ok": true,
       "count": 25,
-      "updated_at": "2026-12-04T06:59:51.792052+00:00",
-      "success_at": "2026-12-04T06:59:51.792052+00:00",
-      "last_slot": "2026-12-04:8"
+      "updated_at": "2026-12-05T03:53:16.788798+00:00",
+      "success_at": "2026-12-05T03:53:16.788798+00:00",
+      "last_slot": "2026-12-05:6"
     },
     {
       "source": "France 24 English",
@@ -17106,5 +17106,5 @@
       "last_slot": "2026-12-04:magazine"
     }
   ],
-  "refreshed_sources": 55
+  "refreshed_sources": 1
 }
