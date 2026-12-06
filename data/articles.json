@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-06T10:47:39.025539+00:00",
+  "updated_at": "2026-12-06T18:54:52.346801+00:00",
   "press_updated_at": "2026-12-06T10:47:39.025539+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Cultura",
+        "Mundo Estranho",
+        "Cinema",
+        "HQs",
+        "Marvel"
+      ],
+      "title": "Cigano, ditador, traumatizado: tudo sobre o Dr. Destino dos quadrinhos em 10 fatos",
+      "url": "https://super.abril.com.br/cultura/cigano-ditador-traumatizado-tudo-sobre-o-dr-destino-dos-quadrinhos-em-10-fatos/",
+      "description": "O vilão será a grande estrela do novo filme dos Vingadores, que estreia na quinta (17).",
+      "date": "2026-12-06T13:01:27+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_doutor-destino-10-topicos_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Carbinatto",
+      "categories": [
+        "Mundo Estranho",
+        "Redação Digital",
+        "site mundo estranho"
+      ],
+      "title": "O que é um palíndromo? Entenda o conceito e veja exemplos",
+      "url": "https://super.abril.com.br/mundo-estranho/o-que-e-um-palindromo-entenda-o-conceito-e-veja-exemplos/",
+      "description": "Frases que podem ser lidas de trás para a frente são famosas desde a Roma Antiga; confira curiosidades sobre essa técnica linguística.",
+      "date": "2026-12-06T11:00:51+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2018/07/52a9db4798276828f7000b01per-palindromo.jpeg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "EL PAÍS",
@@ -5845,6 +5881,24 @@
     },
     {
       "audio_url": "",
+      "author": "Bruno Carbinatto",
+      "categories": [
+        "História",
+        "cavalo",
+        "Edição Impressa",
+        "linguagem corporal"
+      ],
+      "title": "Hans Esperto, o cavalo alemão que sabia fazer contas matemáticas",
+      "url": "https://super.abril.com.br/historia/hans-esperto-o-cavalo-alemao-que-sabia-fazer-contas-matematicas/",
+      "description": "Uma comissão de especialistas foi montada para explicar o fenômeno - e descobriu que a resposta tem a ver com linguagem corporal.",
+      "date": "2026-12-05T22:00:54+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Hans-Esperto_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Lucía Méndez",
       "categories": [
         "España",
@@ -6001,6 +6055,25 @@
       "language": "en",
       "image": "https://i.guim.co.uk/img/media/6235349fe3894b1504088a3c498c11ad9388f465/394_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=17c233891d6883dd81c7a58a986b2f0f",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Ciência",
+        "Astrofísica",
+        "Astronomia",
+        "Estrelas",
+        "GALÁXIA"
+      ],
+      "title": "Astrônomos divulgam o mapa 3D mais preciso da Via Láctea já elaborado",
+      "url": "https://super.abril.com.br/ciencia/astronomos-divulgam-o-mapa-3d-mais-preciso-da-via-lactea-ja-elaborado/",
+      "description": "Novo conjunto de dados obtidos pelo observatório espacial Gaia é mais um passo para desvendar a complexa história da Via Láctea",
+      "date": "2026-12-05T21:00:53+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/mapa-3d-via-lactea-gaia.png",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -7529,6 +7602,24 @@
       "language": "fr",
       "image": "https://www.01net.com/app/uploads/2026/11/Canva1920_12802-1344x896.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Sociedade",
+        "Meio Ambiente",
+        "mudanças climáticas",
+        "pescaria"
+      ],
+      "title": "Mais da metade das pescarias no Brasil não tem regras adequadas, aponta estudo",
+      "url": "https://super.abril.com.br/sociedade/mais-da-metade-das-pescarias-no-brasil-nao-tem-regras-adequadas-aponta-estudo/",
+      "description": "Pesquisa da Oceana aponta que 85% dos estoques pesqueiros têm situação desconhecida e apenas 9% contam com Planos de Gestão atualizados",
+      "date": "2026-12-05T15:00:26+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Mais-de-50-por-cento-das-pescarias-no-Brasil-nao-tem-regras_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -13177,25 +13268,6 @@
     },
     {
       "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Ciência",
-        "Chocolate",
-        "EMAGRECIMENTO",
-        "mounjaro",
-        "Ozempic"
-      ],
-      "title": "Empresa vende remédio de emagrecimento em forma de chocolate",
-      "url": "https://super.abril.com.br/ciencia/empresa-vende-droga-de-emagrecimento-em-forma-de-chocolate/",
-      "description": "A guloseima “Melt” contém orforglipron, princípio ativo da pílula de emagrecimento da Eli Lilly nos EUA. O alimento, no entanto, não tem eficácia comprovada.",
-      "date": "2026-12-02T21:00:07+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Empresa-vende-droga-de-emagrecimento-em-forma-de-chocolate_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Andrew Paul",
       "categories": [
         "Environment",
@@ -13230,24 +13302,6 @@
     },
     {
       "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Sociedade",
-        "Brasil",
-        "seleção",
-        "vinho"
-      ],
-      "title": "Como funciona a avaliação que seleciona os melhores vinhos do Brasil",
-      "url": "https://super.abril.com.br/sociedade/como-funciona-a-avaliacao-que-seleciona-os-melhores-vinhos-do-brasil/",
-      "description": "Estivemos em Bento Gonçalves, num evento de testes às cegas para degustar 16 rótulos de diferentes estados brasileiros",
-      "date": "2026-12-02T19:00:57+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2024/07/2507-alcool-vinho-super-site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "فريق عرب هاردوير",
       "categories": [
         "ألعاب"
@@ -13278,25 +13332,6 @@
       "source": "Journal du Geek – Espace",
       "language": "fr",
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/Arme-chinoise-Concept-IA-1280x853.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Saúde",
-        "Alimentação",
-        "ansiedade",
-        "coração",
-        "Depressão"
-      ],
-      "title": "Evento da indústria de alimentos questiona o conceito de ultraprocessado",
-      "url": "https://super.abril.com.br/coluna/bruno-garattoni/evento-da-industria-de-alimentos-questiona-o-conceito-de-ultraprocessado/",
-      "description": "Conferência reunindo cientistas, médicos e executivos de 23 países surpreende pelo tom incisivo - e pelos ataques ao sistema de classificação alimentar Nova, criado no Brasil.",
-      "date": "2026-12-02T18:00:19+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/conferencia-de-roma.jpeg",
       "kind": "magazine"
     },
     {
@@ -13345,24 +13380,6 @@
       "source": "Journal du Geek – Espace",
       "language": "fr",
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/Cygnus-XL-1280x853.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Comportamento",
-        "ansiedade",
-        "DICA",
-        "público"
-      ],
-      "title": "Como controlar a ansiedade durante uma apresentação? Veja oito dicas práticas",
-      "url": "https://super.abril.com.br/coluna/oraculo/como-controlar-a-ansiedade-durante-uma-apresentacao-veja-oito-dicas-praticas/",
-      "description": "Subiu no palco e começou a tremer? A gente tem a solução",
-      "date": "2026-12-02T17:00:18+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_493_Oraculo_Manual.jpg",
       "kind": "magazine"
     },
     {
@@ -13528,25 +13545,6 @@
       "language": "en",
       "image": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pr218k.jpg",
       "kind": "radio"
-    },
-    {
-      "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Ciência",
-        "animal",
-        "FÊMEA",
-        "macho",
-        "Peixes"
-      ],
-      "title": "Quais espécies animais têm maior diferença entre o macho e a fêmea?",
-      "url": "https://super.abril.com.br/coluna/oraculo/quais-especies-animais-tem-maior-diferenca-entre-o-macho-e-a-femea/",
-      "description": "Imagine ter um namorado 60 vezes menor que você",
-      "date": "2026-12-02T14:00:17+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_493_Oraculo_Dimorfismo_sexual.jpg",
-      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -16909,7 +16907,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-06T10:47:39.025539+00:00",
+      "updated_at": "2026-12-06T18:54:52.346801+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -16990,7 +16988,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-06T10:47:39.025539+00:00",
+      "updated_at": "2026-12-06T18:54:52.346801+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17133,10 +17131,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 48,
-      "updated_at": "2026-12-05T13:11:43.981427+00:00",
-      "success_at": "2026-12-05T13:11:43.981427+00:00",
-      "last_slot": "2026-12-05:magazine"
+      "count": 47,
+      "updated_at": "2026-12-06T18:54:52.346801+00:00",
+      "success_at": "2026-12-06T18:54:52.346801+00:00",
+      "last_slot": "2026-12-06:magazine"
     },
     {
       "source": "Pplware",
@@ -17157,5 +17155,5 @@
       "last_slot": "2026-12-04:magazine"
     }
   ],
-  "refreshed_sources": 48
+  "refreshed_sources": 1
 }
