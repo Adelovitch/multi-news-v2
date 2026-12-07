@@ -1,7 +1,118 @@
 {
-  "updated_at": "2026-12-07T09:45:01.156472+00:00",
+  "updated_at": "2026-12-07T23:22:20.916367+00:00",
   "press_updated_at": "2026-12-07T09:45:01.156472+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Ciência",
+        "cobras",
+        "crocodilo",
+        "guiness",
+        "Guiness World Records"
+      ],
+      "title": "Recordes dos répteis: conheça os menores, maiores, mais velozes e mais longevos do mundo",
+      "url": "https://super.abril.com.br/ciencia/recordes-dos-repteis-conheca-os-menores-maiores-mais-velozes-e-mais-longevos-do-mundo/",
+      "description": "O menor jabuti, o maior crocodilo, a cobra mais pesada e o lagarto mais veloz. Veja os recordistas do Guinness World Records.",
+      "date": "2026-12-07T23:00:47+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_recorde-dos-repteis_site-CAPA.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Ana Clara Caielli Barreiro",
+      "categories": [
+        "Ciência",
+        "algas",
+        "Brasil",
+        "oceano",
+        "trends"
+      ],
+      "title": "Maior floresta marinha tropical do mundo é encontrada entre a Bahia e o Espírito Santo",
+      "url": "https://super.abril.com.br/ciencia/maior-floresta-marinha-tropical-do-mundo-e-encontrada-na-bahia/",
+      "description": "Pesquisa brasileira faz mapeamento de ecossistema de algas de 14,5 mil quilômetros quadrados. Confira.",
+      "date": "2026-12-07T21:50:54+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_floresta-submersa-bahia_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Ciência",
+        "exames",
+        "medicina",
+        "sangue",
+        "Tecnologia"
+      ],
+      "title": "Exames com só uma gota de sangue: por que proposta de Elizabeth Holmes não fazia o menor sentido",
+      "url": "https://super.abril.com.br/ciencia/exames-com-so-uma-gota-de-sangue-por-que-proposta-de-elizabeth-holmes-nao-fazia-o-menor-sentido/",
+      "description": "Com limitações de volume, de método e de coleta, a promessa da Theranos de fazer centenas de testes em um único aparelho era pouco provável.",
+      "date": "2026-12-07T21:27:10+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Proposta-Elizabeth-Holmes_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Saúde",
+        "agência",
+        "Alimentação",
+        "Fake News",
+        "Instagram"
+      ],
+      "title": "Maior parte dos influenciadores em nutrição não possui formação e espalha desinformação",
+      "url": "https://super.abril.com.br/saude/maior-parte-dos-influenciadores-em-nutricao-nao-possui-formacao-e-espalha-desinformacao/",
+      "description": "Terrorismo nutricional, culpabilização, manipulação de informações científicas e venda velada de produtos estão entre os malfeitos de influencers sem formação.",
+      "date": "2026-12-07T16:45:22+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2024/05/2705-dieta-fertilidade-feminina-super-site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Garattoni",
+      "categories": [
+        "Saúde",
+        "Álcool",
+        "Alcoolismo"
+      ],
+      "title": "“Abstinência aumenta o risco de bebedeira.” Não é bem assim…",
+      "url": "https://super.abril.com.br/saude/abstinencia-aumenta-o-risco-de-bebedeira-nao-e-bem-assim/",
+      "description": "Desvendamos o que há por trás de um estudo que supostamente ligava a abstinência de álcool ao risco de excesso.",
+      "date": "2026-12-07T14:00:54+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_493_Novas_Abstinencia_de_alcool.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Comportamento",
+        "Edição Impressa",
+        "Rede social",
+        "tela"
+      ],
+      "title": "O paradoxo do tempo de tela: por que o uso de celular amplia o tédio",
+      "url": "https://super.abril.com.br/comportamento/o-paradoxo-do-tempo-de-tela-por-que-o-uso-de-celular-amplia-o-tedio/",
+      "description": "O Brasil ocupa o quarto lugar global em consumo digital - mas isso não significa que estamos mais entretidos.",
+      "date": "2026-12-07T10:00:36+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/01/1501-celular-layout_site.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "Redazione Cronaca",
@@ -1005,6 +1116,25 @@
       "language": "fr",
       "image": "",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Carbinatto",
+      "categories": [
+        "Saúde",
+        "espermatozoide",
+        "Fertilidade",
+        "Genética",
+        "Obesidade"
+      ],
+      "title": "Hábitos do pai antes da concepção podem afetar os filhos, sugere estudo",
+      "url": "https://super.abril.com.br/saude/habitos-do-pai-antes-da-concepcao-podem-afetar-os-filhos-sugere-estudo/",
+      "description": "Revisão aponta fatores que podem alterar marcas epigenéticas dos espermatozoides e influenciar o desenvolvimento do bebê.",
+      "date": "2026-12-07T09:00:33+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_habitos-pai-estudo_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -6071,6 +6201,25 @@
     },
     {
       "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Mundo Estranho",
+        "Comportamento",
+        "emoções",
+        "Gatos",
+        "personalidade"
+      ],
+      "title": "Estudo aponta que gatos podem ter quatro personalidades, de acordo com seu medo e sua tendência a se aproximar de humanos",
+      "url": "https://super.abril.com.br/mundo-estranho/estudo-aponta-que-gatos-podem-ter-quatro-personalidades-de-acordo-com-seu-medo-e-sua-tendencia-a-se-aproximar-de-humanos/",
+      "description": "Um desses perfis lembra muito a forma como bebês humanos se comportam",
+      "date": "2026-12-06T23:01:53+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/08/SI_490_Oraculo_Gatos.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Manon Chapelain",
       "categories": [
         "Reportage international"
@@ -6577,6 +6726,25 @@
       "language": "fr",
       "image": "",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Saúde",
+        "dor",
+        "Medicamentos",
+        "neurônio",
+        "PROTEÍNA"
+      ],
+      "title": "Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos",
+      "url": "https://super.abril.com.br/saude/por-que-a-artrose-causa-tanta-dor-uma-proteina-pode-ajudar-a-encontrar-novos-tratamentos/",
+      "description": "Investigar os mecanismos da dor é tão importante quanto compreender os danos nas articulações.",
+      "date": "2026-12-06T21:00:51+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2018/07/site33.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -12041,25 +12209,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Saúde",
-        "amamentação",
-        "Bebês",
-        "hormônios",
-        "leite materno"
-      ],
-      "title": "Leite materno ativa produção de calor em recém-nascidos e protege contra hipotermia, mostra estudo brasileiro",
-      "url": "https://super.abril.com.br/saude/leite-materno-ativa-producao-de-calor-em-recem-nascidos-e-protege-contra-hipotermia-mostra-estudo-brasileiro/",
-      "description": "Pesquisadores da Unicamp descobriram que proteína estimula o intestino do bebê a liberar um hormônio que aciona o tecido adiposo marrom.",
-      "date": "2026-12-04T10:00:53+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_amamentacao-contra-hipotermia_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Guille Lomener",
       "categories": [],
       "title": "Una llamada de Mark Zuckerberg y una cena: así se llevó Meta al diseñador de Liquid Glass",
@@ -12179,24 +12328,6 @@
       "source": "Genbeta",
       "language": "es",
       "image": "https://i.blogs.es/87ef56/david-broncano-la-revuelta/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Mundo Estranho",
-        "Redação Digital",
-        "site mundo estranho",
-        "taser"
-      ],
-      "title": "Como funciona o taser? A tecnologia por trás da arma de choque policial",
-      "url": "https://super.abril.com.br/mundo-estranho/como-funciona-o-taser-a-tecnologia-por-tras-da-arma-de-choque-policial/",
-      "description": "Dispositivo não letal emite descarga de 50 mil volts capaz de paralisar os músculos em segundos.",
-      "date": "2026-12-04T09:00:34+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2018/07/51b7b05b98276839e5000347mundoestranho-133-53-6201.jpeg",
       "kind": "magazine"
     },
     {
@@ -12629,25 +12760,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Cultura",
-        "Edição Impressa",
-        "Games",
-        "GTA",
-        "jogos"
-      ],
-      "title": "Entenda a evolução técnica que tornou GTA VI o maior mapa da franquia",
-      "url": "https://super.abril.com.br/cultura/entenda-a-evolucao-tecnica-que-tornou-gta-vi-o-maior-mapa-da-franquia/",
-      "description": "Com mais de 600 mil animações, título supera a dimensão geográfica dos três jogos anteriores da desenvolvedora somados.",
-      "date": "2026-12-03T22:00:44+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_-GTA-VI-maior-mapa_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Zeinab Sherif",
       "categories": [
         "تقنية"
@@ -12720,24 +12832,6 @@
       "source": "Smithsonian Magazine",
       "language": "en",
       "image": "https://th-thumbnailer.cdn-si-edu.com/D0OsLWIJQ-tTU6WDm6BAZL6LHgo=/420x240/filters:focal(512x344:513x345)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/72/1f/721f5653-133a-40fd-9a00-0b9127ab9897/gettyimages-2303889246.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Sociedade",
-        "Chile",
-        "História",
-        "trends"
-      ],
-      "title": "Gigante de Tarapacá: o que é o sítio arqueológico que foi invadido por atletas franceses no Chile",
-      "url": "https://super.abril.com.br/sociedade/gigante-de-tarapaca-o-que-e-o-sitio-arqueologico-que-foi-invadido-por-atletas-franceses-no-chile/",
-      "description": "Com mais de 80 metros de altura, ele é considerado o maior geoglifo do mundo com forma humana. Turistas foram presos e multados.",
-      "date": "2026-12-03T21:00:03+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Gigante-de-Tarapaca_site.jpg",
       "kind": "magazine"
     },
     {
@@ -12844,25 +12938,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Cultura",
-        "Edição Impressa",
-        "Games",
-        "GTA",
-        "jogos"
-      ],
-      "title": "Como o primeiro GTA acabou proibido no Brasil",
-      "url": "https://super.abril.com.br/cultura/como-o-primeiro-gta-acabou-proibido-no-brasil/",
-      "description": "Decisão de 1998 tentou conter a distribuição do jogo eletrônico por \"incentivar o crime\", mas cópias piratas e o avanço da internet driblaram o veto estatal.",
-      "date": "2026-12-03T19:00:25+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_GTA-1-proibido-BR_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Redacción de Genbeta",
       "categories": [],
       "title": "Abogados y notarios coinciden: “Al hacer testamento es un acierto dejar bienes concretos a cada hijo y la vivienda solo a uno”",
@@ -12929,25 +13004,6 @@
       "source": "Genbeta",
       "language": "es",
       "image": "https://i.blogs.es/9dbe73/lata-de-mejillones/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Saúde",
-        "Alimentação saudável",
-        "COLESTEROL",
-        "Diabetes",
-        "Feijão"
-      ],
-      "title": "Veja o que feijões e outras leguminosas podem fazer pelo seu intestino",
-      "url": "https://super.abril.com.br/saude/veja-o-que-feijoes-e-outras-leguminosas-podem-fazer-pelo-seu-intestino/",
-      "description": "Novos estudos apontam benefícios à saúde intestinal, além de efeitos no controle glicêmico e impactos na saciedade; veja como incluir no dia a dia.",
-      "date": "2026-12-03T17:00:39+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_feijao_site.jpg",
       "kind": "magazine"
     },
     {
@@ -13271,23 +13327,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Saúde",
-        "cérebro",
-        "Covid-19"
-      ],
-      "title": "Covid longa reduz a produção de dopamina",
-      "url": "https://super.abril.com.br/saude/covid-longa-reduz-a-producao-de-dopamina/",
-      "description": "Mecanismo pode explicar as perdas cognitivas causadas pela doença.",
-      "date": "2026-12-03T12:00:58+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_493_Novas_MCovid_longa_dopamina.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Redacción de Genbeta",
       "categories": [],
       "title": "Los jubilados británicos tienen alternativa a Benidorm: un pueblo con más de 300 días de sol al año, casas blancas, playas mediterráneas y una temperatura media anual de 18 grados",
@@ -13439,25 +13478,6 @@
     },
     {
       "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Sociedade",
-        "Nova York",
-        "NOVA YORK /EUA/",
-        "planejamento urbano",
-        "Urbanismo"
-      ],
-      "title": "Prefeito de Nova York cita Curitiba como inspiração de planejamento urbano",
-      "url": "https://super.abril.com.br/sociedade/prefeito-de-nova-york-cita-curitiba-como-inspiracao-de-planejamento-urbano/",
-      "description": "Capital paranaense aparece ao lado de Paris, Londres e Bogotá entre as dez cidades referências do novo Plano de Ruas apresentado por Zohran Mamdani.",
-      "date": "2026-12-03T10:00:01+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Prefeito-Nova-York-se-inspira-Curitiba-modelo-planejamento-urbano_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Sciences et Avenir avec AFP",
       "categories": [
         "Intelligence artificielle"
@@ -13512,24 +13532,6 @@
       "source": "ScienceDaily",
       "language": "en",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Ciência",
-        "Brasil",
-        "espécie",
-        "morcego"
-      ],
-      "title": "Estudo revela nova espécie de morcego-cara-de-cachorro na Mata Atlântica",
-      "url": "https://super.abril.com.br/ciencia/estudo-revela-nova-especie-de-morcego-cara-de-cachorro-na-mata-atlantica/",
-      "description": "Comparação genética e morfológica de 54 animais quatro países separou as populações do sul, agora Molossops olrogi, das amazônicas",
-      "date": "2026-12-03T09:00:51+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_bori-morcego_site.jpg",
       "kind": "magazine"
     },
     {
@@ -17144,10 +17146,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 47,
-      "updated_at": "2026-12-06T18:54:52.346801+00:00",
-      "success_at": "2026-12-06T18:54:52.346801+00:00",
-      "last_slot": "2026-12-06:magazine"
+      "count": 45,
+      "updated_at": "2026-12-07T23:22:20.916367+00:00",
+      "success_at": "2026-12-07T23:22:20.916367+00:00",
+      "last_slot": "2026-12-07:magazine"
     },
     {
       "source": "Pplware",
@@ -17168,5 +17170,5 @@
       "last_slot": "2026-12-04:magazine"
     }
   ],
-  "refreshed_sources": 49
+  "refreshed_sources": 1
 }
