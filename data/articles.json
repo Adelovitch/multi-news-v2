@@ -1,7 +1,120 @@
 {
-  "updated_at": "2026-12-08T08:30:53.489383+00:00",
+  "updated_at": "2026-12-08T20:47:50.176868+00:00",
   "press_updated_at": "2026-12-08T08:30:53.489383+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Ciência",
+        "Mundo Estranho",
+        "animais",
+        "CARANGUEJO",
+        "CRUSTÁCEO"
+      ],
+      "title": "Qual é a diferença entre siri e caranguejo?",
+      "url": "https://super.abril.com.br/mundo-estranho/qual-e-a-diferenca-entre-siri-e-caranguejo-2/",
+      "description": "Descubra as principais diferenças anatômicas, de tamanho e de habitat entre o siri e os demais caranguejos.",
+      "date": "2026-12-08T19:00:43+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_diferenca-siri-e-caranguejo_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Tecnologia",
+        "agência",
+        "Algoritmos",
+        "estereótipo",
+        "gênero"
+      ],
+      "title": "Como medir o preconceito das IAs que geram imagens? Cientistas da Unesp criam método",
+      "url": "https://super.abril.com.br/tecnologia/como-medir-o-preconceito-das-ias-que-geram-imagens-cientistas-da-unesp-criam-metodo/",
+      "description": "Transformando imagens em números, pesquisadores mostraram que cinco modelos populares de IA distorcem gênero e etnia em dez países.",
+      "date": "2026-12-08T17:00:07+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_IA-vieses_site-CAPA.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Saúde",
+        "agência",
+        "Alimentação saudável",
+        "AVC - Acidente Vascular Cerebral",
+        "Cafeína"
+      ],
+      "title": "Chá-preto pode reduzir risco de doenças vasculares, indica estudo",
+      "url": "https://super.abril.com.br/saude/cha-preto-pode-reduzir-risco-de-doencas-vasculares-indica-estudo/",
+      "description": "A bebida apresentou resultados mais favoráveis na prevenção de infarto e AVC em pesquisa observacional conduzida durante nove anos na China",
+      "date": "2026-12-08T14:00:21+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cha-preto-reduzir-risco_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Saúde",
+        "agência",
+        "CARDIOLOGIA",
+        "cigarro eletrônico",
+        "coração"
+      ],
+      "title": "Uso de vape está associado a alterações precoces na saúde vascular",
+      "url": "https://super.abril.com.br/saude/uso-de-vape-esta-associado-a-alteracoes-precoces-na-saude-vascular/",
+      "description": "Estudo aponta alterações na função dos vasos sanguíneos e redução da aptidão cardiorrespiratória entre usuários jovens de dispositivos eletrônicos de fumar",
+      "date": "2026-12-08T12:00:20+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_vape-saude-vascular_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Ciência",
+        "árvores",
+        "Comportamento animal",
+        "floresta",
+        "macacos"
+      ],
+      "title": "Câmeras revelam a vida noturna dos macacos da Mata Atlântica",
+      "url": "https://super.abril.com.br/ciencia/a-vida-noturna-dos-macacos-da-mata-atlantica/",
+      "description": "Muriquis-do-sul acordam na copa de uma copaíba, registrados por uma armadilha fotográfica no Parque Estadual Carlos Botelho, São Paulo.",
+      "date": "2026-12-08T10:00:53+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/muriquis-copaiba-armadilha-fotografica-mata-atlantica.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Ana Clara Caielli Barreiro",
+      "categories": [
+        "Cultura",
+        "Cinema",
+        "CINEMA BRASILEIRO",
+        "Premiação"
+      ],
+      "title": "Conheça os brasileiros que já foram indicados ao Globo de Ouro",
+      "url": "https://super.abril.com.br/cultura/conheca-os-brasileiros-que-ja-foram-indicados-ao-globo-de-ouro/",
+      "description": "De Walter Salles a Fernando Meirelles, relembre 12 produções nacionais que já passaram pela premiação.",
+      "date": "2026-12-08T09:00:14+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_brasileiros-globo-de-ouro_site.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "Pierre Januel",
@@ -5785,6 +5898,21 @@
     },
     {
       "audio_url": "",
+      "author": "Elisabeth Lequeret",
+      "categories": [
+        "Invité culture"
+      ],
+      "title": "«Mariage au goût d'orange» de Christophe Honoré: une noce, sept frères et sœurs et les blessures de l'enfance",
+      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261207-mariage-au-go%C3%BBt-d-orange-de-christophe-honor%C3%A9-une-noce-sept-fr%C3%A8res-et-s%C5%93urs-et-les-blessures-de-l-enfance",
+      "description": "Le film Mariage au goût d'orange nous replonge dans l'enfance de son auteur, Christophe Honoré. Le romancier, auteur de livres pour enfants, metteur en scène de théâtre et cinéaste, celui des Chansons d'amour ou de Plaire, aimer et courir vite, retourne avec RFI à Nantes, en mars 1978.",
+      "date": "2026-12-07T23:00:47+00:00",
+      "source": "RFI",
+      "language": "fr",
+      "image": "https://s.rfi.fr/media/display/78b14ee8-f281-11f1-a0cb-7347ce762d59/w:1024/p:16x9/Invit%C3%A9-Culture-christophe-Honor%C3%A9.jpg",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
       "author": "Amanda Nascimento",
       "categories": [
         "Ciência",
@@ -5801,21 +5929,6 @@
       "language": "pt",
       "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_recorde-dos-repteis_site-CAPA.jpg",
       "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Elisabeth Lequeret",
-      "categories": [
-        "Invité culture"
-      ],
-      "title": "«Mariage au goût d'orange» de Christophe Honoré: une noce, sept frères et sœurs et les blessures de l'enfance",
-      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261207-mariage-au-go%C3%BBt-d-orange-de-christophe-honor%C3%A9-une-noce-sept-fr%C3%A8res-et-s%C5%93urs-et-les-blessures-de-l-enfance",
-      "description": "Le film Mariage au goût d'orange nous replonge dans l'enfance de son auteur, Christophe Honoré. Le romancier, auteur de livres pour enfants, metteur en scène de théâtre et cinéaste, celui des Chansons d'amour ou de Plaire, aimer et courir vite, retourne avec RFI à Nantes, en mars 1978.",
-      "date": "2026-12-07T23:00:47+00:00",
-      "source": "RFI",
-      "language": "fr",
-      "image": "https://s.rfi.fr/media/display/78b14ee8-f281-11f1-a0cb-7347ce762d59/w:1024/p:16x9/Invit%C3%A9-Culture-christophe-Honor%C3%A9.jpg",
-      "kind": "presse"
     },
     {
       "audio_url": "",
@@ -11361,22 +11474,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Mundo Estranho",
-        "site mundo estranho"
-      ],
-      "title": "Abraços mais longos fazem mais bem à saúde do que os curtos?",
-      "url": "https://super.abril.com.br/mundo-estranho/abracos-mais-longos-fazem-mais-bem-a-saude-do-que-os-curtos/",
-      "description": "Estudos com abraços de 20 segundos demonstraram os benefícios desses gestos na diminuição do estresse",
-      "date": "2026-12-05T09:00:04+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_Abracos-mais-longos-fazem-mais-bem-para-a-saude-que-os-curtos_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Guy Pichard",
       "categories": [],
       "title": "Le bulot, star des plateaux de fruits de mer, s'effondre en France",
@@ -11498,44 +11595,6 @@
     },
     {
       "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "Astronomia",
-        "ESTRELA CADENTE",
-        "Lua",
-        "Meteoro"
-      ],
-      "title": "Céu de dezembro terá chuva de meteoros e maior superlua de 2026: saiba como observar",
-      "url": "https://super.abril.com.br/ciencia/ceu-de-dezembro-tera-chuva-de-meteoros-e-maior-superlua-de-2026-saiba-como-observar/",
-      "description": "Aproveite as noites de dezembro para observar o céu: não será preciso muito esforço para observar fenômenos bonitos",
-      "date": "2026-12-04T21:00:39+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2021/08/chuva-meteoros-perseidas_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Ana Clara Caielli Barreiro",
-      "categories": [
-        "Cultura",
-        "CCXP",
-        "Cinema",
-        "homem de ferro",
-        "Marvel"
-      ],
-      "title": "O que sabemos sobre “Vingadores: Doutor Destino” após as novidades da CCXP",
-      "url": "https://super.abril.com.br/cultura/o-que-sabemos-sobre-vingadores-doutor-destino-apos-as-novidades-da-ccxp/",
-      "description": "A Superinteressante esteve na coletiva de imprensa de Vingadores: Doutor Destino e reuniu as novidades sobre o lançamento. Confira.",
-      "date": "2026-12-04T21:00:03+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_doutor-destino-ccxp_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs",
@@ -11589,25 +11648,6 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/12/Magic-the-Gathering-Underwater.png?quality=85",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Saúde",
-        "Alzheimer",
-        "Avanços da medicina",
-        "Diabetes",
-        "doenças"
-      ],
-      "title": "Psoríase, dores crônicas e vícios: como Ozempic e Mounjaro estão sendo testados contra outras doenças além de diabetes e obesidade",
-      "url": "https://super.abril.com.br/saude/psoriase-dores-cronicas-e-vicios-como-ozempic-e-mounjaro-estao-sendo-testados-contra-outras-doencas-alem-de-diabetes-e-obesidade/",
-      "description": "Estudos avaliam a ação de análogos de GLP-1 para além da perda de peso, mas linhas de pesquisa ainda estão em fases iniciais.",
-      "date": "2026-12-04T19:00:42+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2025/11/2611-Ozempic-layout_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11877,25 +11917,6 @@
       "language": "en",
       "image": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0prjf2k.jpg",
       "kind": "radio"
-    },
-    {
-      "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "Amazônia",
-        "BOTÂNICA",
-        "Meio Ambiente",
-        "plantas"
-      ],
-      "title": "Qual a maior folha de planta do mundo?",
-      "url": "https://super.abril.com.br/coluna/oraculo/qual-a-maior-folha-de-planta-do-mundo/",
-      "description": "É do Brasil!",
-      "date": "2026-12-04T16:03:41+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_493_Oraculo_Maior_folha_de_planta.jpg",
-      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -12940,23 +12961,6 @@
       "source": "Genbeta",
       "language": "es",
       "image": "https://i.blogs.es/a7c233/pilar-rubio/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Saúde",
-        "EXERCÍCIO FÍSICO",
-        "Guiness World Records"
-      ],
-      "title": "Aos 61 anos, canadense quebra seu próprio recorde mundial ao passar 5 horas em posição de prancha abdominal",
-      "url": "https://super.abril.com.br/saude/aos-61-anos-canadense-quebra-seu-proprio-recorde-mundial-ao-passar-5-horas-em-posicao-de-prancha-abdominal/",
-      "description": "DonnaJean Wilde começou a fazer pranchas há 15 anos e, em 2026, bateu o recorde de 4 horas e 30 minutos que ela mesma tinha estabelecido em 2024",
-      "date": "2026-12-04T12:00:07+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_vovo-fazendo-prancha_site.jpg",
       "kind": "magazine"
     },
     {
@@ -16573,19 +16577,6 @@
       "language": "fr",
       "image": "https://larecherche-assets-bucket.s3.eu-west-3.amazonaws.com/s3fs-public/article_web_field_image_portrait/Forum_MedSC_1200X680%20%281%29.jpg",
       "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "ppajot@sophiapublications.fr",
-      "categories": [],
-      "title": "Quand l’IA s’attaque aux problèmes du millénaire",
-      "url": "https://www.larecherche.fr/math%C3%A9matiques/quand-l%E2%80%99ia-s%E2%80%99attaque-aux-probl%C3%A8mes-du-mill%C3%A9naire",
-      "description": "Quand l’IA s’attaque aux problèmes du millénaire\n\n            Il aura fallu moins d’une semaine. Le 1er septembre, OpenAI lance des milliers d’agents d’intelligence artificielle – des programmes autonomes – à l’assaut de plusieurs des problèmes mathématiques les plus difficiles au monde. Le 5 septembre, après quelque 8",
-      "date": "2026-09-09T09:22:58+00:00",
-      "source": "La Recherche",
-      "language": "fr",
-      "image": "https://larecherche-assets-bucket.s3.eu-west-3.amazonaws.com/s3fs-public/article_web_field_image_portrait/vortex%20NS.jpeg",
-      "kind": "magazine"
     }
   ],
   "sources": [
@@ -16954,7 +16945,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-08T08:30:53.489383+00:00",
+      "updated_at": "2026-12-08T20:47:50.176868+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17035,7 +17026,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-08T08:30:53.489383+00:00",
+      "updated_at": "2026-12-08T20:47:50.176868+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17178,10 +17169,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 45,
-      "updated_at": "2026-12-07T23:22:20.916367+00:00",
-      "success_at": "2026-12-07T23:22:20.916367+00:00",
-      "last_slot": "2026-12-07:magazine"
+      "count": 46,
+      "updated_at": "2026-12-08T20:47:50.176868+00:00",
+      "success_at": "2026-12-08T20:47:50.176868+00:00",
+      "last_slot": "2026-12-08:magazine"
     },
     {
       "source": "Pplware",
@@ -17202,5 +17193,5 @@
       "last_slot": "2026-12-04:magazine"
     }
   ],
-  "refreshed_sources": 49
+  "refreshed_sources": 1
 }
