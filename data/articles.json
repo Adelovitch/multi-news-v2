@@ -1,7 +1,121 @@
 {
-  "updated_at": "2026-12-12T08:48:37.340168+00:00",
+  "updated_at": "2026-12-13T00:38:50.557985+00:00",
   "press_updated_at": "2026-12-12T08:48:37.340168+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Ciência",
+        "Charles Darwin",
+        "hipopótamo",
+        "Ilhas",
+        "madagascar"
+      ],
+      "title": "O mistério dos hipopótamos: como teriam chegado até Madagascar?",
+      "url": "https://super.abril.com.br/ciencia/o-misterio-dos-hipopotamos-como-teriam-chegado-ate-madagascar/",
+      "description": "Análise de DNA mostra que esses animais vieram de uma única colonização da África, mas pesquisadores não sabem explicar como chegaram até lá.",
+      "date": "2026-12-12T22:00:09+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_hipopotamos-atravessaram-oceano_site-CAPA.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Carbinatto",
+      "categories": [
+        "Mundo Estranho",
+        "Islamismo",
+        "Redação Digital",
+        "Religião",
+        "site mundo estranho"
+      ],
+      "title": "Como surgiu o islamismo: conheça a história e a expansão da religião",
+      "url": "https://super.abril.com.br/mundo-estranho/como-surgiu-o-islamismo-conheca-a-historia-e-a-expansao-da-religiao/",
+      "description": "Hoje, há cerca de 2 bilhões de muçulmanos no mundo.",
+      "date": "2026-12-12T21:00:10+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_Islamismo_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Ana Clara Caielli Barreiro",
+      "categories": [
+        "Sociedade",
+        "BASQUETE",
+        "cachorro",
+        "Guiness World Records",
+        "LIVRO DOS RECORDES"
+      ],
+      "title": "Cão jogador de basquete entra no livro dos recordes com 22 “enterradas” em apenas 1 minuto",
+      "url": "https://super.abril.com.br/sociedade/cao-jogador-de-basquete-entra-no-livro-dos-recordes-com-22-enterradas-em-apenas-1-minuto/",
+      "description": "Este Border Collie anda a cavalo, pinta quadros, pratica esportes – e tem quatro recordes no Guinness. Conheça Leonard Lee e veja vídeos.",
+      "date": "2026-12-12T19:00:15+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cachorro-basquete-guiness_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Ciência",
+        "agência",
+        "anatomia",
+        "apendice",
+        "Corpo humano"
+      ],
+      "title": "Seis partes do corpo que já foram consideradas inúteis – e quais são suas funções",
+      "url": "https://super.abril.com.br/ciencia/seis-partes-do-corpo-que-ja-foram-consideradas-inuteis-e-quais-sao-suas-funcoes/",
+      "description": "Cóccix, apêndice e até os seios nasais já foram deixados de lado pela medicina. Mas não é bem assim.",
+      "date": "2026-12-12T17:00:05+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/coccix-partes-do-corpo-inuteis.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Carbinatto",
+      "categories": [
+        "Mundo Estranho",
+        "GUERRA DE TRÓIA",
+        "Redação Digital",
+        "site mundo estranho",
+        "Tróia"
+      ],
+      "title": "O que foi a Guerra de Troia? Saiba o que há de real no mito grego",
+      "url": "https://super.abril.com.br/mundo-estranho/o-que-foi-a-guerra-de-troia-saiba-o-que-ha-de-real-no-mito-grego/",
+      "description": "Entenda o épico conflito narrado por Homero, suas possíveis causas históricas e o que a arqueologia moderna já descobriu.",
+      "date": "2026-12-12T11:00:13+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/07/SI_odisseia-guerra-de-troia_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Mundo Estranho",
+        "cérebro",
+        "Comportamento",
+        "Corpo humano",
+        "Mamíferos"
+      ],
+      "title": "Respirar, abraçar, acenar: é verdade que fazemos tudo em movimentos de três segundos?",
+      "url": "https://super.abril.com.br/mundo-estranho/respirar-abracar-acenar-e-verdade-que-fazemos-tudo-em-movimentos-de-tres-segundos/",
+      "description": "A hipótese permanece como uma grande incógnita científica. Entenda",
+      "date": "2026-12-12T09:01:00+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_regra-3-segundos_site.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "Jennifer Lufau",
@@ -5694,6 +5808,25 @@
     },
     {
       "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Cultura",
+        "Games",
+        "GTA",
+        "jogo",
+        "Nintendo"
+      ],
+      "title": "“GTA VI” confirma favoritismo e leva prêmio de jogo do ano no The Game Awards",
+      "url": "https://super.abril.com.br/cultura/gta-vi-confirma-favoritismo-e-leva-premio-de-jogo-do-ano-no-the-game-awards/",
+      "description": "O grande lançamento do ano varreu a premiação e só perdeu uma categoria das 9 que disputava. Confira os (poucos) outros vencedores.",
+      "date": "2026-12-11T19:58:43+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_atestado-GTA-qual-queda-atividade-economica-por-lancamento_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "20 Minutes avec AFP",
       "categories": [
         "Toulouse",
@@ -6059,6 +6192,25 @@
       "language": "ar",
       "image": "https://s.france24.com/media/display/7bb5f7b8-f594-11f1-a587-f7e012e49acf/w:1024/p:16x9/AR-20261211-191257-191700-CS.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Garattoni",
+      "categories": [
+        "Sociedade",
+        "Tecnologia",
+        "ChatGPT",
+        "Google",
+        "Inteligência artificial"
+      ],
+      "title": "Engenheiro do Google pede demissão por “ritmo irresponsável” de desenvolvimento da IA",
+      "url": "https://super.abril.com.br/coluna/bruno-garattoni/engenheiro-do-google-pede-demissao-por-ritmo-irresponsavel-de-desenvolvimento-da-ia/",
+      "description": "Jeff Klingner, que é um pesquisador importante e estava há 14 anos na empresa, diz que ela quebrou promessa sobre uso militar e opta por caminho perigoso ao buscar IAs capazes de se auto aperfeiçoar",
+      "date": "2026-12-11T19:00:44+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_demissao-avanco-IA-google_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -12695,25 +12847,6 @@
     },
     {
       "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "História",
-        "África",
-        "agência",
-        "Angola",
-        "COLONIALISMO"
-      ],
-      "title": "Pele humana era usada como documento no tráfico transatlântico de escravizados",
-      "url": "https://super.abril.com.br/historia/pele-humana-era-usada-como-documento-no-trafico-transatlantico-de-escravizados/",
-      "description": "Estudo da Unicamp analisa como marcas feitas a ferro em brasa no século 18 conectavam corpos a faturas comerciais, livros da alfândega e exigências da Igreja",
-      "date": "2026-12-10T10:00:51+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pele-como-documento-fapesp_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "wicho@microsiervos.com (Wicho)",
       "categories": [
         "Espacio"
@@ -12783,25 +12916,6 @@
       "source": "Applesfera",
       "language": "es",
       "image": "https://i.blogs.es/db0a2f/app-store-espana/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "eletricidade",
-        "Natal",
-        "Thomas Edison",
-        "tradiçao"
-      ],
-      "title": "Como Thomas Edison criou a tradição de usar luzes pisca-pisca no Natal",
-      "url": "https://super.abril.com.br/ciencia/como-thomas-edison-criou-a-tradicao-de-usar-luzes-pisca-pisca-no-natal/",
-      "description": "Durante as festividades de 1880, o inventor pensou em uma jogada de marketing para divulgar a lâmpada incandescente. Entenda.",
-      "date": "2026-12-10T09:00:09+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pisca-pisca-natal_site.jpg",
       "kind": "magazine"
     },
     {
@@ -12993,25 +13107,6 @@
     },
     {
       "audio_url": "",
-      "author": "Ana Clara Caielli Barreiro",
-      "categories": [
-        "Ciência",
-        "astronauta",
-        "espaço",
-        "Estação espacial",
-        "Maratona"
-      ],
-      "title": "Maratona espacial? Astronauta da Nasa corre prova no espaço, a bordo da ISS",
-      "url": "https://super.abril.com.br/ciencia/maratona-espacial-astronauta-da-nasa-corre-prova-no-espaco-a-bordo-da-iss/",
-      "description": "A bordo da ISS, Anil Menon completou os 42 km em esteira especial para apoiar hospital infantil.",
-      "date": "2026-12-09T22:00:35+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_astronauta-maratona_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Andrew Paul",
       "categories": [
         "Technology",
@@ -13043,25 +13138,6 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/12/walrus-refuge-lead.png?quality=85",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "História",
-        "comida",
-        "Edição Impressa",
-        "Europa",
-        "Noruega"
-      ],
-      "title": "Por que o bacalhau virou o combustível econômico das expedições marítimas europeias",
-      "url": "https://super.abril.com.br/historia/por-que-o-bacalhau-virou-o-combustivel-economico-das-expedicoes-maritimas-europeias/",
-      "description": "O peixe desidratado da sua ceia de Natal já foi mais importante do que você imagina",
-      "date": "2026-12-09T19:00:38+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2025/04/SI_474_Bacalhau_1.jpg",
       "kind": "magazine"
     },
     {
@@ -13240,24 +13316,6 @@
     },
     {
       "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Mundo Estranho",
-        "ANIMAL DE ESTIMAÇÃO",
-        "cachorro",
-        "dedos"
-      ],
-      "title": "Para que serve a “unha lateral” do cachorro?",
-      "url": "https://super.abril.com.br/mundo-estranho/para-que-serve-a-unha-lateral-do-cachorro/",
-      "description": "Pode parecer inútil, mas é um dígito extremamente importante para o animal",
-      "date": "2026-12-09T18:00:47+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_unha-lateral-dos-cachorros_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "فريق التحرير",
       "categories": [
         "الأخبار",
@@ -13362,25 +13420,6 @@
       "source": "Journal du Geek – Espace",
       "language": "fr",
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/Vortex-NASA-1280x853.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Ciência",
-        "agência",
-        "computador",
-        "Inteligência artificial",
-        "Matemática"
-      ],
-      "title": "Como os matemáticos verificam uma prova?",
-      "url": "https://super.abril.com.br/ciencia/como-os-matematicos-verificam-uma-prova/",
-      "description": "Verificar uma afirmação matemática é mais complexo do que simplesmente decidir se ela é verdadeira ou falsa.",
-      "date": "2026-12-09T17:00:28+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/matematicos-verificam-prova-ia.jpg",
       "kind": "magazine"
     },
     {
@@ -13585,24 +13624,6 @@
     },
     {
       "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "espaço",
-        "NASA",
-        "TELESCÓPIO"
-      ],
-      "title": "Nasa divulga as primeiras imagens do telescópio Nancy Grace Roman; confira",
-      "url": "https://super.abril.com.br/ciencia/nasa-divulga-as-primeiras-imagens-do-telescopio-nancy-grace-roman-confira/",
-      "description": "Observatório espacial, que foi lançado em agosto deste ano, revisita alvos do Hubble e do James Webb, como as nebulosas de Carina e Órion.",
-      "date": "2026-12-09T12:00:46+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_telescopio-romano-nasa_site-CAPA.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [
         "Raumfahrt",
@@ -13699,25 +13720,6 @@
       "source": "Spektrum der Wissenschaft",
       "language": "de",
       "image": "https://static.spektrum.de/fm/912/thumbnails/52459352804_7bd813e8dd_o.8094879.png.8094887.png?f=1280x720",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Ana Clara Caielli Barreiro",
-      "categories": [
-        "Ciência",
-        "DC Comics",
-        "HQs",
-        "Marvel",
-        "Quadrinhos"
-      ],
-      "title": "Lenda das HQs, Frank Miller morre aos 69 anos. Relembre a história do criador de Cavaleiro das Trevas e roteirista do Demolidor",
-      "url": "https://super.abril.com.br/ciencia/lenda-das-hqs-frank-miller-morre-aos-69-anos-relembre-a-historia-do-criador-de-cavaleiro-das-trevas-e-do-demolidor/",
-      "description": "Miller foi quadrinista e escreveu histórias marcantes para o cinema, como os da franquia RoboCop e Sin City",
-      "date": "2026-12-09T10:00:10+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Frank-Miller_site.jpg",
       "kind": "magazine"
     },
     {
@@ -17118,10 +17120,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 47,
-      "updated_at": "2026-12-11T17:11:42.522379+00:00",
-      "success_at": "2026-12-11T17:11:42.522379+00:00",
-      "last_slot": "2026-12-11:magazine"
+      "count": 48,
+      "updated_at": "2026-12-13T00:38:50.557985+00:00",
+      "success_at": "2026-12-13T00:38:50.557985+00:00",
+      "last_slot": "2026-12-12:magazine"
     },
     {
       "source": "Pplware",
@@ -17142,5 +17144,5 @@
       "last_slot": "2026-12-11:magazine"
     }
   ],
-  "refreshed_sources": 48
+  "refreshed_sources": 1
 }
