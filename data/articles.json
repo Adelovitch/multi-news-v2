@@ -1,7 +1,45 @@
 {
-  "updated_at": "2026-12-22T11:50:19.928046+00:00",
+  "updated_at": "2026-12-22T18:21:10.886724+00:00",
   "press_updated_at": "2026-12-22T11:50:19.928046+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "História",
+        "Brasil",
+        "comida",
+        "EUA",
+        "Natal"
+      ],
+      "title": "Dos EUA para Osasco: a saga do tender até a mesa de Natal brasileira",
+      "url": "https://super.abril.com.br/historia/dos-eua-para-osasco-a-saga-do-tender-ate-a-mesa-de-natal-brasileira/",
+      "description": "Somos o único país que chama o presunto glaceado dessa forma.",
+      "date": "2026-12-22T14:00:57+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Ceia_de_Natal_1.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Ciência",
+        "agência",
+        "DIAGNÓSTICO",
+        "mpox",
+        "nanotecnologia"
+      ],
+      "title": "Biossensor ultrassensível tem potencial para detectar vírus da Mpox",
+      "url": "https://super.abril.com.br/ciencia/biossensor-ultrassensivel-tem-potencial-para-detectar-virus-da-mpox/",
+      "description": "Tecnologia reúne 45 sensores em um único chip e explora a capacitância quântica para detectar o vírus da Mpox de forma rápida e com baixa incidência de falsos positivos e negativos",
+      "date": "2026-12-22T12:00:24+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/IMG_8196-1030x687-1.webp",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "EL PAÍS",
@@ -3011,6 +3049,22 @@
     },
     {
       "audio_url": "",
+      "author": "Bruno Garattoni",
+      "categories": [
+        "Sociedade",
+        "Povos indígenas"
+      ],
+      "title": "A diplomacia do cacique Raoni, do Xingu para o mundo",
+      "url": "https://super.abril.com.br/sociedade/a-diplomacia-do-cacique-raoni-do-xingu-para-o-mundo/",
+      "description": "Conheça a trajetória do líder que levou a defesa da Amazônia aos chefes de Estado mundiais e garantiu conquistas históricas.",
+      "date": "2026-12-22T10:00:23+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/07/SI_Cacique-Raoni_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Les écrivains racontent le monde : Estonie, recoller les pièces du puzzle par Katrina Kalda",
@@ -3918,6 +3972,22 @@
       "language": "fr",
       "image": "https://www.01net.com/app/uploads/2026/12/7-commandements-claude-anthropic-1344x896.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Garattoni",
+      "categories": [
+        "Mundo Estranho",
+        "site mundo estranho"
+      ],
+      "title": "É verdade que as cores do Papai Noel vêm da Coca-Cola?",
+      "url": "https://super.abril.com.br/mundo-estranho/e-verdade-que-as-cores-do-papai-noel-vem-da-coca-cola/",
+      "description": "As cores não. Mas o resto… Veja como a história do bom velhinho se cruza com o marketing da empresa.",
+      "date": "2026-12-22T09:00:59+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_papai-noel-coca-cola_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -7099,6 +7169,25 @@
     },
     {
       "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Ciência",
+        "Animais de estimação - cachorros",
+        "cachorro",
+        "golden retriever",
+        "olhar"
+      ],
+      "title": "Olhar de pidão: cachorros nascem com ele ou aprendem com o tempo?",
+      "url": "https://super.abril.com.br/ciencia/olhar-de-pidao-cachorros-nascem-com-ele-ou-aprendem-com-o-tempo/",
+      "description": "Pesquisadores da Universidade de Portsmouth pedem ajuda de donos de filhotes retriever para descobrir em que idade surge a expressão.",
+      "date": "2026-12-21T23:00:25+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_olhar-canino_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "RFI",
       "categories": [
         "Europe"
@@ -7441,6 +7530,25 @@
     },
     {
       "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Ciência",
+        "ESTAÇÃO DO ANO",
+        "Sol",
+        "trends",
+        "Verão"
+      ],
+      "title": "Solstício de verão: Conheça o fenômeno que marca uma nova estação",
+      "url": "https://super.abril.com.br/ciencia/solsticio-de-verao-conheca-o-fenomeno-que-marca-uma-nova-estacao/",
+      "description": "Entenda como a inclinação da Terra explica o dia mais longo do ano para o hemisfério Sul.",
+      "date": "2026-12-21T21:00:33+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_solsticio-de-verao_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "لبنان على صفيح ساخن.. مذكرات توقيف قضائية وسط توترات أمنية",
@@ -7766,6 +7874,23 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/12/M18-Smoke-Grenade-Close.jpeg?quality=85",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Garattoni",
+      "categories": [
+        "Cultura",
+        "Games",
+        "Playstation"
+      ],
+      "title": "“Stupid Never Dies” promete muito, mas não entrega – e desperdiça uma boa premissa",
+      "url": "https://super.abril.com.br/coluna/bruno-garattoni/stupid-never-dies-promete-muito-mas-nao-entrega-e-desperdica-uma-boa-premissa/",
+      "description": "Game de ação desenvolvido pelo estúdio GPTrack50, de ex-produtor da Capcom, tropeça com fases mal projetadas e diálogos ruins; leia análise",
+      "date": "2026-12-21T19:00:02+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/Stupid-Never-Dies_foto-principal.jpg",
       "kind": "magazine"
     },
     {
@@ -10259,6 +10384,25 @@
     },
     {
       "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Ciência",
+        "agência",
+        "Carne",
+        "Economia",
+        "Efeito estufa"
+      ],
+      "title": "Reforma Tributária pode elevar em 1,7% emissões de gases de efeito estufa",
+      "url": "https://super.abril.com.br/ciencia/reforma-tributaria-pode-elevar-em-17-emissoes-de-gases-de-efeito-estufa/",
+      "description": "Pesquisadores da USP apontam que a isenção de impostos sobre alimentos de origem animal pode aumentar emissões de carbono",
+      "date": "2026-12-20T09:00:25+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2021/11/agropecuaria-regenerativa_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Camille Coirault",
       "categories": [
         "Espace",
@@ -10436,25 +10580,6 @@
     },
     {
       "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Cultura",
-        "Cinema",
-        "Ficção científica",
-        "Filmes",
-        "Livro"
-      ],
-      "title": "Ghoula, queima-pedra, dançarinos de rosto: um dicionário para entender Duna Parte 3",
-      "url": "https://super.abril.com.br/cultura/ghoula-queima-pedra-dancarinos-de-rosto-um-dicionario-para-entender-duna-parte-3/",
-      "description": "Um texto para você não sair com dúvidas do cinema.",
-      "date": "2026-12-19T19:00:44+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_duna-3-scytale_site2.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Hundreds arrested in French cost-of-living protests",
@@ -10498,25 +10623,6 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/12/landscape_photographer_of_the_year_2026.jpg?quality=85&w=2048",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Ciência",
-        "areia",
-        "desenho animado",
-        "física",
-        "Redação Digital"
-      ],
-      "title": "Como se forma a areia movediça e por que ela não ‘engole’ pessoas como nos filmes",
-      "url": "https://super.abril.com.br/ciencia/como-se-forma-a-areia-movedica-e-por-que-ela-nao-engole-pessoas-como-nos-filmes/",
-      "description": "Entenda a ciência por trás da areia movediça, desvende os mitos do cinema e saiba o que fazer caso fique preso nesse tipo de solo.",
-      "date": "2026-12-19T17:00:43+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_areia-movedica_site.jpg",
       "kind": "magazine"
     },
     {
@@ -10570,25 +10676,6 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/12/chesapeake-bay-report-card.png?quality=85",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Ciência",
-        "Edição Impressa",
-        "evolução",
-        "fofoca",
-        "Sociedade"
-      ],
-      "title": "Por que o cérebro humano desenvolveu a necessidade de fofocar?",
-      "url": "https://super.abril.com.br/ciencia/por-que-o-cerebro-humano-desenvolveu-a-necessidade-de-fofocar/",
-      "description": "A curiosidade sobre a vida alheia surgiu como mecanismo de sobrevivência e, além dos impactos sociais, tem até efeitos químicos no organismo. Entenda.",
-      "date": "2026-12-19T15:00:42+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2011/10/fofoca_home.png",
       "kind": "magazine"
     },
     {
@@ -10835,24 +10922,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Ciência",
-        "Mundo Estranho",
-        "Redação Digital",
-        "site mundo estranho"
-      ],
-      "title": "Para que servem as amígdalas? Entenda o papel no sistema imunológico",
-      "url": "https://super.abril.com.br/mundo-estranho/para-que-servem-as-amigdalas-entenda-o-papel-no-sistema-imunologico/",
-      "description": "Descubra para que servem as amígdalas, qual a sua importância para a imunidade e em quais situações a cirurgia de remoção ainda é recomendada por médicos.",
-      "date": "2026-12-19T11:00:17+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2018/06/amigdalas-home.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "alvy@microsiervos.com (Alvy)",
       "categories": [
         "Humor"
@@ -10882,22 +10951,6 @@
       "source": "Muy Interesante",
       "language": "es",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Mundo Estranho",
-        "site mundo estranho"
-      ],
-      "title": "Por que a gente come peru no Natal?",
-      "url": "https://super.abril.com.br/mundo-estranho/por-que-a-gente-come-peru-no-natal/",
-      "description": "De uma cabeça de javali medieval a símbolo de fartura: entenda como essa ave se tornou a estrela da ceia natalina.",
-      "date": "2026-12-19T09:00:25+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_comer-peru-no-natal_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11065,25 +11118,6 @@
     },
     {
       "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "Sociedade",
-        "Comportamento",
-        "educação",
-        "entrevista",
-        "felicidade"
-      ],
-      "title": "“As horas trabalhadas não têm relação com a eficiência”, diz ex-primeira-ministra da Finlândia",
-      "url": "https://super.abril.com.br/sociedade/as-horas-trabalhadas-nao-tem-relacao-com-a-eficiencia-diz-ex-primeira-ministra-da-finlandia/",
-      "description": "Em entrevista à Super, Sanna Marin fala sobre trabalho e IA, o modelo nórdico de bem-estar e a fama de país mais feliz do mundo.",
-      "date": "2026-12-18T23:01:09+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Felicidade_8.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
@@ -11093,25 +11127,6 @@
       "source": "Smithsonian Magazine",
       "language": "en",
       "image": "https://th-thumbnailer.cdn-si-edu.com/gYFKbLokLUQk-ZaMw2__WRKC7TY=/420x240/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/e5/84e5ceff-922a-4728-8a79-8a621625ef9a/m1.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "Bem-Estar",
-        "GRAMA",
-        "PRESSÃO ARTERIAL",
-        "Saúde"
-      ],
-      "title": "Tocar na grama por apenas cinco minutos pode fazer bem à saúde, sugere estudo",
-      "url": "https://super.abril.com.br/ciencia/tocar-na-grama-por-apenas-5-minutos-pode-fazer-bem-a-saude-sugere-estudo/",
-      "description": "Experimento mostrou que o contato pode reduzir a pressão arterial e aliviar a ansiedade. Entenda a metodologia (e as limitações) da pesquisa.",
-      "date": "2026-12-18T21:05:45+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_tocar-grama_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11200,25 +11215,6 @@
       "source": "Smithsonian Magazine",
       "language": "en",
       "image": "https://th-thumbnailer.cdn-si-edu.com/N6OBI-QtW6j40QF92t-AT37ZUW0=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/29/5f293eb8-4f12-4407-ac83-1c74e6e5c7af/smithsonian_feature_images_38.png",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "Ciência",
-        "Clima",
-        "El Niño",
-        "Meio Ambiente",
-        "mudanças climáticas"
-      ],
-      "title": "O que esperar do El Niño para 2027",
-      "url": "https://super.abril.com.br/ciencia/o-que-esperar-do-el-nino-para-2027/",
-      "description": "O próximo ano pode ser o mais quente da História. Fenômeno deve aumentar o preço da comida e ocasionar mais eventos climáticos extremos.",
-      "date": "2026-12-18T19:26:45+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_o-que-esperar-el-nino_site.jpg",
       "kind": "magazine"
     },
     {
@@ -16972,7 +16968,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-22T11:50:19.928046+00:00",
+      "updated_at": "2026-12-22T18:21:10.886724+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17053,7 +17049,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-22T11:50:19.928046+00:00",
+      "updated_at": "2026-12-22T18:21:10.886724+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17170,7 +17166,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-22T11:50:19.928046+00:00",
+      "updated_at": "2026-12-22T18:21:10.886724+00:00",
       "success_at": "2026-12-21T07:23:45.813252+00:00",
       "last_slot": "2026-12-21:8"
     },
@@ -17196,10 +17192,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 48,
-      "updated_at": "2026-12-21T17:08:22.731117+00:00",
-      "success_at": "2026-12-21T17:08:22.731117+00:00",
-      "last_slot": "2026-12-21:magazine"
+      "count": 50,
+      "updated_at": "2026-12-22T18:21:10.886724+00:00",
+      "success_at": "2026-12-22T18:21:10.886724+00:00",
+      "last_slot": "2026-12-22:magazine"
     },
     {
       "source": "Pplware",
@@ -17220,5 +17216,5 @@
       "last_slot": "2026-12-18:magazine"
     }
   ],
-  "refreshed_sources": 45
+  "refreshed_sources": 1
 }
