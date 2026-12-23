@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:37:48.379392+00:00",
+  "updated_at": "2026-12-23T22:16:38.720127+00:00",
   "press_updated_at": "2026-12-23T10:46:46.445648+00:00",
   "articles": [
     {
@@ -37,6 +37,21 @@
       "source": "Superinteressante",
       "language": "pt",
       "image": "https://super.abril.com.br/wp-content/uploads/2016/12/rabanada-wikicommons.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Ciencia"
+      ],
+      "title": "La Voyager 1 vuelve a enviar datos de sus instrumentos",
+      "url": "http://www.microsiervos.com/archivo/ciencia/voyager-1-vuelve-enviar-datos-instrumentos.html",
+      "description": "Impresión artística de una de la Voyager 1 – NASA/JPL-Caltech\n\nComo un regalo de Navidad adelantado para quienes somos del ramo del espaciotrastorno la NASA ha confirmado hace unas horas que la Voyager 1 vuelve a enviar datos de sus instrumentos después de aproximadamente un mes sin hacerlo.\n\nLa sonda dejó de enviar da",
+      "date": "2026-12-23T14:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2025/VoyagerZoombandoPorElEspacio.jpg",
       "kind": "magazine"
     },
     {
@@ -374,6 +389,21 @@
       "language": "fr",
       "image": "https://pic.clubic.com/v1/images/2446951/raw",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Aerotrastorno"
+      ],
+      "title": "Lufthansa también retira el Boeing 777X de su programación para 2027",
+      "url": "http://www.microsiervos.com/archivo/aerotrastorno/lufthansa-retira-boeing-777x-programacion-2027.html",
+      "description": "Impresión artística de u Boeing 777X de Lufthansa en vuelo – Boeing\n\nPrimero fue Emirates pero ahora también Lufthansa ha retirado el Boeing 777X de su programación para 2027. La causa, la misma, la incertidumbre acerca de la fecha de entrega de los aviones ahora que General Electric tiene que rediseñar un componente f",
+      "date": "2026-12-23T10:30:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/Boeing777xLufthansa.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -2007,6 +2037,21 @@
       "language": "pt",
       "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:211/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23065310/48261359.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "La NASA programa al menos dos paseos espaciales para reparar el sistema de refrigeración de la Estación Espacial Internacional",
+      "url": "http://www.microsiervos.com/archivo/espacio/nasa-programa-paseos-espaciales-reparacion-sistema-refrigeracion-estacion-espacial-internacional.html",
+      "description": "Mike Hopkins llevando la una bomba de amoníaco nueva a su sitio en 2013 – NASA TV\n\nComo era previsible la NASA ha programado al menos dos paseos espaciales para sustituir la bomba de amoníaco del circuito de refrigeración B de la Estación Espacial Internacional (EEI) que falló este lunes. Se llevarán a cabo tan pronto ",
+      "date": "2026-12-23T09:30:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/ReparacionBombaAmoniacoEEI.png.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -5382,6 +5427,21 @@
     },
     {
       "audio_url": "",
+      "author": "",
+      "categories": [
+        "Astronomie & Physik"
+      ],
+      "title": "An Heiligabend leuchtet ein „Supermond“",
+      "url": "https://wissenschaft.de/artikel/an-heiligabend-leuchtet-ein-supermond",
+      "description": "Himmlische Bescherung: Am 24. Dezember leuchtet der größte und hellste Vollmond des Jahres am Himmel – pünktlich zu Weihnachten.",
+      "date": "2026-12-23T05:31:14+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Nelly Didelot",
       "categories": [],
       "title": "Aux Philippines, la chute de Sara Duterte rebat les cartes de la guerre des clans",
@@ -5396,6 +5456,21 @@
     {
       "audio_url": "",
       "author": "",
+      "categories": [
+        "Erde & Umwelt"
+      ],
+      "title": "Wie Rentier Rudolph sein Futter findet",
+      "url": "https://wissenschaft.de/artikel/wie-rentier-rudolph-sein-futter-findet",
+      "description": "Blaue Augen statt roter Nase: Die Rentiere des Weihnachtsmanns haben eine besondere „Superkraft“ – und damit ist nicht das Fliegen gemeint.",
+      "date": "2026-12-23T05:30:57+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "",
       "categories": [],
       "title": "Gouvernance de l’océan Austral / Vers une défense européenne robotisée ? /La tentation messianique",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/les-matins/gouvernance-de-l-ocean-austral-vers-une-defense-europeenne-robotisee-la-tentation-messianique-4278422",
@@ -5405,6 +5480,21 @@
       "language": "fr",
       "image": "https://www.radiofrance.fr/pikapi/images/082a4ea2-2548-4a7a-ade6-e293b19f0a3c/720x405?webp=false",
       "kind": "radio"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Astronomie & Physik"
+      ],
+      "title": "Der Weihnachtsmann und die Relativitätstheorie",
+      "url": "https://wissenschaft.de/artikel/der-weihnachtsmann-und-die-relativitaetstheorie",
+      "description": "Eine Physikerin erklärt, wie der Weihnachtsmann durch jeden Schornstein passt und warum man ihn dabei weder sieht noch hört.",
+      "date": "2026-12-23T05:30:00+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -6566,6 +6656,21 @@
     },
     {
       "audio_url": "",
+      "author": "",
+      "categories": [
+        "Gesellschaft & Psychologie"
+      ],
+      "title": "Wissen zum Anfassen: Warum die gedruckte Dissertation noch lange nicht ausgedient hat",
+      "url": "https://wissenschaft.de/artikel/wissen-zum-anfassen-warum-die-gedruckte-dissertation-noch-lange-nicht",
+      "description": "Eine gedruckte Abschlussarbeit macht jahrelange Forschung greifbar und beständig – Wissen zum Anfassen, das man nicht wegklicken kann.",
+      "date": "2026-12-22T23:42:31+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "RFI",
       "categories": [
         "Europe"
@@ -6739,6 +6844,21 @@
       "language": "en",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "Inteligencia artificial"
+      ],
+      "title": "Cómo sería el mundo si a Marie Curie, Einstein o los Hermanos Wright les hubieran prohibido investigar sus «temáticas prohibidas»",
+      "url": "http://www.microsiervos.com/archivo/ia/madame-curie-einstein-wright-prohibicion-investigacion-ia.html",
+      "description": "We're supposed to be terrified of what 8 billion people might do with AI.\n\nWe're vastly more concerned about what a handful of people might do if they control access to the most vital technology ever invented.\n\nHelp us fight: https://t.co/2ZvlQPR7XR https://t.co/SermQgHWtR— Alliance for the Future (@aftfuture) December",
+      "date": "2026-12-22T22:07:48+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -7259,6 +7379,21 @@
       "language": "en",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "SpaceX consigue un éxito rotundo con el Starship 16",
+      "url": "http://www.microsiervos.com/archivo/espacio/spacex-exito-rotundo-starhsip-16.html",
+      "description": "El Super Heavy 23 recién capturado por los «palillos» de la torre de lanzamiento – SpaceX\n\nLos satélites Starlink v3 saliendo al espacio desde la bodega de la Starship 43 – SpaceX\n\nLa Starship 43 recién llegada de vuelta del espacio – SpaceX\n\n[Anotación en actualización]\n\nEsta vez SpaceX lo ha conseguido: la misión del",
+      "date": "2026-12-22T20:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/SuperHeavy16Captura.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -7855,6 +7990,21 @@
     },
     {
       "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Aerotrastorno"
+      ],
+      "title": "El X-59 Quesst, el avión supersónico «silencioso» de la NASA, supera los 50 vuelos y ya pertenece oficialmente a la agencia",
+      "url": "http://www.microsiervos.com/archivo/aerotrastorno/x59-avion-supersonico-silencioso-nasa-50-vuelos-pertenece-agencia.html",
+      "description": "El X-59 despega para su vuelo número 50 – NASA/Jim Ross\n\nEstaba leyendo que el pasado 15 de diciembre el X-59 Quesst, el avión supersónico «silencioso» que Lockheed Martin ha diseñado y construido para la NASA, ha hecho su vuelo número 50. Que es un bonito número redondo de esos que nos gustan tanto. Pero también he le",
+      "date": "2026-12-22T18:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/X59Vuelo50.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
@@ -8442,6 +8592,21 @@
     },
     {
       "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "PLD Space hace una primera prueba de carga de propelentes de la primera etapa del Miura 5",
+      "url": "http://www.microsiervos.com/archivo/espacio/pld-space-primera-prueba-carga-primera-etapa-miura-5.html",
+      "description": "PLD Space ha dado otro paso más de cara al primer lanzamiento del Miura 5, en este caso con la primera prueba de carga de propelentes o Wet Dress Rehearsal (WDR) de una primera etapa del cohete en sus instalaciones de prueba de Teruel.\n\nLa WDR permite comprobar y validar todos los pasos necesarios para tener listo el c",
+      "date": "2026-12-22T16:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/PLDSpaceKourou.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -8949,6 +9114,21 @@
     },
     {
       "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Falla uno de los dos circuitos de refrigeración de la Estación Espacial Internacional",
+      "url": "http://www.microsiervos.com/archivo/espacio/falla-uno-de-dos-circuitos-refrigeracion-estacion-espacial.html",
+      "description": "Columbus, Harmony y Kibo son los módulos más afectados por el fallo – NASA\n\nAyer a primera hora de la tarde dejó de funcionar el circuito de refrigeración B de la Estación Espacial Internacional (EEI). El problema se debe a que se paró la bomba que hace circular amoníaco por él, que tras un rato mostrando un consumo el",
+      "date": "2026-12-22T13:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/ModulosAfectadosFalloSistemaRefrigeracionEEI.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -9013,6 +9193,21 @@
     },
     {
       "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "Ordenadores"
+      ],
+      "title": "El «compilar y no liberar» se va a acabar: un proyecto para dar alas al firmware libre que no incluye el código fuente",
+      "url": "http://www.microsiervos.com/archivo/ordenadores/firmware-libre-ingenieria-inversa.html",
+      "description": "En Free the Firmware se han propuesto solucionar una de esas situaciones un tanto absurdas que se dan en el mundillo del software libre: algunos fabricantes distribuyen el firmware de sus dispositivos (o incluso el de servicios online, añado) bajo licencias libres, como la GPL, pero que no publican su código fuente. As",
+      "date": "2026-12-22T11:51:50+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/free-firmware.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Australien: Keine staatlichen Akteure hinter Cyberangriffen",
@@ -9023,6 +9218,21 @@
       "language": "de",
       "image": "",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Gesellschaft & Psychologie"
+      ],
+      "title": "Interview: Warum wir gerade zu Weihnachten spenden",
+      "url": "https://wissenschaft.de/artikel/interview-warum-wir-gerade-zu-weihnachten-spenden",
+      "description": "Interview: Warum wir gerade zu Weihnachten spenden",
+      "date": "2026-12-22T11:48:25+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -10207,21 +10417,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "La tripulación Crew 13 mueve su cápsula a otro puerto para facilitar las cosas a la próxima Starliner",
-      "url": "http://www.microsiervos.com/archivo/espacio/tripulacion-crew-13-mueve-capsula-facilitar-llegada-proxima-starliner.html",
-      "description": "Este mediodía la tripulación Crew 13 movió la Crew Dragon Grace del puerto frontal del módulo Harmony de la Estación Espacial Internacional (EEI) al puerto superior del mismo módulo. El objetivo es facilitar las cosas para la llegada de la misión Starliner-1, ya que la aproximación a la EEI es más sencilla cuando vas a",
-      "date": "2026-12-21T16:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/ReubicacionCrew13.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Sujata Gupta",
       "categories": [
         "Science & Society"
@@ -10233,6 +10428,21 @@
       "source": "Science News",
       "language": "en",
       "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121026_SG_time-poverty_main.jpg?w=800",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "La tripulación Crew 13 mueve su cápsula a otro puerto para facilitar las cosas a la próxima Starliner",
+      "url": "http://www.microsiervos.com/archivo/espacio/tripulacion-crew-13-mueve-capsula-facilitar-llegada-proxima-starliner.html",
+      "description": "Este mediodía la tripulación Crew 13 movió la Crew Dragon Grace del puerto frontal del módulo Harmony de la Estación Espacial Internacional (EEI) al puerto superior del mismo módulo. El objetivo es facilitar las cosas para la llegada de la misión Starliner-1, ya que la aproximación a la EEI es más sencilla cuando vas a",
+      "date": "2026-12-21T16:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/ReubicacionCrew13.webp",
       "kind": "magazine"
     },
     {
@@ -11216,21 +11426,6 @@
     },
     {
       "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Juegos y Diversión"
-      ],
-      "title": "Una competición global de cultura general para demostrar que países son los más «listos»",
-      "url": "http://www.microsiervos.com/archivo/juegos-y-diversion/paises-mas-listos-concurso-cultura-general.html",
-      "description": "Smartest Country es una especie de «campeonato mundial de Trivial Pursuit» en el que cada jugador se enfrenta en un reto rápido y a muerte a un desconocido de algún rincón del planeta. El funcionamiento es sencillo: se elige el país al que se quiere representar y ambas personas tienen que responder a cinco preguntas de",
-      "date": "2026-12-20T13:42:34+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/que-pais.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
@@ -11291,21 +11486,6 @@
     },
     {
       "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Inteligencia artificial"
-      ],
-      "title": "Una IA intenta adivinar de qué país eres y otras cuestiones personales por cómo escribes los números a mano",
-      "url": "http://www.microsiervos.com/archivo/ia/ia-adivina-pais-numeros-mano.html",
-      "description": "En Number Tells, una creación de Kotsu Lab, basta con escribir a mano los diez dígitos del 0 al 9 y alguna cosa más (como «contar cinco con palotes») para que una inteligencia artificial intente averiguar de qué país eres, tu sexo, tu edad aproximada y si eres diestro o zurdo.\n\nLa idea subyacente es que existen ciertas",
-      "date": "2026-12-20T12:35:09+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/number-tells.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Scientists discover a hidden weakness in “forever chemicals”",
@@ -11354,21 +11534,6 @@
       "source": "Applesfera",
       "language": "es",
       "image": "https://i.blogs.es/e74dbd/tienda-mediamarkt-portada/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Fotografía"
-      ],
-      "title": "Cruce de cables: Las fotografías que cuentan más de lo que vemos",
-      "url": "http://www.microsiervos.com/archivo/fotografia/cruce-de-cables-fotografias-cuentan-mas-cosas.html",
-      "description": "Esta semana hablé en Cruce de cables (RNE) sobre todo lo que incluye una foto que en realidad no vemos. En otras palabras: cómo en los metadatos una simple fotografía digital puede revelar dónde estamos, cuándo estuvimos allí y hasta qué dispositivo utilizamos.\n\nAprovecho para recordar que Cruce de Cables, el programa ",
-      "date": "2026-12-20T10:47:29+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/fotos-urbanas.webp",
       "kind": "magazine"
     },
     {
@@ -11505,21 +11670,6 @@
       "source": "عرب هاردوير",
       "language": "ar",
       "image": "https://arabhardware.net/storage/media/2026/12/kv-d-1920-dpiIGulX.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Internet"
-      ],
-      "title": "Jimmy Wales, Wikipedia y las ganas que tiene de poner a trabajar a la inteligencia artificial",
-      "url": "http://www.microsiervos.com/archivo/internet/jimmy-wales-wikipedia-inteligencia-artificial.html",
-      "description": "Jimmy Wales, uno de los fundadores de Wikipedia, está en nuestra lista de Héroes de Internet, así que las entrevistas que le hacen siempre nos parecen de lo más interesantes. En esta ocasión lo ha entrevistado Jon Hernández en su canal de YouTube Inteligencia Artificial, que hay que aprovecho también para recomendar po",
-      "date": "2026-12-19T19:32:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "",
       "kind": "magazine"
     },
     {
@@ -11797,21 +11947,6 @@
     },
     {
       "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Humor"
-      ],
-      "title": "Un anuncio de Firefox recupera memes míticos de internet al ritmo del «Dragostea din tei»",
-      "url": "http://www.microsiervos.com/archivo/humor/firefox-anuncio-memes-internet.html",
-      "description": "Este despiporrante anuncio titulado Firefox: Welcome Back anima a la gente a volver al viejo navegador web de la Fundación Mozilla, algo que siempre conviene probar porque, la verdad, ha madurado mucho con los años.\n\nDe hecho Firefox (antes Firebird, antes Phoenix, antes Mozilla Browser, surgido de Netscape y la Fundac",
-      "date": "2026-12-19T10:27:12+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "christianperez",
       "categories": [
         "Ciencia",
@@ -11824,21 +11959,6 @@
       "description": "Una reconstrucción biomecánica de cuatro especies extintas revela que los antepasados de los mamíferos recuperaron temporalmente una postura similar a la de los lagartos.",
       "date": "2026-12-19T10:16:00+00:00",
       "source": "Muy Interesante",
-      "language": "es",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Ordenadores"
-      ],
-      "title": "Bob Wulff, uno de los creadores de Acrobat y los PDF, desarrolló la primera versión en tres días porque en Adobe tenían una demo con IBM",
-      "url": "http://www.microsiervos.com/archivo/ordenadores/bob-wulff-demo-acrobat-pdf-windows-ibm.html",
-      "description": "Cuenta Bob Wulff en esta entrevista del Computer History Museum que un buen día se le plantó en el despacho John Warnock, cofundador y por aquel entonces CEO de Adobe, y le dijo algo así como «Oye, Bob, tú eres el que sabe de Windows, ¿no? Tengo una reunión con IBM dentro de tres días. ¿Me puedes hacer funcionar esta d",
-      "date": "2026-12-19T09:00:00+00:00",
-      "source": "Microsiervos",
       "language": "es",
       "image": "",
       "kind": "magazine"
@@ -11872,6 +11992,36 @@
       "description": "Der Beitrag Weihnachten ohne Geschenke, was dann? erschien zuerst auf Quarks.",
       "date": "2026-12-19T08:26:41+00:00",
       "source": "Quarks",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Gesundheit & Medizin"
+      ],
+      "title": "Aktuelle Studienlage: Der Zusammenhang zwischen PEA und Entzündungsprozessen",
+      "url": "https://wissenschaft.de/artikel/aktuelle-studienlage-der-zusammenhang-zwischen-pea-und",
+      "description": "PEA zeigt, wie der Körper Entzündungen selbst regulieren kann und ist daher Gegenstand umfangreicher Grundlagenforschungen.",
+      "date": "2026-12-19T08:00:00+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Technik & Digitales"
+      ],
+      "title": "Möglichkeiten und Grenzen von KI in der Finanzmarktanalyse",
+      "url": "https://wissenschaft.de/artikel/moeglichkeiten-und-grenzen-von-ki-in-der-finanzmarktanalyse",
+      "description": "KI kann die Finanzmarktanalyse sinnvoll unterstützen, aber liefert sie verlässliche Kursprognosen?",
+      "date": "2026-12-19T08:00:00+00:00",
+      "source": "bild der wissenschaft",
       "language": "de",
       "image": "",
       "kind": "magazine"
@@ -12031,21 +12181,6 @@
     },
     {
       "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Internet"
-      ],
-      "title": "La insoportable levedad de la mierdificación tecnológica",
-      "url": "http://www.microsiervos.com/archivo/internet/mierdificacion-tecnologica-precios-funciones.html",
-      "description": "Vivir apegado a la tecnología es un no parar desufrir y desufrir. En El índice de la mierdificación llevan la cuenta de todas esas pequeñas (y no tan pequeñas) putadillas que las grandes empresas tecnológicas hacen a sus usuarios. De momento han documentado 479 casos en 158 servicios en las últimas dos décadas, que no ",
-      "date": "2026-12-18T19:00:20+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/enshittification-index-every-time.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
@@ -12074,21 +12209,6 @@
       "source": "Muy Interesante",
       "language": "es",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Gadgets"
-      ],
-      "title": "La lista de comprobación del gobierno de Canadá para el apocalipsis digital",
-      "url": "http://www.microsiervos.com/archivo/gadgets/lista-comprobacion-apocalipsios-digital.html",
-      "description": "Me he encontrado la Digital disruption checklist –vale, no dice nada de ningún apocalipsis, pero así mola más– que es una lista publicada por el gobierno de Canadá de precauciones que tomar por si algún día nos falla la tecnología. O más bien para cuando nos falle, que visto lo visto últimamente…\n\nLa traduzco por si a ",
-      "date": "2026-12-18T18:30:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/ApocalypseLoading.webp",
       "kind": "magazine"
     },
     {
@@ -12294,21 +12414,6 @@
       "source": "Journal du Geek – Espace",
       "language": "fr",
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/Boeing-Starliner-1280x853.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "Un prototipo de Galactic Energy lleva a cabo un salto de 5 kilómetros de cara a recuperar la primera etapa de su cohete cohete Pallas-1",
-      "url": "http://www.microsiervos.com/archivo/espacio/galactic-energy-cihna-exito-salto-pruebas-5-km-primera-etapa-recuperable-pallas-1.html",
-      "description": "La empresa china Galactic Energy ha conseguido llevar a cabo con éxito un salto de 5 kilómetros con su plataforma de pruebas Huoniao-6, que está diseñada para desarrollar y validar tecnologías destinadas a la recuperación y reutilización de la primera etapa del Pallas-1. De hecho es una primera etapa de Pallas-1 conven",
-      "date": "2026-12-18T16:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "",
       "kind": "magazine"
     },
     {
@@ -14541,81 +14646,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Rezensionen"
-      ],
-      "title": "Den Aliens auf der Spur",
-      "url": "https://wissenschaft.de/artikel/den-aliens-auf-der-spur",
-      "description": "Die Frage, ob wir allein sind in den Weiten des Weltraums, beschäftigt die Menschen schon seit Jahrtausenden. Aber erst um 1960 nimmt das Thema auch in der Forschung Fahrt auf, nicht zuletzt mit der Suche nach extraterrestrischen Intelligen…",
-      "date": "2026-12-17T11:42:47+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Rezensionen"
-      ],
-      "title": "Verdächtige Pilze",
-      "url": "https://wissenschaft.de/artikel/verdaechtige-pilze",
-      "description": "Giftig oder essbar? Viele Pilze enthalten tödliche Giftstoffe, gelten aber in manchen Kulturen als Delikatesse. Ein Pilzexperte erzählt anekdotenreich von Stinklorchel und Kahlem Krempling, teuflischen Pilznamen und dem größten Lebewesen de…",
-      "date": "2026-12-17T11:42:47+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Rezensionen"
-      ],
-      "title": "(R)Evolution der Blütenpflanzen",
-      "url": "https://wissenschaft.de/artikel/revolution-der-bluetenpflanzen",
-      "description": "Blumen sind innovativ. Sie schufen neue Ökosysteme und beflügelten nicht nur die Evolution der Insekten. Doch ihr Stellenwert wird völlig unterschätzt, meint der Umweltwissenschaftler David George Haskell. In seinem Buch „Die schöpferische Kraft der Blumen“ erklärt er anhand von acht Blütenpflanzen ihre besonderen Fähi",
-      "date": "2026-12-17T11:42:47+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Rezensionen"
-      ],
-      "title": "Hunde-Geschichte",
-      "url": "https://wissenschaft.de/artikel/hunde-geschichte",
-      "description": "Der Hund ist der beste Freund des Menschen. Doch wie entstand die Verbindung? Dieser Frage geht Lena Zeise in ihrem feinen, für alle Generationen passenden, schön illustrierten und mit vielen schlauen Anekdoten tapsenden Kindersachbuch nach…",
-      "date": "2026-12-17T11:42:47+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Rezensionen"
-      ],
-      "title": "Kostenloser Service",
-      "url": "https://wissenschaft.de/artikel/kostenloser-service",
-      "description": "Die Natur arbeitet für uns. Sie erfindet Nützliches. Sonne, Wind und Flüsse erzeugen Energie. Wale sammeln Daten (für die Wissenschaft). Regenwürmer sorgen für gesunde Böden, und Kohlmeisen vertilgen Schädlinge. 50 Grafiken zeigen diesen Sc…",
-      "date": "2026-12-17T11:42:47+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "فريق التحرير",
       "categories": [
         "أجهزة محمولة",
@@ -14724,21 +14754,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Allgemein"
-      ],
-      "title": "Nachrichtenquellen für BDW 01/2027",
-      "url": "https://wissenschaft.de/artikel/nachrichtenquellen-fuer-bdw-01-2027",
-      "description": "Nachrichtenquellen für BDW 01/2027",
-      "date": "2026-12-17T10:11:06+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "فريق التحرير",
       "categories": [
         "دراسات وتقارير",
@@ -14769,21 +14784,6 @@
       "date": "2026-12-17T09:46:28+00:00",
       "source": "البوابة العربية للأخبار التقنية",
       "language": "ar",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Technik & Digitales"
-      ],
-      "title": "Neue Bedrohung: KI-gesteuerte Computerwürmer",
-      "url": "https://wissenschaft.de/artikel/neue-bedrohung-ki-gesteuerte-computerwuermer",
-      "description": "IT-Forscher warnen vor einer neuen Gefahr: von künstlicher Intelligenz gesteuerten Computerwürmern. Sie optimieren sich selbst und sind kaum zu stoppen.",
-      "date": "2026-12-17T07:51:26+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
       "image": "",
       "kind": "magazine"
     },
@@ -16806,11 +16806,11 @@
     {
       "source": "Microsiervos",
       "kind": "magazine",
-      "ok": false,
-      "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2026-12-23T17:37:48.379392+00:00",
-      "success_at": "2026-12-22T11:50:19.928046+00:00",
-      "last_slot": "2026-12-22:magazine"
+      "ok": true,
+      "count": 15,
+      "updated_at": "2026-12-23T22:16:38.720127+00:00",
+      "success_at": "2026-12-23T22:16:38.720127+00:00",
+      "last_slot": "2026-12-23:magazine"
     },
     {
       "source": "Xataka",
@@ -16860,11 +16860,11 @@
     {
       "source": "bild der wissenschaft",
       "kind": "magazine",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "updated_at": "2026-12-23T17:37:48.379392+00:00",
-      "success_at": "2026-12-22T11:50:19.928046+00:00",
-      "last_slot": "2026-12-22:magazine"
+      "ok": true,
+      "count": 50,
+      "updated_at": "2026-12-23T22:16:38.720127+00:00",
+      "success_at": "2026-12-23T22:16:38.720127+00:00",
+      "last_slot": "2026-12-23:magazine"
     },
     {
       "source": "Quarks",
@@ -16925,7 +16925,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-23T17:37:48.379392+00:00",
+      "updated_at": "2026-12-23T22:16:38.720127+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17006,7 +17006,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-23T17:37:48.379392+00:00",
+      "updated_at": "2026-12-23T22:16:38.720127+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17123,7 +17123,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-23T17:37:48.379392+00:00",
+      "updated_at": "2026-12-23T22:16:38.720127+00:00",
       "success_at": "2026-12-21T07:23:45.813252+00:00",
       "last_slot": "2026-12-21:8"
     },
@@ -17173,5 +17173,5 @@
       "last_slot": "2026-12-18:magazine"
     }
   ],
-  "refreshed_sources": 1
+  "refreshed_sources": 2
 }
