@@ -1,7 +1,44 @@
 {
-  "updated_at": "2026-12-23T10:46:46.445648+00:00",
+  "updated_at": "2026-12-23T17:37:48.379392+00:00",
   "press_updated_at": "2026-12-23T10:46:46.445648+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "História",
+        "Ano Novo",
+        "comida",
+        "Natal"
+      ],
+      "title": "História do salpicão ajuda a entender a salada de influências do Natal brasileiro",
+      "url": "https://super.abril.com.br/historia/historia-do-salpicao-ajuda-a-entender-a-salada-de-influencias-do-natal-brasileiro/",
+      "description": "Mas é claro: cada região do País tem os seus próprios pratos típicos dessa época do ano.",
+      "date": "2026-12-23T17:00:44+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Ceia_de_Natal_3.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "História",
+        "Brasil",
+        "comida",
+        "Cultura",
+        "Europa"
+      ],
+      "title": "Rabanada: tradição de fritar pão existe desde o Império Romano",
+      "url": "https://super.abril.com.br/historia/rabanada-tradicao-de-fritar-pao-existe-desde-o-imperio-romano/",
+      "description": "Conheça a história do prato e suas variações locais.",
+      "date": "2026-12-23T14:00:03+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2016/12/rabanada-wikicommons.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "Gabriele Scorsonelli",
@@ -1137,6 +1174,25 @@
       "language": "es",
       "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980200134048.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Ciência",
+        "AVES",
+        "Jogos Vorazes",
+        "Literatura",
+        "Redação Digital"
+      ],
+      "title": "O que é um tordo? Conheça o pássaro real – que não é o mesmo de ‘Jogos Vorazes’",
+      "url": "https://super.abril.com.br/ciencia/o-que-e-um-tordo-conheca-o-passaro-real-que-nao-e-o-mesmo-de-jogos-vorazes/",
+      "description": "Até existe um pássaro chamado \"tordo\" na vida real, mas a ave símbolo de Jogos Vorazes mistura espécies. Entenda as diferenças.",
+      "date": "2026-12-23T10:00:47+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_o-que-e-um-tordo_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -6686,6 +6742,24 @@
     },
     {
       "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Ciência",
+        "CARDIOLOGIA",
+        "chimpanzé",
+        "Primatas"
+      ],
+      "title": "A história de Roger, o primeiro chimpanzé a receber um marcapasso",
+      "url": "https://super.abril.com.br/ciencia/a-historia-de-roger-o-primeiro-chimpanze-a-receber-um-marcapasso/",
+      "description": "O dispositivo controlou a arritmia causada por um bloqueio cardíaco detectado no chimpanzé de 35 anos, que vive em um santuário nos EUA",
+      "date": "2026-12-22T22:00:00+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_roger-chimpanze-marcapasso_site01.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "TV5MONDE Info",
       "categories": [],
       "title": "Trump annonce un accord pour vendre le bâtiment de la Croix-Rouge américaine à sa propre fondation",
@@ -6952,6 +7026,25 @@
       "language": "fr",
       "image": "https://information.tv5monde.com/sites/tv5-info/files/styles/rss/public/2026-12/ap26354287865350.jpg?h=391ac8ee",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Sociedade",
+        "Férias",
+        "Meio Ambiente",
+        "Poluição",
+        "Praia"
+      ],
+      "title": "Como descobrir se a praia que você vai está própria para banho?",
+      "url": "https://super.abril.com.br/sociedade/como-descobrir-se-a-praia-que-voce-vai-esta-propria-para-banho/",
+      "description": "Órgãos ambientais de cada estado litorâneo verificam a qualidade da água para os banhistas; nadar em praias impróprias pode facilitar a infecção com bactérias que causam doenças gastrointestinais.",
+      "date": "2026-12-22T21:00:48+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Praias-sujas_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -7407,6 +7500,25 @@
       "language": "fr",
       "image": "https://focus.courrierinternational.com/2026/12/22/0/0/4500/3000/644/0/60/0/ec10727_upload-1-q4532nuguuam-afp-20261214-dppi-20926026-024-v1-highres-biathlonworldcuplegrandbornandwomen12.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Ciência",
+        "agência",
+        "Astronomia",
+        "Elon Musk",
+        "Inteligência artificial"
+      ],
+      "title": "Astrônomos brasileiros alertam para riscos de megaconstelação de satélites da SpaceX",
+      "url": "https://super.abril.com.br/ciencia/astronomos-brasileiros-alertam-para-riscos-de-megaconstelacao-de-satelites-da-spacex/",
+      "description": "Plano da SpaceX de pôr data centers de IA em até um milhão de satélites pode atrapalhar a astronomia, aumentar as colisões e trazer impactos ambientais.",
+      "date": "2026-12-22T19:00:27+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/starmind-editada.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -10978,25 +11090,6 @@
     },
     {
       "audio_url": "",
-      "author": "Redação Superinteressante",
-      "categories": [
-        "Sociedade",
-        "Crimes",
-        "Edição Impressa",
-        "Internet",
-        "Machismo"
-      ],
-      "title": "“Redpill”, “MGTOW”, “chad”: 11 termos para entender a machosfera",
-      "url": "https://super.abril.com.br/sociedade/redpill-mgtow-chad-11-termos-para-entender-a-machosfera/",
-      "description": "Gírias moldam a linguagem de comunidades digitais que transformam ressentimento masculino em negócio.",
-      "date": "2026-12-20T16:02:31+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2016/12/computador-escuro.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Redacción de Genbeta",
       "categories": [],
       "title": "Héctor Payá, arquitecto: “Las antiguas casas de piedra eran frescas en verano, pero hoy podemos mejorar algo que nuestros abuelos habrían agradecido en invierno”",
@@ -11151,25 +11244,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "História",
-        "APOSTA",
-        "Brasil",
-        "Edição Impressa",
-        "jogo de azar"
-      ],
-      "title": "Por que o jogo do bicho é proibido no Brasil?",
-      "url": "https://super.abril.com.br/historia/por-que-o-jogo-do-bicho-e-proibido-no-brasil/",
-      "description": "O sorteio criado em 1892 para salvar um zoológico virou contravenção penal em 1941 — apesar de movimentar bilhões e de um projeto de legalização no Senado.",
-      "date": "2026-12-20T13:01:53+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_jogo-do-bicho-proibido_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Redacción de Genbeta",
       "categories": [],
       "title": "Javier Gutiérrez: «Tengo dos hijos, uno de 5 años y otro de 17 con una discapacidad, y cada vez se me hace más cuesta arriba irme dos meses a rodar una película»",
@@ -11284,25 +11358,6 @@
     },
     {
       "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "elétrica",
-        "eletricidade",
-        "física",
-        "força"
-      ],
-      "title": "Novo tipo de força é medido diretamente pela primeira vez",
-      "url": "https://super.abril.com.br/ciencia/novo-tipo-de-forca-e-medida-diretamente-pela-primeira-vez/",
-      "description": "Enquanto a repulsão eletrostática depende apenas das cargas, a sustentação eletroviscosa nasce quando a eletricidade interage com a mecânica dos fluidos.",
-      "date": "2026-12-20T11:00:01+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_novo-tipo-de-forca_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "alvy@microsiervos.com (Alvy)",
       "categories": [
         "Fotografía"
@@ -11340,25 +11395,6 @@
       "source": "Applesfera",
       "language": "es",
       "image": "https://i.blogs.es/73545b/iphone-navidad-foto/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Ciência",
-        "agência",
-        "Carne",
-        "Economia",
-        "Efeito estufa"
-      ],
-      "title": "Reforma Tributária pode elevar em 1,7% emissões de gases de efeito estufa",
-      "url": "https://super.abril.com.br/ciencia/reforma-tributaria-pode-elevar-em-17-emissoes-de-gases-de-efeito-estufa/",
-      "description": "Pesquisadores da USP apontam que a isenção de impostos sobre alimentos de origem animal pode aumentar emissões de carbono",
-      "date": "2026-12-20T09:00:25+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2021/11/agropecuaria-regenerativa_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11469,43 +11505,6 @@
       "source": "عرب هاردوير",
       "language": "ar",
       "image": "https://arabhardware.net/storage/media/2026/12/kv-d-1920-dpiIGulX.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Ciência",
-        "espaço",
-        "Fotografia",
-        "NASA"
-      ],
-      "title": "Nebulosa Coalsack, buracos negros e a Estação Espacial: veja as fotos da semana da NASA",
-      "url": "https://super.abril.com.br/ciencia/nebulosa-coalsack-buracos-negros-e-a-estacao-espacial-veja-as-fotos-da-semana-da-nasa/",
-      "description": "Ciclones no Oceano Índico, uma garça na Flórida e um par de buracos negros supermassivos estão entre as imagens divulgadas pela agência espacial.",
-      "date": "2026-12-19T21:30:47+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/nasa-semana-northern-coalsack-nebula.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Mundo Estranho",
-        "CHESTER",
-        "Fim de ano",
-        "FRANGO",
-        "Natal"
-      ],
-      "title": "Qual é a diferença entre frango, chester e bruster? Entenda as aves",
-      "url": "https://super.abril.com.br/mundo-estranho/qual-e-a-diferenca-entre-frango-chester-e-bruster-entenda-as-aves/",
-      "description": "Descubra o que muda no peso, no tempo de criação e na carne entre o frango tradicional, o chester e o bruster.",
-      "date": "2026-12-19T21:00:19+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_frango-chester-bruster_site.jpg",
       "kind": "magazine"
     },
     {
@@ -16809,7 +16808,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2026-12-23T10:46:46.445648+00:00",
+      "updated_at": "2026-12-23T17:37:48.379392+00:00",
       "success_at": "2026-12-22T11:50:19.928046+00:00",
       "last_slot": "2026-12-22:magazine"
     },
@@ -16863,7 +16862,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "<urlopen error timed out>",
-      "updated_at": "2026-12-23T10:46:46.445648+00:00",
+      "updated_at": "2026-12-23T17:37:48.379392+00:00",
       "success_at": "2026-12-22T11:50:19.928046+00:00",
       "last_slot": "2026-12-22:magazine"
     },
@@ -16926,7 +16925,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-23T10:46:46.445648+00:00",
+      "updated_at": "2026-12-23T17:37:48.379392+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17007,7 +17006,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-23T10:46:46.445648+00:00",
+      "updated_at": "2026-12-23T17:37:48.379392+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17124,7 +17123,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-23T10:46:46.445648+00:00",
+      "updated_at": "2026-12-23T17:37:48.379392+00:00",
       "success_at": "2026-12-21T07:23:45.813252+00:00",
       "last_slot": "2026-12-21:8"
     },
@@ -17150,10 +17149,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 50,
-      "updated_at": "2026-12-22T18:21:10.886724+00:00",
-      "success_at": "2026-12-22T18:21:10.886724+00:00",
-      "last_slot": "2026-12-22:magazine"
+      "count": 49,
+      "updated_at": "2026-12-23T17:37:48.379392+00:00",
+      "success_at": "2026-12-23T17:37:48.379392+00:00",
+      "last_slot": "2026-12-23:magazine"
     },
     {
       "source": "Pplware",
@@ -17174,5 +17173,5 @@
       "last_slot": "2026-12-18:magazine"
     }
   ],
-  "refreshed_sources": 45
+  "refreshed_sources": 1
 }
