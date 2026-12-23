@@ -1,7 +1,307 @@
 {
-  "updated_at": "2026-12-22T18:21:10.886724+00:00",
-  "press_updated_at": "2026-12-22T11:50:19.928046+00:00",
+  "updated_at": "2026-12-23T03:25:36.591189+00:00",
+  "press_updated_at": "2026-12-23T03:25:36.591189+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "description": "US president rules out action against Iran during his first face-to-face meeting with Israel's new prime minister.",
+      "date": "2026-12-23T01:49:45+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Anti-Eisenkot government protests in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "description": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+      "date": "2026-12-23T01:48:47+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "description": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+      "date": "2026-12-23T01:20:45+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "description": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+      "date": "2026-12-23T01:08:42+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "SpaceX completes historic double-catch of orbital rocket",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+      "description": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+      "date": "2026-12-23T00:47:26+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+      "description": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+      "date": "2026-12-23T00:33:28+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "description": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+      "date": "2026-12-23T00:18:25+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "description": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+      "date": "2026-12-23T00:00:00+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "description": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+      "date": "2026-12-22T22:55:17+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+      "date": "2026-12-22T22:36:31+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Crane falls onto six-storey apartment building in Istanbul",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+      "description": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+      "date": "2026-12-22T22:17:06+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "description": "‘It is outrageous’\nMexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+      "date": "2026-12-22T22:13:39+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+      "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+      "date": "2026-12-22T22:06:12+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Maradona’s medical team sentenced over football legend’s death",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+      "description": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+      "date": "2026-12-22T21:34:26+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+      "description": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+      "date": "2026-12-22T21:31:52+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Are Hezbollah protests an existential fight?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+      "description": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+      "date": "2026-12-22T21:26:19+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Blackouts and high prices dim Christmas in Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+      "description": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+      "date": "2026-12-22T21:21:46+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+      "description": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
+      "date": "2026-12-22T21:19:02+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+      "description": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
+      "date": "2026-12-22T21:09:30+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+      "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+      "description": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
+      "date": "2026-12-22T20:57:23+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
     {
       "audio_url": "",
       "author": "Rafael Battaglia",
@@ -1029,21 +1329,6 @@
       "audio_url": "",
       "author": "",
       "categories": [
-        "Sport"
-      ],
-      "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
-      "description": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
-      "date": "2026-12-22T11:17:23+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
         "International"
       ],
       "title": "Allemagne : le chancelier Friedrich Merz rejette une initiative sur une éventuelle interdiction de l’AfD",
@@ -1792,21 +2077,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-      "description": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
-      "date": "2026-12-22T10:54:11+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Redazione FqMagazine",
       "categories": [
         "Televisione",
@@ -2514,21 +2784,6 @@
       "audio_url": "",
       "author": "",
       "categories": [
-        "News Analysis"
-      ],
-      "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-      "description": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
-      "date": "2026-12-22T10:24:45+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
         "Noticiário Antena1"
       ],
       "title": "10h Montenegro acompanha missão de patrulhamento da costa",
@@ -2658,21 +2913,6 @@
       "source": "The Guardian",
       "language": "en",
       "image": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-      "description": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-      "date": "2026-12-22T10:18:30+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -3120,21 +3360,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "Sport"
-      ],
-      "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-      "description": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-      "date": "2026-12-22T09:56:59+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "En Équateur, la ville de San Vicente demande plus d'aide après la mort de 19 morts dans des inondations",
       "url": "https://fr.euronews.com/2026/12/22/en-equateur-la-ville-de-san-vicente-demande-plus-daide-apres-la-mort-de-19-morts-dans-des-",
@@ -3215,21 +3440,6 @@
       "date": "2026-12-22T09:51:12+00:00",
       "source": "Libération",
       "language": "fr",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-      "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-      "description": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
-      "date": "2026-12-22T09:51:07+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
       "image": "",
       "kind": "presse"
     },
@@ -3630,21 +3840,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-      "description": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
-      "date": "2026-12-22T09:26:52+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "FRANCE24",
       "categories": [],
       "title": "Emmanuel Macron visits French troops in Lebanon",
@@ -3654,21 +3849,6 @@
       "source": "France 24 English",
       "language": "en",
       "image": "https://s.france24.com/media/display/6fceec74-fde7-11f1-b352-216aed18483f/w:1024/p:16x9/EN-20261222-090208-090357-CS.jpg",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-      "description": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
-      "date": "2026-12-22T09:25:20+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -3885,21 +4065,6 @@
       "source": "20 Minutes",
       "language": "fr",
       "image": "https://img.20mn.fr/dwX6LcMZTA-CU6c2fLRMayk/1200x768_francois-hollande-raphael-glucksmann-ceremonie-funebre-de-l-ancien-premier-ministre-lionel-jospin-au-cimetiere-du-montparnasse-le-26-mars-2026-a-paris-en-france-pecquenard-cyril-260326jpn-pecquenard1-credit-cyril-pecquenard-sipa-2603271411",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-      "description": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
-      "date": "2026-12-22T09:07:35+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -4444,21 +4609,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "Opinions"
-      ],
-      "title": "The German government risks losing the public on foreign policy",
-      "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-      "description": "The political centre has lost the language of peace to the fringes on the right and left.",
-      "date": "2026-12-22T08:18:29+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
@@ -4482,21 +4632,6 @@
       "source": "Courrier international",
       "language": "fr",
       "image": "https://focus.courrierinternational.com/2026/12/02/0/0/5199/3466/644/0/60/0/0637bd2_upload-1-nwihp2rcsbl9-pexels-liza-summer-6383282.jpg",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-      "description": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
-      "date": "2026-12-22T08:14:20+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -4722,21 +4857,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "MERS cases confirmed in China: Here’s what you need to know",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-      "description": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
-      "date": "2026-12-22T07:55:59+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Nelly Lesage",
       "categories": [
         "Aérospatiale",
@@ -4875,21 +4995,6 @@
       "date": "2026-12-22T07:44:00+00:00",
       "source": "DW Español",
       "language": "es",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Famine to hit several areas of South Sudan imminently, experts warn",
-      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-      "description": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
-      "date": "2026-12-22T07:43:20+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
       "image": "",
       "kind": "presse"
     },
@@ -5073,21 +5178,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "As the AfD enters power, some in eastern Germany organise to resist",
-      "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-      "description": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
-      "date": "2026-12-22T07:05:48+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Maxime Claudel",
       "categories": [
         "Jeux Vidéo",
@@ -5103,21 +5193,6 @@
       "source": "Numerama",
       "language": "fr",
       "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2025/03/zedla-film-2.jpg?resize=1200,675&key=0a424141",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-      "description": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
-      "date": "2026-12-22T07:02:18+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -5827,21 +5902,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Why cleaning human waste in Pakistan is a question of caste",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-      "description": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.",
-      "date": "2026-12-22T06:01:05+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Sam Jones",
       "categories": [
         "Spain",
@@ -6128,21 +6188,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-      "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-      "description": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
-      "date": "2026-12-22T05:30:27+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "RFI",
       "categories": [
         "Europe"
@@ -6213,21 +6258,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "UN appoints caretaker chief as search for Guterres successor stalls",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-      "description": "Catherine Pollard will serve as caretaker UN secretary-general from January 1.",
-      "date": "2026-12-22T05:11:45+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Lachs und Antibiotika: Was nicht auf der Verpackung steht",
       "url": "https://www.dw.com/de/lachs-und-antibiotika-was-nicht-auf-der-verpackung-steht/a-80260986?maca=de-rss-de-all-1119-rdf",
@@ -6235,21 +6265,6 @@
       "date": "2026-12-22T05:10:00+00:00",
       "source": "Deutsche Welle",
       "language": "de",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-      "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-      "description": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
-      "date": "2026-12-22T05:06:16+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
       "image": "",
       "kind": "presse"
     },
@@ -6269,21 +6284,6 @@
       "language": "de",
       "image": "",
       "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-      "description": "The death toll from flash floods in Ecuador has more than doubled to 19.",
-      "date": "2026-12-22T05:05:02+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
     },
     {
       "audio_url": "",
@@ -16671,9 +16671,9 @@
       "kind": "presse",
       "ok": true,
       "count": 25,
-      "updated_at": "2026-12-22T11:50:19.928046+00:00",
-      "success_at": "2026-12-22T11:50:19.928046+00:00",
-      "last_slot": "2026-12-22:8"
+      "updated_at": "2026-12-23T03:25:36.591189+00:00",
+      "success_at": "2026-12-23T03:25:36.591189+00:00",
+      "last_slot": "2026-12-23:6"
     },
     {
       "source": "France 24 English",
