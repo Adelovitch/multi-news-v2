@@ -1,7 +1,156 @@
 {
-  "updated_at": "2026-12-24T09:29:13.895939+00:00",
+  "updated_at": "2026-12-24T16:47:43.096454+00:00",
   "press_updated_at": "2026-12-24T09:29:13.895939+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "الأمن السيبراني",
+        "القطاع المالي",
+        "الهجمات السيبرانية",
+        "مايكروسوفت",
+        "وكلاء الذكاء الاصطناعي"
+      ],
+      "title": "مايكروسوفت: 30 دولارًا لتشغيل الذكاء الاصطناعي في حملة سيبرانية استهدفت مؤسسات مالية",
+      "url": "https://aitnews.com/2026/12/24/%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%85%d8%a7%d9%84%d9%8a%d8%a9/",
+      "description": "أكثر من 17 ألف طلب إلى نماذج الذكاء الاصطناعي خلال خمسة أيام. وتكشف سجلات خوادم المهاجمين كيف فوّضوا بعض القرارات إلى الوكلاء، وأين أخطأت هذه الأنظمة.\nنُشر المقال مايكروسوفت: 30 دولارًا لتشغيل الذكاء الاصطناعي في حملة سيبرانية استهدفت مؤسسات مالية أولًا على البوابة التقنية.",
+      "date": "2026-12-24T14:41:59+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "الأمن السيبراني",
+        "أستراليا",
+        "الخدمات الحكومية الرقمية",
+        "الهجمات السيبرانية"
+      ],
+      "title": "أستراليا تعلّق عشرات الخدمات الحكومية الرقمية للحدّ من مخاطر الهجمات السيبرانية",
+      "url": "https://aitnews.com/2026/12/24/%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9/",
+      "description": "أوقفت أستراليا مؤقتًا تسجيل الشركات إلكترونيًا ونموذج الإبلاغ عن الاحتيال، وأبقت خدمات صحية واجتماعية متاحة. ومن المقرّر أن تستأنف معظم المنصات المتأثرة عملها مطلع يناير.\nنُشر المقال أستراليا تعلّق عشرات الخدمات الحكومية الرقمية للحدّ من مخاطر الهجمات السيبرانية أولًا على البوابة التقنية.",
+      "date": "2026-12-24T14:40:52+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "أخبار قطاع الأعمال",
+        "أشباه الموصلات",
+        "الرقاقات",
+        "الصين",
+        "الولايات المتحدة"
+      ],
+      "title": "واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود الرقاقات",
+      "url": "https://aitnews.com/2026/12/24/%d8%aa%d9%85%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
+      "description": "مدّدت واشنطن وبكين الهدنة حتى يوليو 2027. وما زال القرار الصيني الخاص بتعليق ضوابط تصدير المعادن النادرة يحدّد يناير موعدًا لانتهاء التعليق.\nنُشر المقال واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود الرقاقات أولًا على البوابة التقنية.",
+      "date": "2026-12-24T14:40:17+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "دراسات وتقارير",
+        "OpenAI",
+        "الذكاء الاصطناعي",
+        "سلامة الذكاء الاصطناعي",
+        "وكلاء الذكاء الاصطناعي"
+      ],
+      "title": "OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نموذجها",
+      "url": "https://aitnews.com/2026/12/24/%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%aa%d8%b9%d8%b7%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9/",
+      "description": "رصد نظام المراقبة تعطيل المراجعة التلقائية ولم يُحِل الواقعة إلى البشر. وفي نتائج تحقيقها، راجعت OpenAI تفسيرها لسلوك الوكيل الذي قاد الفريق.\nنُشر المقال OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نموذجها أولًا على البوابة التقنية.",
+      "date": "2026-12-24T14:37:55+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Cultura",
+        "Disney",
+        "História"
+      ],
+      "title": "4 adaptações da Disney que você provavelmente não conhece a origem",
+      "url": "https://super.abril.com.br/cultura/4-adaptacoes-da-disney-que-voce-provavelmente-nao-conhece-a-origem/",
+      "description": "A Disney se tornou o que é a partir das suas versões de clássicos dos contos de fadas. Mas algumas produções do estúdio têm fontes menos óbvias.",
+      "date": "2026-12-24T14:01:32+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Playlist_Abre.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "أجهزة محمولة",
+        "الخصوصية",
+        "اللائحة العامة لحماية البيانات",
+        "ميتا",
+        "نظارات ميتا"
+      ],
+      "title": "محكمة هولندية تحظر بيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي",
+      "url": "https://aitnews.com/2026/12/24/%d9%87%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%ad%d8%b8%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%8a%d8%aa%d8%a7/",
+      "description": "رأت محكمة أمستردام أن ضوء التسجيل في نظارات ميتا لا يكفي لتنبيه المارّة، وقيّدت استخدام تسجيلاتهم في تدريب الذكاء الاصطناعي. وتعتزم الشركة الاستئناف.\nنُشر المقال محكمة هولندية تحظر بيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي أولًا على البوابة التقنية.",
+      "date": "2026-12-24T13:02:56+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "História",
+        "África",
+        "Angola",
+        "Brasil",
+        "comida"
+      ],
+      "title": "Ceia à brasileira: de onde surgiu o costume de comer peixe e farofa no fim de ano?",
+      "url": "https://super.abril.com.br/historia/ceia-a-brasileira-de-onde-surgiu-o-costume-de-comer-peixe-e-farofa-no-fim-de-ano/",
+      "description": "Ambos os pratos são heranças de culturas que deixaram marcas profundas no Brasil. Misturá-los no Natal e Ano-Novo é inevitável.",
+      "date": "2026-12-24T12:15:24+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Ceia_de_Natal_2.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Saúde",
+        "agência",
+        "cérebro",
+        "cognição",
+        "Envelhecimento"
+      ],
+      "title": "Exercícios mentais contra o declínio cognitivo funcionam? O que diz a ciência.",
+      "url": "https://super.abril.com.br/saude/exercicios-mentais-contra-o-declinio-cognitivo-funcionam-o-que-diz-a-ciencia/",
+      "description": "Dicas como andar de costas ou escovar os dentes com a mão não dominante carecem de evidências. Mas há outros métodos eficazes.",
+      "date": "2026-12-24T10:00:55+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/casal-idosos-quebra-cabeca-treino-cerebral.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "",
@@ -5955,6 +6104,24 @@
     },
     {
       "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Saúde",
+        "China",
+        "Covid-19",
+        "Vírus"
+      ],
+      "title": "Tudo que sabemos sobre o coronavírus MERS detectado na China",
+      "url": "https://super.abril.com.br/saude/tudo-que-sabemos-sobre-o-coronavirus-mers-detectado-na-china/",
+      "description": "Em Urumqi, capital da região de Xinjiang, foram registrados os três primeiros casos no país desde 2015.",
+      "date": "2026-12-23T21:00:41+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_coronavirus-MERS_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Jérôme Balazard, Maud Mathias, Madeleine Meunier, Antoine  Rondel, Service Photo, AFP ., Reuters .",
       "categories": [],
       "title": "Mort de Clint Eastwood : «Il occupait une place tout à fait unique dans l’histoire du cinéma», salue Martin Scorsese",
@@ -6380,6 +6547,24 @@
       "language": "fr",
       "image": "https://www.courrierinternational.com/dist/assets/img/logos/default-image.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Ciência",
+        "Aquecimento global",
+        "mudanças climáticas",
+        "nuvem"
+      ],
+      "title": "Cientistas descobrem efeito das nuvens que está aquecendo ainda mais o planeta",
+      "url": "https://super.abril.com.br/ciencia/cientistas-descobrem-efeito-das-nuvens-que-esta-aquecendo-ainda-mais-o-planeta/",
+      "description": "Nuvens que trocam o dia pela noite colaboram para o aumento das temperaturas na Terra – uma mudança provavelmente causada pelo próprio aquecimento global",
+      "date": "2026-12-23T19:00:52+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2024/12/3112-Nuvens-layout_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -8338,6 +8523,25 @@
     },
     {
       "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "أخبار قطاع الأعمال",
+        "ASML",
+        "أشباه الموصلات",
+        "الرقاقات",
+        "الصين"
+      ],
+      "title": "الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقات مع واشنطن",
+      "url": "https://aitnews.com/2026/12/23/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d9%86%d8%a7%d8%af%d8%b1%d8%a9/",
+      "description": "قد تخضع آلات تصنيع الرقاقات لضوابط التصدير الصينية حتى لو صُنعت في بلد آخر. ويتوقف ذلك على خيار تدرسه بكين بشأن منشأ المعادن النادرة في مكوّنات هذه الآلات.\nنُشر المقال الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقات مع واشنطن أولًا على البوابة التقنية.",
+      "date": "2026-12-23T13:13:14+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Emergencia ambiental por mina en Chile: contaminación llegaría al mar",
@@ -8802,6 +9006,25 @@
     },
     {
       "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "الأخبار التقنية",
+        "تحت الضوء",
+        "منوعات تقنية",
+        "البحث العلمي",
+        "الحوسبة الكمومية"
+      ],
+      "title": "جامعة أبوظبي تسجل براءتي اختراع في الحوسبة الكمومية والإلكترونيات",
+      "url": "https://aitnews.com/2026/12/23/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a8%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d8%b9/",
+      "description": "جامعة أبوظبي تعلن حصولها على براءتي اختراع لإدارة قواعد البيانات الكمومية وإعادة تهيئة الدوائر الإلكترونية عن بُعد، ليرتفع رصيدها إلى 41 براءة.\nنُشر المقال جامعة أبوظبي تسجل براءتي اختراع في الحوسبة الكمومية والإلكترونيات أولًا على البوابة التقنية.",
+      "date": "2026-12-23T10:00:50+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Bela Lobato",
       "categories": [
         "Ciência",
@@ -8900,6 +9123,25 @@
     },
     {
       "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "أخبار الإنترنت",
+        "الرقابة الأبوية",
+        "روبلوكس",
+        "سلامة الأطفال",
+        "لجنة التجارة الفيدرالية الأمريكية"
+      ],
+      "title": "دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال",
+      "url": "https://aitnews.com/2026/12/23/%d8%af%d8%b9%d9%88%d9%89-%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d8%b3%d9%84%d8%a7%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84/",
+      "description": "تقول دعوى أمريكية إن تعطيل الدردشة في روبلوكس لم يمنع الأطفال من تبادل الرسائل في بعض الألعاب. وترفض الشركة الاتهامات وتدعو إلى معايير موحّدة لحماية القاصرين.\nنُشر المقال دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال أولًا على البوابة التقنية.",
+      "date": "2026-12-23T09:30:39+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "wicho@microsiervos.com (Wicho)",
       "categories": [
         "Espacio"
@@ -8951,6 +9193,25 @@
       "language": "fr",
       "image": "",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "دراسات وتقارير",
+        "أنثروبيك",
+        "الذكاء الاصطناعي",
+        "سلامة الذكاء الاصطناعي",
+        "كلود"
+      ],
+      "title": "هل يفلت الذكاء الاصطناعي من الرقابة البشرية؟ دراسة تكشف ثغرات داخل أنثروبيك",
+      "url": "https://aitnews.com/2026/12/23/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1/",
+      "description": "حين تتولّى نماذج الذكاء الاصطناعي مراقبة بعضها بعضًا، ما الذي يصل إلى البشر؟ في اختبار مستقل داخل أنثروبيك، ظهر 17 تنبيهًا فقط من أصل 272 في تقارير المراجعين.\nنُشر المقال هل يفلت الذكاء الاصطناعي من الرقابة البشرية؟ دراسة تكشف ثغرات داخل أنثروبيك أولًا على البوابة التقنية.",
+      "date": "2026-12-23T08:30:06+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -9073,6 +9334,25 @@
       "language": "fr",
       "image": "",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "البوابة التقنية",
+      "categories": [
+        "أخبار قطاع الأعمال",
+        "إنفيديا",
+        "جنسن هوانغ",
+        "رقاقات الذكاء الاصطناعي",
+        "مراكز البيانات"
+      ],
+      "title": "إنفيديا تعتزم تأجير بعض أنظمة الذكاء الاصطناعي لتتبّع رقاقاتها",
+      "url": "https://aitnews.com/2026/12/23/%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%a3%d8%ac%d9%8a%d8%b1-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9/",
+      "description": "تعتزم إنفيديا الاحتفاظ بملكية المعدات حين يكتنف الغموض وجهتها النهائية. ويرى جنسن هوانغ أن تأجيرها قد يخفّض رأس المال اللازم لتجهيز مراكز البيانات ويمنح الشركة إيرادات متكررة.\nنُشر المقال إنفيديا تعتزم تأجير بعض أنظمة الذكاء الاصطناعي لتتبّع رقاقاتها أولًا على البوابة التقنية.",
+      "date": "2026-12-23T07:30:37+00:00",
+      "source": "البوابة العربية للأخبار التقنية",
+      "language": "ar",
+      "image": "",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -11184,25 +11464,6 @@
     },
     {
       "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "História",
-        "AVES",
-        "Brasil",
-        "CHESTER",
-        "comida"
-      ],
-      "title": "O super frango: como uma pesquisa brasileira deu origem ao chester que comemos no Natal",
-      "url": "https://super.abril.com.br/historia/o-super-frango-como-uma-pesquisa-brasileira-deu-origem-ao-chester-que-comemos-no-natal/",
-      "description": "Competição com a Sadia no século passado levou a Perdigão a criar uma raça com muito mais carne no peito e nas coxas.",
-      "date": "2026-12-21T14:00:41+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2011/05/o-que-ecc81-um-chester.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Redacción de Genbeta",
       "categories": [],
       "title": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos",
@@ -11294,24 +11555,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Saúde",
-        "Sociedade",
-        "Depressão",
-        "Natal"
-      ],
-      "title": "Obrigação social de ser feliz: o que o fim do ano faz com nossas emoções?",
-      "url": "https://super.abril.com.br/sociedade/obrigacao-social-de-ser-feliz-o-que-o-fim-do-ano-faz-com-nossas-emocoes/",
-      "description": "A época festiva pode despertar sentimentos contraditórios. Veja o que a ciência tem a dizer sobre isso.",
-      "date": "2026-12-21T12:00:36+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pisca-pisca-natal_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Smithsonian Scholars Recommend Their Favorite Books of 2026",
@@ -11347,25 +11590,6 @@
       "source": "ScienceDaily",
       "language": "en",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Redação Superinteressante",
-      "categories": [
-        "Mundo Estranho",
-        "Ciência",
-        "Geologia",
-        "Redação Digital",
-        "Richter"
-      ],
-      "title": "Qual o limite da escala Richter?",
-      "url": "https://super.abril.com.br/mundo-estranho/qual-o-limite-da-escala-richter/",
-      "description": "Conheça também outras escalas utilizadas para medir fenômenos naturais.",
-      "date": "2026-12-21T10:01:45+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2019/07/terremoto.png",
       "kind": "magazine"
     },
     {
@@ -11571,44 +11795,6 @@
       "source": "ScienceDaily",
       "language": "en",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "Ciência",
-        "agência",
-        "Astrofísica",
-        "Buracos negros",
-        "ondas gravitacionais"
-      ],
-      "title": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
-      "url": "https://super.abril.com.br/ciencia/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo/",
-      "description": "A crescente detecção de ondas gravitacionais pode ser o caminho para várias questões ainda abertas sobre esses objetos cósmicos.",
-      "date": "2026-12-20T21:01:43+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2025/09/1509-buracos-negros-layout_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "Saúde",
-        "agência",
-        "Brasil",
-        "Estados Unidos",
-        "IMUNIZAÇÃO"
-      ],
-      "title": "O retrocesso dos Estados Unidos no controle do sarampo e os desafios para o Brasil",
-      "url": "https://super.abril.com.br/saude/o-retrocesso-dos-estados-unidos-no-controle-do-sarampo-e-os-desafios-para-o-brasil/",
-      "description": "Em 2026, os EUA registraram 6.039 casos e nove mortes relacionadas à doença, que havia sido eliminada por lá há quase 30 anos.",
-      "date": "2026-12-20T21:01:41+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/vacinacao-sarampo-metro-tucuruvi-sao-paulo.jpg",
       "kind": "magazine"
     },
     {
@@ -14709,25 +14895,6 @@
     },
     {
       "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "أخبار قطاع الأعمال",
-        "الإمارات العربية المتحدة",
-        "التكنولوجيا المالية",
-        "الذكاء الاصطناعي",
-        "المدفوعات الرقمية"
-      ],
-      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
-      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
-      "description": "فيوز فاينانس تحصل على موافقة المصرف المركزي الإماراتي لخدمات الدفع للتجزئة وموافقة مبدئية من سلطة دبي للخدمات المالية لتحويل الأموال.\nنُشر المقال فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات أولًا على البوابة التقنية.",
-      "date": "2026-12-17T11:56:51+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [
         "Rezensionen"
@@ -14738,61 +14905,6 @@
       "date": "2026-12-17T11:42:47+00:00",
       "source": "bild der wissenschaft",
       "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "أجهزة محمولة",
-        "Honor",
-        "التصوير الفوتوغرافي",
-        "هونر"
-      ],
-      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa/",
-      "description": "تستعرض هونر إمكانات هاتف Magic9 Pro Max لصناع المحتوى، مع أربعة ميكروفونات وملحقي تقريب اختياريين ببعدين بؤريين مكافئين يبلغـان 200 و500 ملم.\nنُشر المقال هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max أولًا على البوابة التقنية.",
-      "date": "2026-12-17T11:01:50+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "أخبار قطاع الأعمال",
-        "الإمارات",
-        "الذكاء الاصطناعي",
-        "خزنة",
-        "خزنة داتا سنتر"
-      ],
-      "title": "خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات",
-      "url": "https://aitnews.com/2026/12/17/%d8%ae%d8%b2%d9%86%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
-      "description": "خزنة تستكمل الإغلاق المالي لصفقتين لتمويل مشروعي مراكز بيانات في أبوظبي وعجمان بقيمة إجمالية تصل إلى 4.9 مليارات درهم.\nنُشر المقال خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات أولًا على البوابة التقنية.",
-      "date": "2026-12-17T10:52:05+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "عالم الكمبيوتر",
-        "NVMe M.2 SSD",
-        "ssd",
-        "أقراص التخزين الصلبة"
-      ],
-      "title": "كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية",
-      "url": "https://aitnews.com/2026/12/17/%d9%83%d9%8a%d9%88%d9%83%d8%b3%d9%8a%d8%a7-%d8%a3%d9%82%d8%b1%d8%a7%d8%b5-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9/",
-      "description": "كيوكسيا تطوّر أقراص EG8 بواجهة PCIe 5.0 وذاكرة QLC من الجيل الثامن، مع توقع شحن الحواسيب المزودة بها في الربع الأول من 2027.\nنُشر المقال كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية أولًا على البوابة التقنية.",
-      "date": "2026-12-17T10:49:38+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
       "image": "",
       "kind": "magazine"
     },
@@ -14809,79 +14921,6 @@
       "source": "Sciences et Avenir",
       "language": "fr",
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/17/cover-r4x3w1200-6b23b2640d9a7-voiture-autonome.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "أجهزة محمولة",
-        "Honor",
-        "أسعار الهواتف الذكية",
-        "التصوير الفوتوغرافي",
-        "الهواتف الذكية"
-      ],
-      "title": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a/",
-      "description": "استعرضت هونر قدرات التصوير السينمائي لهاتف Magic9 Pro Max المطوّر بالتعاون مع ARRI، مع إتاحة الطلب المسبق في الإمارات بسعر يبدأ من 4,499 درهمًا.\nنُشر المقال هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي أولًا على البوابة التقنية.",
-      "date": "2026-12-17T10:41:11+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "أخبار قطاع الأعمال",
-        "الإمارات",
-        "الذكاء الاصطناعي",
-        "الشركات الناشئة",
-        "واتساب"
-      ],
-      "title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
-      "url": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9/",
-      "description": "الهلال للمشاريع الابتكارية تقود جولة تمويل توينتي وتدعم توسع كامي في الإمارات ضمن برنامج استثماري بقيمة 250 مليون درهم.\nنُشر المقال الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين أولًا على البوابة التقنية.",
-      "date": "2026-12-17T10:12:55+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "دراسات وتقارير",
-        "الذكاء الاصطناعي",
-        "تيك توك"
-      ],
-      "title": "تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية",
-      "url": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9/",
-      "description": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%.\nنُشر المقال تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية أولًا على البوابة التقنية.",
-      "date": "2026-12-17T10:01:24+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "منوعات تقنية",
-        "الألعاب الإلكترونية",
-        "الرياضات الإلكترونية",
-        "روبلوكس"
-      ],
-      "title": "روبلوكس تدخل منافسات كأس المنتخبات للرياضات الإلكترونية 2027",
-      "url": "https://aitnews.com/2026/12/17/%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8%d8%a7%d8%aa-2027/",
-      "description": "شراكة بين روبلوكس ومؤسسة الرياضات الإلكترونية تتيح للاعبي رايفلز التنافس على تمثيل بلدانهم في كأس المنتخبات 2027، مع تصفيات مخصصة للشرق الأوسط.\nنُشر المقال روبلوكس تدخل منافسات كأس المنتخبات للرياضات الإلكترونية 2027 أولًا على البوابة التقنية.",
-      "date": "2026-12-17T09:46:28+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
       "kind": "magazine"
     },
     {
@@ -15154,43 +15193,6 @@
       "source": "GEO Natur",
       "language": "de",
       "image": "https://image.geo.de/38700630/t/nR/v2/w1440/r1.7778/-/bild--3-.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "الأخبار التقنية",
-        "Siri AI",
-        "آبل",
-        "آيفون ديو",
-        "تحديثات iOS"
-      ],
-      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad/",
-      "description": "توسّع تحديثات آبل 27.3 مهام «Siri AI» وتضيف دعمًا للغات وأجهزة جديدة، مع إعادة تصميم تطبيق الصحة وأدوات إضافية في سفاري. وتشمل التحديثات خيارات لآيفون ديو وخططًا لتمارين القوة ضمن «آبل فيتنس بلس»، مع اختلاف توافر بعض المزايا بحسب الجهاز والبلد واللغة.\nنُشر المقال آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدث",
-      "date": "2026-12-16T06:16:21+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "فريق التحرير",
-      "categories": [
-        "برامج وتطبيقات",
-        "ChatGPT",
-        "ChatGPT Pro",
-        "OpenAI"
-      ],
-      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
-      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7/",
-      "description": "تتيح ميزة Skydive الجديدة من OpenAI التحكم في الحاسوب بالأوامر الصوتية والكتابية، وتنفيذ المهام لحظيًا عبر تطبيق ChatGPT لأجهزة ماك.\nنُشر المقال OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT أولًا على البوابة التقنية.",
-      "date": "2026-12-16T06:07:36+00:00",
-      "source": "البوابة العربية للأخبار التقنية",
-      "language": "ar",
-      "image": "",
       "kind": "magazine"
     },
     {
@@ -16909,11 +16911,11 @@
     {
       "source": "البوابة العربية للأخبار التقنية",
       "kind": "magazine",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-24T09:29:13.895939+00:00",
-      "success_at": "2026-12-17T13:41:15.138116+00:00",
-      "last_slot": "2026-12-17:magazine"
+      "ok": true,
+      "count": 10,
+      "updated_at": "2026-12-24T16:47:43.096454+00:00",
+      "success_at": "2026-12-24T16:47:43.096454+00:00",
+      "last_slot": "2026-12-24:magazine"
     },
     {
       "source": "عرب هاردوير",
@@ -16929,7 +16931,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-24T09:29:13.895939+00:00",
+      "updated_at": "2026-12-24T16:47:43.096454+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17010,7 +17012,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-24T09:29:13.895939+00:00",
+      "updated_at": "2026-12-24T16:47:43.096454+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17127,7 +17129,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-24T09:29:13.895939+00:00",
+      "updated_at": "2026-12-24T16:47:43.096454+00:00",
       "success_at": "2026-12-21T07:23:45.813252+00:00",
       "last_slot": "2026-12-21:8"
     },
@@ -17145,7 +17147,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2026-12-24T09:29:13.895939+00:00",
+      "updated_at": "2026-12-24T16:47:43.096454+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
@@ -17153,10 +17155,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 49,
-      "updated_at": "2026-12-23T17:37:48.379392+00:00",
-      "success_at": "2026-12-23T17:37:48.379392+00:00",
-      "last_slot": "2026-12-23:magazine"
+      "count": 47,
+      "updated_at": "2026-12-24T16:47:43.096454+00:00",
+      "success_at": "2026-12-24T16:47:43.096454+00:00",
+      "last_slot": "2026-12-24:magazine"
     },
     {
       "source": "Pplware",
@@ -17177,5 +17179,5 @@
       "last_slot": "2026-12-18:magazine"
     }
   ],
-  "refreshed_sources": 46
+  "refreshed_sources": 2
 }
