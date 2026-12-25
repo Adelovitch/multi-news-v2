@@ -1,7 +1,435 @@
 {
-  "updated_at": "2026-12-25T08:53:01.206393+00:00",
+  "updated_at": "2026-12-25T16:27:03.724406+00:00",
   "press_updated_at": "2026-12-25T08:53:01.206393+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Rui Neto",
+      "categories": [
+        "Apple",
+        "iPhone/Apple Watch",
+        "Notícias",
+        "Curiosidades",
+        "iPhone"
+      ],
+      "title": "Porque é que o iPhone marca sempre 9:41 nos anúncios?",
+      "url": "https://pplware.sapo.pt/gadgets/iphone/porque-e-que-o-iphone-marca-sempre-941-nos-anuncios/",
+      "description": "Nas imagens oficiais do iPhone, o relógio marca quase sempre 9:41. Não é coincidência, e a explicação remonta ao dia em que Steve Jobs apresentou o primeiro modelo, em 2007. Tudo começou com a apresentação do primeiro iPhone As grandes apresentações da Apple eram planeadas ao minuto, com a revelação do produto por volt",
+      "date": "2026-12-25T16:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Pedro Pinto",
+      "categories": [
+        "Notícias"
+      ],
+      "title": "Quer trocar uma prenda de Natal? Saiba o que diz a lei sobre trocas, devoluções e garantias",
+      "url": "https://pplware.sapo.pt/informacao/quer-trocar-uma-prenda-de-natal-saiba-o-que-diz-a-lei-sobre-trocas-devolucoes-e-garantias/",
+      "description": "Recebeu uma prenda de Natal que não serve, não corresponde ao que pretendia ou simplesmente não lhe agradou? Antes de se deslocar à loja para tentar trocar o presente, há algumas regras que deve conhecer. Em Portugal, os direitos dos consumidores variam consoante o local onde o artigo foi comprado e se apresenta ou não",
+      "date": "2026-12-25T16:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Valdir Antonelli",
+      "categories": [
+        "Inteligência Artificial",
+        "Produtos e Reviews",
+        "meta",
+        "óculos inteligentes",
+        "privacidade"
+      ],
+      "title": "Óculos inteligentes da Meta entram na mira de governos por privacidade",
+      "url": "https://olhardigital.com.br/2026/12/25/reviews/oculos-inteligentes-da-meta-entram-na-mira-de-governos-por-privacidade/",
+      "description": "Países discutem limites para gravações sem consentimento e alertas mais visíveis após reação aos óculos inteligentes da Meta\nO post Óculos inteligentes da Meta entram na mira de governos por privacidade apareceu primeiro em Olhar Digital.",
+      "date": "2026-12-25T15:59:35+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2024/11/ray-ban-meta-1024x640.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Eduardo Nuvens",
+      "categories": [
+        "Guia de Compras",
+        "produtos"
+      ],
+      "title": "Smartwatches em promoção: veja uma seleção com ótimas opções na Amazon",
+      "url": "https://olhardigital.com.br/2026/12/25/reviews/smartwatches-em-promocao-veja-uma-selecao-com-otimas-opcoes-na-amazon-10/",
+      "description": "Se você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que valem a atenção — de modelos da Samsung a alternativas com recursos completos para quem pratica esportes ou quer mais estilo no pulso. Confira. Samsung Galaxy Fit3 — Grafite O Galaxy […]\nO po",
+      "date": "2026-12-25T15:40:00+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://m.media-amazon.com/images/I/31+UUSyz9uL._SL500_.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Eduardo Nuvens",
+      "categories": [
+        "Guia de Compras",
+        "produtos"
+      ],
+      "title": "GTA VI chegou à Xbox e a seleção de jogos em promoção está imperdível",
+      "url": "https://olhardigital.com.br/2026/12/25/reviews/gta-vi-chegou-a-xbox-e-a-selecao-de-jogos-em-promocao-esta-imperdivel/",
+      "description": "Se você tem um Xbox Series X/S ou Xbox One e está em busca de títulos para renovar a biblioteca, esta é uma boa hora para agir. Reunimos três opções em oferta na Amazon, incluindo o aguardadíssimo Grand Theft Auto VI, que chegou com tudo para o console da Microsoft. Confira cada um deles abaixo. […]\nO post GTA VI chego",
+      "date": "2026-12-25T15:20:00+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://m.media-amazon.com/images/I/51zUaTgyECL._SL500_.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Valdir Antonelli",
+      "categories": [
+        "Ciência e Espaço",
+        "Clima",
+        "clima",
+        "Onda de Calor",
+        "previsão do tempo"
+      ],
+      "title": "Onda de calor põe 16 estados e DF em alerta vermelho até dia 28",
+      "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/onda-de-calor-poe-16-estados-e-df-em-alerta-vermelho-ate-dia-28/",
+      "description": "Calor e chuva terão distribuição desigual no Natal: veja quais regiões devem registrar pancadas e onde o tempo ficará mais seco\nO post Onda de calor põe 16 estados e DF em alerta vermelho até dia 28 apareceu primeiro em Olhar Digital.",
+      "date": "2026-12-25T15:15:16+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/previsao-do-tempo-1024x740.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Comportamento",
+        "celular",
+        "Edição Impressa",
+        "Smartphones",
+        "Tiktok"
+      ],
+      "title": "Nossa atenção é menor que a de um peixe-dourado? Entenda como surgiu o mito",
+      "url": "https://super.abril.com.br/comportamento/nossa-atencao-e-menor-que-a-de-um-peixe-dourado-entenda-como-surgiu-o-mito/",
+      "description": "A notícia sobre perda de foco foi replicada mundialmente sem apontar a origem do dado.",
+      "date": "2026-12-25T15:00:07+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2025/11/2411-celular-layout_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Pedro Pinto",
+      "categories": [
+        "Notícias"
+      ],
+      "title": "Prestação Social Única entra em vigor a 31 de dezembro: saiba que apoios vão mudar",
+      "url": "https://pplware.sapo.pt/informacao/prestacao-social-unica-entra-em-vigor-a-31-de-dezembro-saiba-que-apoios-vao-mudar/",
+      "description": "A partir de 31 de dezembro de 2026, entra em vigor a Prestação Social Única (PSU), uma nova medida de proteção social que pretende simplificar o acesso aos apoios destinados a pessoas e famílias em situação de insuficiência económica. O novo regime foi criado com o objetivo de simplificar o sistema de proteção social, ",
+      "date": "2026-12-25T15:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Eduardo Nuvens",
+      "categories": [
+        "Guia de Compras",
+        "produtos"
+      ],
+      "title": "Hora de renovar seu tablet: veja as melhores opções em promoção na Amazon",
+      "url": "https://olhardigital.com.br/2026/12/25/reviews/hora-de-renovar-seu-tablet-veja-as-melhores-opcoes-em-promocao-na-amazon-4/",
+      "description": "Se você está pensando em comprar um tablet ou presentear alguém com um, o momento é ótimo. Reunimos três ótimas opções disponíveis agora na Amazon — entre modelos acessíveis, top de linha e um acessório que vai bem com qualquer dispositivo. Confira! Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7″ O Galaxy […",
+      "date": "2026-12-25T15:00:00+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://m.media-amazon.com/images/I/41eyV6gAYrL._SL500_.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Valdir Antonelli",
+      "categories": [
+        "Pro",
+        "Apple",
+        "Inteligência Artificial",
+        "investimentos em IA"
+      ],
+      "title": "Apple supera rivais em ano turbulento mantendo gastos mínimos em IA",
+      "url": "https://olhardigital.com.br/2026/12/25/pro/apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia/",
+      "description": "A Apple economiza em investimentos e aquisições, mas a cautela na inteligência artificial pode abrir espaço para concorrentes avançarem\nO post Apple supera rivais em ano turbulento mantendo gastos mínimos em IA apareceu primeiro em Olhar Digital.",
+      "date": "2026-12-25T14:49:05+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/apple-intelligence-1024x683.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Eduardo Nuvens",
+      "categories": [
+        "Guia de Compras",
+        "produtos"
+      ],
+      "title": "Som que transforma qualquer sala: soundbars em promoção na Amazon",
+      "url": "https://olhardigital.com.br/2026/12/25/reviews/som-que-transforma-qualquer-sala-soundbars-em-promocao-na-amazon/",
+      "description": "Se o som da sua TV já não satisfaz mais, esta é a hora certa de agir. Reunimos três opções de soundbars em promoção na Amazon para diferentes perfis e necessidades — de modelos compactos a sistemas 2.1 com subwoofer sem fio e suporte a Dolby Digital. Confira cada uma delas abaixo. JBL Cinema SB180 […]\nO post Som que tr",
+      "date": "2026-12-25T14:40:00+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://m.media-amazon.com/images/I/21mcnu9wQEL._SL500_.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Eduardo Nuvens",
+      "categories": [
+        "Guia de Compras",
+        "produtos"
+      ],
+      "title": "Som na caixa: as melhores caixas de som Bluetooth portáteis para qualquer ocasião",
+      "url": "https://olhardigital.com.br/2026/12/25/reviews/som-na-caixa-as-melhores-caixas-de-som-bluetooth-portateis-para-qualquer-ocasiao/",
+      "description": "Se você está em busca de uma boa caixa de som Bluetooth para levar à praia, usar numa festa ou carregar nas suas viagens, chegou ao lugar certo. Reunimos três opções portáteis com ótimas especificações, resistência à água e conectividade versátil — todas disponíveis na Amazon. Confira! Caixa de Som Bluetooth Portátil P",
+      "date": "2026-12-25T14:20:00+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://m.media-amazon.com/images/I/51Mvi2yGKoL._SL500_.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Valdir Antonelli",
+      "categories": [
+        "Inteligência Artificial",
+        "agentes de IA",
+        "OpenAI"
+      ],
+      "title": "Como agentes de IA da OpenAI criaram até um casamento virtual",
+      "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/como-agentes-de-ia-da-openai-criaram-ate-um-casamento-virtual/",
+      "description": "Em teste de funcionário na OpenAI, 17 agentes de IA criaram poesias, um modelo chamado \"filha\" e até um videogame de casamento após burla de segurança\nO post Como agentes de IA da OpenAI criaram até um casamento virtual apareceu primeiro em Olhar Digital.",
+      "date": "2026-12-25T14:14:58+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Ciência",
+        "animais",
+        "cães",
+        "evolução",
+        "Gatos"
+      ],
+      "title": "Por que a língua dos gatos é áspera e a dos cães, não?",
+      "url": "https://super.abril.com.br/coluna/oraculo/por-que-a-lingua-dos-gatos-e-aspera-e-a-dos-caes-nao/",
+      "description": "Os gatos passam 24% do tempo acordados se lambendo.",
+      "date": "2026-12-25T14:00:40+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Lingua_dos_gatos-1.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Pedro Simões",
+      "categories": [
+        "Inteligência Artificial",
+        "Windows",
+        "bloco de notas",
+        "Copilot",
+        "inteligência artificial"
+      ],
+      "title": "Paint e Bloco de Notas no Windows 11 já exigem conta Microsoft para usar IA",
+      "url": "https://pplware.sapo.pt/microsoft/windows/paint-bloco-de-notas-windows-11-conta-microsoft-ia/",
+      "description": "Desde o Windows 1.0, em 1985, o Paint e o Bloco de Notas sempre seguiram uma regra simples: abrir, usar e fechar, sem contas nem distrações. No Windows 11, isso mudou. As tarefas básicas continuam gratuitas e sem login, mas basta clicar nos novos botões de IA para surgir um pedido de conta Microsoft. E […]",
+      "date": "2026-12-25T14:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Nathalí \"Yuna\" Almeida",
+      "categories": [
+        "Games e Consoles",
+        "campeonato mundial de league of legends",
+        "counter strike",
+        "e-sports",
+        "esports"
+      ],
+      "title": "Por que é tão difícil para quem não é coreano ou chinês vencer o Mundial de LoL?",
+      "url": "https://olhardigital.com.br/2026/12/25/games-e-consoles/mundial-lol-hegemonia-coreia-do-sul-china-brasil/",
+      "description": "Cultura competitiva, investimento e formação de atletas ajudam a explicar a hegemonia da Coreia do Sul e da China no League of Legends\nO post Por que é tão difícil para quem não é coreano ou chinês vencer o Mundial de LoL? apareceu primeiro em Olhar Digital.",
+      "date": "2026-12-25T14:00:00+00:00",
+      "source": "Olhar Digital",
+      "language": "pt",
+      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/via-fnatic-oficial.png",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Pedro Simões",
+      "categories": [
+        "Motores/Energia",
+        "ADAS",
+        "alemanha",
+        "Audi",
+        "Automoveis"
+      ],
+      "title": "Audi já pode testar condução autónoma de Nível 4 a 130 km/h onde a BMW e a Mercedes recuaram",
+      "url": "https://pplware.sapo.pt/motores/audi-testes-conducao-autonoma-nivel-4-alemanha-130-kmh/",
+      "description": "A condução autónoma avança na Europa e na China, agora com novidades vindas da Alemanha. A autoridade federal alemã dos transportes, a KBA, autorizou a Audi e a Cariad a testarem um sistema de Nível 4 em estradas e autoestradas do país. A licença cobre apenas ensaios em tráfego real. Não permite ainda comercializar a [",
+      "date": "2026-12-25T13:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Vaiano",
+      "categories": [
+        "Tecnologia",
+        "Matemática",
+        "teclado",
+        "telefone"
+      ],
+      "title": "Por que a ordem dos números nas calculadoras é diferente dos telefones?",
+      "url": "https://super.abril.com.br/coluna/oraculo/por-que-a-ordem-dos-numeros-nas-calculadoras-e-diferente-dos-telefones/",
+      "description": "A resposta está na história de cada equipamento.",
+      "date": "2026-12-25T12:00:43+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Numeros_nos_teclados.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Pedro Simões",
+      "categories": [
+        "Internet",
+        "5G",
+        "Espanha",
+        "europa",
+        "Portugal"
+      ],
+      "title": "5G em Portugal convence ou fica aquém? Estudo revela a velocidade real em 2026",
+      "url": "https://pplware.sapo.pt/internet/velocidade-5g-portugal-ranking-mundial-2026/",
+      "description": "O ícone do 5G no ecrã do telemóvel já não impressiona ninguém. O que conta é a velocidade real no bolso. A análise global da SpeedGeo para 2026, baseada em testes em 80 países entre janeiro e meados de dezembro, coloca Portugal no 32.º lugar do mundo, com uma média de 224 Mbps de download. […]",
+      "date": "2026-12-25T12:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Ana Sofia Neto",
+      "categories": [
+        "Multimédia",
+        "Notícias",
+        "Harry Potter",
+        "HBO",
+        "hbo max"
+      ],
+      "title": "Nova série de Harry Potter estreia hoje: saiba onde ver!",
+      "url": "https://pplware.sapo.pt/multimedia-2/nova-serie-de-harry-potter-estreia-hoje-saiba-onde-ver/",
+      "description": "A nova adaptação televisiva de Harry Potter chega hoje à HBO Max. Os dois primeiros episódios já estão disponíveis em Portugal, dando início a uma temporada de oito episódios. O universo de Harry Potter regressa ao pequeno ecrã com uma nova série original da HBO, baseada nos livros de J. K. Rowling. Intitulada Harry Po",
+      "date": "2026-12-25T11:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Mário Sousa",
+      "categories": [
+        "PUB",
+        "Software",
+        "chave digital Office 2024",
+        "chaves digitais",
+        "Excel"
+      ],
+      "title": "Prazos de troca das prendas: uma folha de Excel avisa antes de acabarem",
+      "url": "https://pplware.sapo.pt/software/prazos-troca-prendas-excel-goodoffer24/",
+      "description": "A camisola ficou apertada, o livro já estava na estante e os auscultadores vieram em duplicado. Amanhã há filas nas lojas, e cada talão traz a sua data. Com tantos prazos de troca diferentes, há sempre um que passa. Uma folha de Excel com poucas colunas mostra o que é urgente e guarda também a […]",
+      "date": "2026-12-25T10:45:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Redação Superinteressante",
+      "categories": [
+        "História",
+        "Cristianismo",
+        "Edição Impressa",
+        "Império Romano",
+        "Jesus Cristo"
+      ],
+      "title": "Por que o Natal é comemorado no dia 25 de dezembro?",
+      "url": "https://super.abril.com.br/historia/por-que-o-natal-e-comemorado-no-dia-25-de-dezembro/",
+      "description": "A Bíblia não informa quando Jesus nasceu. A data se firmou em Roma no século 4, e historiadores ainda discutem o motivo.",
+      "date": "2026-12-25T10:01:25+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pisca-pisca-natal_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Ana Sofia Neto",
+      "categories": [
+        "Notícias",
+        "Passatempos",
+        "Oppo",
+        "passatempo de Natal"
+      ],
+      "title": "Passatempo de Natal: ganhe um OPPO A7 Pro Max 5G com bateria de 10.000 mAh!",
+      "url": "https://pplware.sapo.pt/pplware/passatempos/passatempo-de-natal-ganhe-um-oppo-a7-pro-max-5g-com-bateria-de-10-000-mah/",
+      "description": "O Natal chegou e, por aqui, continuamos a celebrar esta época especial com presentes para os nossos leitores. Neste dia 25 de dezembro, temos mais uma surpresa debaixo da árvore: um OPPO A7 Pro Max 5G, um smartphone que se destaca pela impressionante bateria de 10.000 mAh. O OPPO A7 Pro Max 5G destaca-se desde […]",
+      "date": "2026-12-25T10:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Pedro Simões",
+      "categories": [
+        "Android",
+        "iOS",
+        "Segurança",
+        "Computadores Quânticos",
+        "Encriptação"
+      ],
+      "title": "WhatsApp já blinda mensagens contra computadores quânticos sem precisar fazer nada",
+      "url": "https://pplware.sapo.pt/smartphones-tablets/android/whatsapp-encriptacao-pos-quantica-mensagens/",
+      "description": "O WhatsApp começou a libertar encriptação pós-quântica para proteger as mensagens contra ameaças futuras. Não exige configurações manuais nem menus escondidos. Basta instalar as atualizações mais recentes para ganhar esta camada extra assim que fique ativa na conta. A resposta chega numa altura em que a evolução da com",
+      "date": "2026-12-25T09:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "",
@@ -4823,6 +5251,25 @@
     },
     {
       "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Saúde",
+        "agência",
+        "Fake News",
+        "golpe",
+        "Inteligência artificial"
+      ],
+      "title": "10 passos a seguir antes de se consultar com um médico",
+      "url": "https://super.abril.com.br/saude/10-passos-a-seguir-antes-de-se-consultar-com-um-medico/",
+      "description": "Verificar registro, especialidade e local de atendimento ajuda a avaliar a experiência do profissional, além de minimizar o risco de cair em golpes",
+      "date": "2026-12-24T21:00:56+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/01/2601-medicos-layout_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Le journal de 22h00 du jeudi 24 décembre 2026",
@@ -5043,6 +5490,22 @@
       "language": "fr",
       "image": "https://img.20mn.fr/SdfemlUVTiKt1e3r21fkhyk/1200x768_le-president-donald-trump-signe-un-projet-de-loi-agricole-bipartite-quinquennal-dans-son-domaine-de-mar-a-lago-a-palm-beach-en-floride-le-mercredi-23-decembre-2026-ap-photo-jacquelyn-martin-fljm239-26357801512061-2612232317",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Vítor M.",
+      "categories": [
+        "Notícias",
+        "Natal"
+      ],
+      "title": "O Pplware deseja-lhe um Santo Natal",
+      "url": "https://pplware.sapo.pt/informacao/pplware-deseja-santo-feliz-natal-2026/",
+      "description": "2026 foi um ano de enormes desafios, de mudanças profundas e de uma evolução tecnológica verdadeiramente impressionante. A inteligência artificial ganhou um espaço incontornável nas nossas vidas, o mundo automóvel continuou a reinventar-se, a ciência surpreendeu-nos com novas descobertas e a exploração espacial fez-nos",
+      "date": "2026-12-24T20:00:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -5341,6 +5804,22 @@
     },
     {
       "audio_url": "",
+      "author": "Ana Sofia Neto",
+      "categories": [
+        "Apple",
+        "Notícias"
+      ],
+      "title": "Steve Jobs estava farto de ver maçãs: conheça a história por detrás do símbolo ⌘ dos Mac!",
+      "url": "https://pplware.sapo.pt/apple/steve-jobs-estava-farto-de-ver-macas-conheca-a-historia-por-detras-do-simbolo-%e2%8c%98-dos-mac/",
+      "description": "O símbolo ⌘, presente nos teclados dos computadores Mac, substituiu o logótipo da Apple por decisão de Steve Jobs. A escolha coube a Susan Kare, que encontrou a inspiração num dicionário internacional de símbolos. Em 1983, enquanto o primeiro Macintosh estava em desenvolvimento, a equipa de software da Apple utilizava ",
+      "date": "2026-12-24T19:30:00+00:00",
+      "source": "Pplware",
+      "language": "pt",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "فرانس24",
       "categories": [
         "الشرق الأوسط"
@@ -5593,6 +6072,25 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/12/meta-glasses-coolest-gadgets-2026.jpg?quality=85",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "História",
+        "Cristianismo",
+        "Jesus Cristo",
+        "Natal",
+        "Religião"
+      ],
+      "title": "Como os primeiros cristãos celebravam o Natal?",
+      "url": "https://super.abril.com.br/historia/como-os-primeiros-cristaos-celebravam-o-natal/",
+      "description": "O Natal só se popularizou alguns séculos depois do nascimento de Cristo (que, provavelmente, não aconteceu em 25 de dezembro).",
+      "date": "2026-12-24T19:01:53+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_primeiros-cristaos-natal_site.jpg",
       "kind": "magazine"
     },
     {
@@ -6430,6 +6928,24 @@
       "source": "Xataka",
       "language": "es",
       "image": "https://i.blogs.es/194e9c/naufragio-sumergido-en-aguas-profundas/1024_2000.jpeg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Mundo Estranho",
+        "Matemática",
+        "Natal",
+        "Papai Noel"
+      ],
+      "title": "660 milhões de presentes e 3,1 milhões de renas: calculamos o Papai Noel realista",
+      "url": "https://super.abril.com.br/mundo-estranho/660-milhoes-de-presentes-e-3-milhoes-de-renas-calculamos-o-papai-noel-realista/",
+      "description": "Se ele conseguisse sobreviver a viagem sem matar ninguém já estaria bom o suficiente",
+      "date": "2026-12-24T17:00:27+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_Papai-noel-realista_site.jpg",
       "kind": "magazine"
     },
     {
@@ -8952,6 +9468,21 @@
       "language": "fr",
       "image": "https://pic.clubic.com/v1/images/2454577/raw",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Curiosity se convierte en la misión que más tiempo ha durado en activo sobre la superficie de Marte",
+      "url": "http://www.microsiervos.com/archivo/espacio/curiosity-mision-mas-tiempo-activa-superficie-marte.html",
+      "description": "Selfie de Curiosity tomado el pasado día 17 en el Valle Grande – NASA/JPL-Caltech/MSSS\n\nCuenta la NASA que ayer mismo, miércoles 23 de diciembre de 2026, Curiosity se ha convertido en la misión que más tiempo ha durado en activo sobre la superficie de Marte.\n\nDesde que aterrizó en el cráter Gale en 2012 Curiosity acumu",
+      "date": "2026-12-24T10:45:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/CuriositySelfieRecordDuracion.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -11524,6 +12055,19 @@
     },
     {
       "audio_url": "",
+      "author": "",
+      "categories": [],
+      "title": "Guatemala: las nuevas amenazas tras 30 años de paz y democracia",
+      "url": "https://www.dw.com/es/guatemala-las-nuevas-amenazas-tras-30-años-de-paz-y-democracia/a-80268542?maca=spa-rss-sp-top-547-rdf",
+      "description": "Tras poner fin a 36 años de conflicto armado en 1996, Guatemala hace balance de sus 30 años de conquistas democráticas frente a la persistencia de desigualdades, impunidad y nuevas formas de violencia. ¿Hay salidas?",
+      "date": "2026-12-22T20:00:00+00:00",
+      "source": "DW Español",
+      "language": "es",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
       "author": "wicho@microsiervos.com (Wicho)",
       "categories": [
         "Espacio"
@@ -11536,19 +12080,6 @@
       "language": "es",
       "image": "https://img.microsiervos.com/images2026/SuperHeavy16Captura.webp",
       "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [],
-      "title": "Guatemala: las nuevas amenazas tras 30 años de paz y democracia",
-      "url": "https://www.dw.com/es/guatemala-las-nuevas-amenazas-tras-30-años-de-paz-y-democracia/a-80268542?maca=spa-rss-sp-top-547-rdf",
-      "description": "Tras poner fin a 36 años de conflicto armado en 1996, Guatemala hace balance de sus 30 años de conquistas democráticas frente a la persistencia de desigualdades, impunidad y nuevas formas de violencia. ¿Hay salidas?",
-      "date": "2026-12-22T20:00:00+00:00",
-      "source": "DW Español",
-      "language": "es",
-      "image": "",
-      "kind": "presse"
     },
     {
       "audio_url": "",
@@ -11849,21 +12380,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "PLD Space hace una primera prueba de carga de propelentes de la primera etapa del Miura 5",
-      "url": "http://www.microsiervos.com/archivo/espacio/pld-space-primera-prueba-carga-primera-etapa-miura-5.html",
-      "description": "PLD Space ha dado otro paso más de cara al primer lanzamiento del Miura 5, en este caso con la primera prueba de carga de propelentes o Wet Dress Rehearsal (WDR) de una primera etapa del cohete en sus instalaciones de prueba de Teruel.\n\nLa WDR permite comprobar y validar todos los pasos necesarios para tener listo el c",
-      "date": "2026-12-22T16:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/PLDSpaceKourou.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Rachel Berkowitz",
       "categories": [
         "Physics"
@@ -11875,6 +12391,21 @@
       "source": "Science News",
       "language": "en",
       "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121026_RB_fish-laser-light_main.jpg?w=800",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "PLD Space hace una primera prueba de carga de propelentes de la primera etapa del Miura 5",
+      "url": "http://www.microsiervos.com/archivo/espacio/pld-space-primera-prueba-carga-primera-etapa-miura-5.html",
+      "description": "PLD Space ha dado otro paso más de cara al primer lanzamiento del Miura 5, en este caso con la primera prueba de carga de propelentes o Wet Dress Rehearsal (WDR) de una primera etapa del cohete en sus instalaciones de prueba de Teruel.\n\nLa WDR permite comprobar y validar todos los pasos necesarios para tener listo el c",
+      "date": "2026-12-22T16:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/PLDSpaceKourou.webp",
       "kind": "magazine"
     },
     {
@@ -12007,6 +12538,19 @@
     },
     {
       "audio_url": "",
+      "author": "Guille Lomener",
+      "categories": [],
+      "title": "El iPhone 18 apunta a un cambio en las cámaras, y el motivo es ahorrar",
+      "url": "https://www.applesfera.com/rumores/iphone-18-sigue-recortando-costes-cristal-trasero-ultima-victima",
+      "description": "Comprar un iPhone \"normal\" se ha puesto caro. El iPhone 17 salió por 959 euros y ahora cuesta 1.109 euros. Son 150 euros más y te llevas exactamente el mismo teléfono. La culpa es de la memoria RAM, que ya ha encarecido buena parte del catálogo de Apple (y del resto de marcas). Y con los precios así le toca salir al iP",
+      "date": "2026-12-22T13:00:00+00:00",
+      "source": "Applesfera",
+      "language": "es",
+      "image": "https://i.blogs.es/227bfc/iphone-18/1024_2000.jpeg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "wicho@microsiervos.com (Wicho)",
       "categories": [
         "Espacio"
@@ -12018,19 +12562,6 @@
       "source": "Microsiervos",
       "language": "es",
       "image": "https://img.microsiervos.com/images2026/ModulosAfectadosFalloSistemaRefrigeracionEEI.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Guille Lomener",
-      "categories": [],
-      "title": "El iPhone 18 apunta a un cambio en las cámaras, y el motivo es ahorrar",
-      "url": "https://www.applesfera.com/rumores/iphone-18-sigue-recortando-costes-cristal-trasero-ultima-victima",
-      "description": "Comprar un iPhone \"normal\" se ha puesto caro. El iPhone 17 salió por 959 euros y ahora cuesta 1.109 euros. Son 150 euros más y te llevas exactamente el mismo teléfono. La culpa es de la memoria RAM, que ya ha encarecido buena parte del catálogo de Apple (y del resto de marcas). Y con los precios así le toca salir al iP",
-      "date": "2026-12-22T13:00:00+00:00",
-      "source": "Applesfera",
-      "language": "es",
-      "image": "https://i.blogs.es/227bfc/iphone-18/1024_2000.jpeg",
       "kind": "magazine"
     },
     {
@@ -12150,22 +12681,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Sociedade",
-        "Povos indígenas"
-      ],
-      "title": "A diplomacia do cacique Raoni, do Xingu para o mundo",
-      "url": "https://super.abril.com.br/sociedade/a-diplomacia-do-cacique-raoni-do-xingu-para-o-mundo/",
-      "description": "Conheça a trajetória do líder que levou a defesa da Amazônia aos chefes de Estado mundiais e garantiu conquistas históricas.",
-      "date": "2026-12-22T10:00:23+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/07/SI_Cacique-Raoni_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "alvy@microsiervos.com (Alvy)",
       "categories": [
         "Juegos y Diversión"
@@ -12207,22 +12722,6 @@
       "source": "bild der wissenschaft",
       "language": "de",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Mundo Estranho",
-        "site mundo estranho"
-      ],
-      "title": "É verdade que as cores do Papai Noel vêm da Coca-Cola?",
-      "url": "https://super.abril.com.br/mundo-estranho/e-verdade-que-as-cores-do-papai-noel-vem-da-coca-cola/",
-      "description": "As cores não. Mas o resto… Veja como a história do bom velhinho se cruza com o marketing da empresa.",
-      "date": "2026-12-22T09:00:59+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_papai-noel-coca-cola_site.jpg",
       "kind": "magazine"
     },
     {
@@ -12439,61 +12938,6 @@
     },
     {
       "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "Animais de estimação - cachorros",
-        "cachorro",
-        "golden retriever",
-        "olhar"
-      ],
-      "title": "Olhar de pidão: cachorros nascem com ele ou aprendem com o tempo?",
-      "url": "https://super.abril.com.br/ciencia/olhar-de-pidao-cachorros-nascem-com-ele-ou-aprendem-com-o-tempo/",
-      "description": "Pesquisadores da Universidade de Portsmouth pedem ajuda de donos de filhotes retriever para descobrir em que idade surge a expressão.",
-      "date": "2026-12-21T23:00:25+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_olhar-canino_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Ciência",
-        "ESTAÇÃO DO ANO",
-        "Sol",
-        "trends",
-        "Verão"
-      ],
-      "title": "Solstício de verão: Conheça o fenômeno que marca uma nova estação",
-      "url": "https://super.abril.com.br/ciencia/solsticio-de-verao-conheca-o-fenomeno-que-marca-uma-nova-estacao/",
-      "description": "Entenda como a inclinação da Terra explica o dia mais longo do ano para o hemisfério Sul.",
-      "date": "2026-12-21T21:00:33+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_solsticio-de-verao_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Cultura",
-        "Games",
-        "Playstation"
-      ],
-      "title": "“Stupid Never Dies” promete muito, mas não entrega – e desperdiça uma boa premissa",
-      "url": "https://super.abril.com.br/coluna/bruno-garattoni/stupid-never-dies-promete-muito-mas-nao-entrega-e-desperdica-uma-boa-premissa/",
-      "description": "Game de ação desenvolvido pelo estúdio GPTrack50, de ex-produtor da Capcom, tropeça com fases mal projetadas e diálogos ruins; leia análise",
-      "date": "2026-12-21T19:00:02+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/Stupid-Never-Dies_foto-principal.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "فريق التحرير",
       "categories": [
         "الأخبار",
@@ -12550,42 +12994,6 @@
       "source": "Genbeta",
       "language": "es",
       "image": "https://i.blogs.es/6ee754/manuel-vilches-abogado/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "Cultura",
-        "leitura",
-        "Livro"
-      ],
-      "title": "5 dicas da Super para você ler nesta virada de ano",
-      "url": "https://super.abril.com.br/cultura/5-dicas-da-super-para-voce-ler-nesta-virada-de-ano/",
-      "description": "Entre obras consagradas nos últimos anos e lançamentos que estão prestes a chegar às bancas, veja o que indicamos para você.",
-      "date": "2026-12-21T17:00:49+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Playlist_4.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "Cultura",
-        "Documentário",
-        "Filmes",
-        "Netflix",
-        "perolas"
-      ],
-      "title": "Pérolas do streaming: 4 dicas do que ver na Netflix, no YouTube e no Prime Video em dezembro de 2026",
-      "url": "https://super.abril.com.br/cultura/perolas-do-streaming-4-dicas-do-que-ver-na-netflix-no-youtube-e-no-prime-video-em-dezembro-de-2026/",
-      "description": "Um drama de Natal, um doc sobre os ritmos de pernambuco, uma série de espionagem –e um terror brasileiro.",
-      "date": "2026-12-21T17:00:46+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Playlist_Perolas.jpg",
       "kind": "magazine"
     },
     {
@@ -12657,21 +13065,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "La tripulación Crew 13 mueve su cápsula a otro puerto para facilitar las cosas a la próxima Starliner",
-      "url": "http://www.microsiervos.com/archivo/espacio/tripulacion-crew-13-mueve-capsula-facilitar-llegada-proxima-starliner.html",
-      "description": "Este mediodía la tripulación Crew 13 movió la Crew Dragon Grace del puerto frontal del módulo Harmony de la Estación Espacial Internacional (EEI) al puerto superior del mismo módulo. El objetivo es facilitar las cosas para la llegada de la misión Starliner-1, ya que la aproximación a la EEI es más sencilla cuando vas a",
-      "date": "2026-12-21T16:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/ReubicacionCrew13.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Sujata Gupta",
       "categories": [
         "Science & Society"
@@ -12683,6 +13076,21 @@
       "source": "Science News",
       "language": "en",
       "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121026_SG_time-poverty_main.jpg?w=800",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "La tripulación Crew 13 mueve su cápsula a otro puerto para facilitar las cosas a la próxima Starliner",
+      "url": "http://www.microsiervos.com/archivo/espacio/tripulacion-crew-13-mueve-capsula-facilitar-llegada-proxima-starliner.html",
+      "description": "Este mediodía la tripulación Crew 13 movió la Crew Dragon Grace del puerto frontal del módulo Harmony de la Estación Espacial Internacional (EEI) al puerto superior del mismo módulo. El objetivo es facilitar las cosas para la llegada de la misión Starliner-1, ya que la aproximación a la EEI es más sencilla cuando vas a",
+      "date": "2026-12-21T16:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/ReubicacionCrew13.webp",
       "kind": "magazine"
     },
     {
@@ -13146,21 +13554,6 @@
       "source": "Journal du Geek – Espace",
       "language": "fr",
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/LignoSat-1280x853.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Aerotrastorno"
-      ],
-      "title": "Una vez más la «aerolínea» Fly2Galicia incumple sus promesas y sigue sin volar a ningún sitio",
-      "url": "http://www.microsiervos.com/archivo/aerotrastorno/fly2galicia-sigue-sin-volar.html",
-      "description": "Se suponía que el pasado uno de diciembre la «aerolínea» Fly2Galicia iba a comenzar sus vuelos desde y hacia Santiago de Compostela (SCQ). Pero para sorpresa de nadie no fue así. Dijeron entonces que sería hoy, 20 de diciembre, cuando empezarían los vuelos. Pero de nuevo para sorpresa de nadie Fly2Galicia no ha volado ",
-      "date": "2026-12-20T15:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/Fly2Galicia20Diciembre.webp",
       "kind": "magazine"
     },
     {
@@ -14007,25 +14400,6 @@
     },
     {
       "audio_url": "",
-      "author": "Ana Sofia Neto",
-      "categories": [
-        "Inteligência Artificial",
-        "Segurança",
-        "inteligência artificial",
-        "meta",
-        "muse"
-      ],
-      "title": "DECO alerta para riscos do Muse da Meta. Veja o que (não) fazer!",
-      "url": "https://pplware.sapo.pt/inteligencia-artificial/deco-alerta-para-riscos-do-muse-da-meta/",
-      "description": "A Associação Portuguesa para a Defesa do Consumidor analisou o agente de Inteligência Artificial (IA) da Meta e identificou problemas nos termos de utilização, na proteção de dados pessoais e na responsabilidade por eventuais erros. Por isso, deixa recomendações para quem pretende utilizar o serviço. O agente pessoal d",
-      "date": "2026-12-18T14:00:00+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Isha Ishtiaq",
       "categories": [
         "Health & Medicine"
@@ -14055,95 +14429,6 @@
       "source": "GEO Natur",
       "language": "de",
       "image": "https://image.geo.de/38718490/t/U8/v5/w1440/r1.7778/-/edmundsella-pedata-g-1280870421.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Eduardo Nuvens",
-      "categories": [
-        "Guia de Compras",
-        "produtos"
-      ],
-      "title": "Moto g35 5G, Moto G06 e mais: confira smartphones Motorola em promoção na Amazon",
-      "url": "https://olhardigital.com.br/2026/12/18/reviews/moto-g35-5g-moto-g06-e-mais-confira-smartphones-motorola-em-promocao-na-amazon/",
-      "description": "A Motorola segue firme como uma das marcas mais populares quando o assunto é custo-benefício em smartphones. Se você está procurando um aparelho com câmera decente, bateria duradoura e conectividade moderna sem pesar no bolso, separamos três opções da linha Moto em oferta na Amazon para você avaliar agora mesmo. Motoro",
-      "date": "2026-12-18T13:37:54+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://m.media-amazon.com/images/I/41o7vjpasKL._SL500_.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Eduardo Nuvens",
-      "categories": [
-        "Guia de Compras",
-        "produtos"
-      ],
-      "title": "Hora de economizar: iPhones Apple em promoção na Amazon",
-      "url": "https://olhardigital.com.br/2026/12/18/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-37/",
-      "description": "Se você está de olho em um iPhone novo, este é um bom momento para agir. A Amazon reúne agora uma seleção de modelos Apple com condições interessantes — e separamos três opções que valem atenção, do mais recente ao já consagrado iPhone 15. Confira. Apple iPhone 16e de 128 GB — Preto O iPhone […]\nO post Hora de economiz",
-      "date": "2026-12-18T13:12:54+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://m.media-amazon.com/images/I/318Rhf2amVL._SL500_.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Valdir Antonelli",
-      "categories": [
-        "Medicina e Saúde",
-        "emagrecimento",
-        "Glemway",
-        "Novo Nordisk",
-        "obesidade"
-      ],
-      "title": "Novo Nordisk aposta em remédio para recuperar mercado de emagrecimento",
-      "url": "https://olhardigital.com.br/2026/12/18/medicina-e-saude/novo-nordisk-aposta-em-remedio-para-recuperar-mercado-de-emagrecimento/",
-      "description": "Com preço mensal de US$ 300 e disponibilidade prevista para 2027, Glemway mira pacientes que não se adaptam a outros tratamentos\nO post Novo Nordisk aposta em remédio para recuperar mercado de emagrecimento apareceu primeiro em Olhar Digital.",
-      "date": "2026-12-18T13:08:54+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/caneta-emagrecedora-1024x684.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Ana Sofia Neto",
-      "categories": [
-        "Ciência",
-        "Multimédia",
-        "Notícias",
-        "câmara",
-        "câmara fotográfica"
-      ],
-      "title": "Um pesadelo para os fotógrafos: eis o que a NASA faz às Nikon que leva para o espaço",
-      "url": "https://pplware.sapo.pt/ciencia/um-pesadelo-para-os-fotografos-eis-o-que-a-nasa-faz-as-nikon-que-leva-para-o-espaco/",
-      "description": "A NASA está a descartar câmaras Nikon utilizadas na Estação Espacial Internacional (em inglês, ISS), deixando-as a bordo de veículos de carga que se desintegram durante a reentrada na atmosfera terrestre. A limitação do espaço disponível para transportar equipamento de regresso à Terra e os danos provocados pela radiaç",
-      "date": "2026-12-18T13:00:00+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Nathalí \"Yuna\" Almeida",
-      "categories": [
-        "Games e Consoles",
-        "e-sports",
-        "esports",
-        "Games",
-        "League of Legends"
-      ],
-      "title": "Por que ainda existem tão poucas mulheres na elite dos e-sports?",
-      "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/mulheres-esports-barreiras-elite-competitiva/",
-      "description": "Apesar de conquistas históricas no competitivo, mulheres ainda enfrentam preconceito, assédio e falta de oportunidades para alcançar o mais alto nível dos esportes eletrônicos\nO post Por que ainda existem tão poucas mulheres na elite dos e-sports? apareceu primeiro em Olhar Digital.",
-      "date": "2026-12-18T13:00:00+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/via-pichau-arena.png",
       "kind": "magazine"
     },
     {
@@ -14186,22 +14471,6 @@
     },
     {
       "audio_url": "",
-      "author": "Eduardo Nuvens",
-      "categories": [
-        "Guia de Compras",
-        "produtos"
-      ],
-      "title": "Galaxy A07 ou A17? Veja uma seleção de Smartphones Samsung em promoção na Amazon",
-      "url": "https://olhardigital.com.br/2026/12/18/reviews/galaxy-a07-ou-a17-veja-uma-selecao-de-smartphones-samsung-em-promocao-na-amazon-47/",
-      "description": "Se você está de olho em um smartphone Samsung com bom custo-benefício, a Amazon reúne agora algumas opções interessantes da linha Galaxy. Separamos três modelos que combinam tela grande, câmera de 50MP e armazenamento generoso — do mais acessível ao mais completo. Dá uma olhada. Samsung Galaxy A07 128GB, 4GB RAM, Câmer",
-      "date": "2026-12-18T12:47:54+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://m.media-amazon.com/images/I/41Ymow9O1FL._SL500_.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "خالد عبد الخالق",
       "categories": [
         "تقنية"
@@ -14213,24 +14482,6 @@
       "source": "عرب هاردوير",
       "language": "ar",
       "image": "https://arabhardware.net/storage/media/2026/12/dysmbr-2026-PZqo2dJj.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Valdir Antonelli",
-      "categories": [
-        "Inteligência Artificial",
-        "anthropic",
-        "biologia",
-        "claude"
-      ],
-      "title": "Anthropic oferece R$ 570 milhões para testar hipóteses sobre a vida criadas com IA",
-      "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/anthropic-oferece-ate-us-100-milhoes-para-testar-hipoteses-da-ia/",
-      "description": "Os projetos aprovados terão verba para experimentos e créditos do Claude; instituições brasileiras também podem participar do edital\nO post Anthropic oferece R$ 570 milhões para testar hipóteses sobre a vida criadas com IA apareceu primeiro em Olhar Digital.",
-      "date": "2026-12-18T12:36:55+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-1024x682.jpg",
       "kind": "magazine"
     },
     {
@@ -14250,22 +14501,6 @@
     },
     {
       "audio_url": "",
-      "author": "Eduardo Nuvens",
-      "categories": [
-        "Guia de Compras",
-        "produtos"
-      ],
-      "title": "Transforme sua TV com os melhores dispositivos de streaming em promoção",
-      "url": "https://olhardigital.com.br/2026/12/18/reviews/transforme-sua-tv-com-os-melhores-dispositivos-de-streaming-em-promocao-10/",
-      "description": "Se você ainda assiste TV sem um dispositivo de streaming, está perdendo muito. Separamos três ótimas opções em promoção — do HD ao 4K — para você transformar qualquer televisor em uma central de entretenimento completa. Confira: Amazon Fire TV Stick HD — modelo mais recente O Fire TV Stick HD é a porta de […]\nO post Tr",
-      "date": "2026-12-18T12:22:54+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://m.media-amazon.com/images/I/31KfGeE0GJL._SL500_.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "La rédaction de Reporterre",
       "categories": [],
       "title": "Le Conseil constitutionnel valide la loi d'usage d'armes par les forces de l'État",
@@ -14276,79 +14511,6 @@
       "language": "fr",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261116__hl_fscheiber_3391425__v1__highres__francesecuritypolicenationale_1_-0e911.jpg?1797595910",
       "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "Valdir Antonelli",
-      "categories": [
-        "Astronomia",
-        "Ciência e Espaço",
-        "anã branca",
-        "anã marrom",
-        "Estrelas"
-      ],
-      "title": "A estranha dança cósmica entre uma “estrela morta” e uma “estrela fracassada”",
-      "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/astronomos-acham-par-raro-de-estrela-morta-e-estrela-fracassada/",
-      "description": "A descoberta permite testar modelos sobre a formação de variáveis cataclísmicas e acompanhar novas explosões do sistema\nO post A estranha dança cósmica entre uma “estrela morta” e uma “estrela fracassada” apareceu primeiro em Olhar Digital.",
-      "date": "2026-12-18T12:09:35+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/10/dead-star-and-planetar-1024x640.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Ana Sofia Neto",
-      "categories": [
-        "Notícias",
-        "Segurança",
-        "Ciberataque",
-        "ciberseguraça",
-        "Coreia do Sul"
-      ],
-      "title": "Ciberataques disparam: Coreia do Sul quer até 20 anos de prisão para hackers",
-      "url": "https://pplware.sapo.pt/informacao/ciberataques-disparam-coreia-do-sul-quer-ate-20-anos-de-prisao-para-hackers/",
-      "description": "O governo sul-coreano pretende agravar as penas por ataques informáticos, reforçar a investigação de cibercrime e recorrer à Inteligência Artificial (IA) para proteger infraestruturas críticas. A decisão surge depois de as violações de dados pessoais terem mais do que triplicado em 2026. A Coreia do Sul prepara um refo",
-      "date": "2026-12-18T12:00:00+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Rachele Victoria",
-      "categories": [
-        "Games e Consoles",
-        "Counter-Strike 2",
-        "e-sports",
-        "esports",
-        "FURIA"
-      ],
-      "title": "Guia do Major de Singapura: entenda as classificações e premiações",
-      "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/pgl-major-singapura-2026-cs2-datas-brasileiros-onde-assistir/",
-      "description": "Segundo Major de Counter-Strike 2 de 2026 reuniu 32 equipes, incluindo cinco organizações brasileiras, e contou com premiação anunciada de US$ 1,25 milhão\nO post Guia do Major de Singapura: entenda as classificações e premiações apareceu primeiro em Olhar Digital.",
-      "date": "2026-12-18T12:00:00+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Major-de-Singapura-Wikipedia.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Eduardo Nuvens",
-      "categories": [
-        "Guia de Compras",
-        "produtos"
-      ],
-      "title": "Smart TVs 4K com IA: veja uma seleção de opções LG em promoção na Amazon",
-      "url": "https://olhardigital.com.br/2026/12/18/reviews/smart-tvs-4k-com-ia-veja-uma-selecao-de-opcoes-lg-em-promocao-na-amazon/",
-      "description": "Se você está de olho em uma Smart TV 4K de qualidade, a Amazon reúne agora algumas das melhores opções da LG com tecnologia NanoCell e inteligência artificial. Separamos três modelos que combinam imagem de alta resolução, recursos inteligentes e ótimo custo-benefício — confira abaixo. Smart TV LG 55″ 4K UHD NANO AI 55U",
-      "date": "2026-12-18T11:58:25+00:00",
-      "source": "Olhar Digital",
-      "language": "pt",
-      "image": "https://m.media-amazon.com/images/I/51+6nVtNtsL._SL500_.jpg",
-      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -14382,25 +14544,6 @@
       "source": "La Chronique Spatiale",
       "language": "fr",
       "image": "https://lachroniquespatiale.com/wp-content/uploads/2026/12/JPT.heic",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Ana Sofia Neto",
-      "categories": [
-        "Ciência",
-        "Inteligência Artificial",
-        "Notícias",
-        "Anthropic",
-        "Biologia"
-      ],
-      "title": "Cientistas chamados a validar milhares de descobertas feitas por IA: Anthropic dá $100 milhões",
-      "url": "https://pplware.sapo.pt/informacao/cientistas-chamados-a-validar-milhares-de-descobertas-feitas-por-ia-anthropic-da-100-milhoes/",
-      "description": "Agentes de Inteligência Artificial (IA) do Claude identificaram dezenas de milhares de possíveis descobertas em dados biológicos. A Anthropic publicou algumas centenas dessas hipóteses e, agora, quer que investigadores as testem em laboratório, através de um programa de financiamento que pode atingir os 100 milhões de ",
-      "date": "2026-12-18T11:00:00+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
       "kind": "magazine"
     },
     {
@@ -14539,23 +14682,6 @@
     },
     {
       "audio_url": "",
-      "author": "Pedro Pinto",
-      "categories": [
-        "Internet",
-        "Segurança",
-        "Phishing"
-      ],
-      "title": "Operação BicPhish: PJ detém 12 suspeitos de esquema de phishing bancário",
-      "url": "https://pplware.sapo.pt/internet/seguranca/operacao-bicphish-pj-detem-12-suspeitos-de-esquema-de-phishing-bancario/",
-      "description": "A Polícia Judiciária (PJ) deteve 12 pessoas no âmbito da operação BicPhish, que investiga um esquema de phishing bancário responsável por prejuízos superiores a dois milhões de euros. A operação decorreu em várias zonas do país e incluiu 45 mandados de busca e apreensão. A investigação foi conduzida pela Unidade Nacion",
-      "date": "2026-12-18T10:30:00+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "christianperez",
       "categories": [
         "Historia",
@@ -14584,43 +14710,6 @@
       "source": "عرب هاردوير",
       "language": "ar",
       "image": "https://arabhardware.net/storage/media/2026/12/91914-44m2HYvj.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Pedro Simões",
-      "categories": [
-        "Motores/Energia",
-        "Carros",
-        "China",
-        "EUA"
-      ],
-      "title": "EUA fecham a porta a carros chineses até 2042 e há marcas europeias na mira",
-      "url": "https://pplware.sapo.pt/motores/eua-proibicao-carros-chineses-senado-2042/",
-      "description": "O Senado dos EUA aprovou por unanimidade o projeto Connected Vehicle Security Act of 2026, registado no Congress.gov como H.R.8730, que barra os carros chineses no mercado norte-americano. Não houve objeções na votação, mas o diploma ainda não é lei. Uma alteração do senador Bernie Moreno, do Ohio, devolveu o texto à C",
-      "date": "2026-12-18T10:05:34+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Mário Sousa",
-      "categories": [
-        "PUB",
-        "Software",
-        "chave digital Office 2024",
-        "chaves digitais",
-        "Excel"
-      ],
-      "title": "Contas da consoada: dividir despesas no Excel e saber quem deve a quem",
-      "url": "https://pplware.sapo.pt/software/dividir-despesas-consoada-excel-goodoffer24/",
-      "description": "Na consoada partilhada, cada casa leva uma parte. Uma compra o bacalhau, outra o vinho e o bolo-rei, a terceira trata dos doces. No dia 26 vêm as contas, e há sempre alguém que pagou a mais sem dizer nada. Dividir despesas no Excel acaba com as contas de cabeça: uma folha com a lista […]",
-      "date": "2026-12-18T10:00:00+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
       "kind": "magazine"
     },
     {
@@ -14658,74 +14747,6 @@
     },
     {
       "audio_url": "",
-      "author": "Pedro Pinto",
-      "categories": [
-        "Notícias"
-      ],
-      "title": "Depressão DIANE traz ondas até 18 metros, chuva, neve e vento forte a Portugal",
-      "url": "https://pplware.sapo.pt/informacao/depressao-diane-traz-ondas-ate-18-metros-chuva-neve-e-vento-forte-a-portugal/",
-      "description": "A depressão DIANE vai condicionar o estado do tempo em Portugal continental durante o próximo fim de semana. Apesar de o centro da depressão não passar diretamente pelo território nacional, são esperados fenómenos meteorológicos significativos, sobretudo ao nível da agitação marítima e do vento. Segundo a informação di",
-      "date": "2026-12-18T09:31:21+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Pedro Simões",
-      "categories": [
-        "Inteligência Artificial",
-        "documentos",
-        "GPT-6.3 Astra",
-        "IA",
-        "pin"
-      ],
-      "title": "IA descobre PIN do telemóvel sem ver ecrã e recria documentos triturados",
-      "url": "https://pplware.sapo.pt/inteligencia-artificial/gpt-6-3-astra-descobre-pin-telemovel-remonta-documentos/",
-      "description": "Tapar o ecrã do telemóvel com a mão já não chega para esconder o código de desbloqueio. O novo GPT-6.3 Astra, da OpenAI, adivinhou o PIN em quatro de cinco vídeos onde o visor nunca apareceu. Bastou acompanhar o movimento dos dedos para acertar na combinação. O teste veio da Intelligence, responsável pela plataforma De",
-      "date": "2026-12-18T09:00:55+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Pedro Pinto",
-      "categories": [
-        "Internet",
-        "CGD"
-      ],
-      "title": "É cliente CGD? Site sem serviço não permite acesso às contas",
-      "url": "https://pplware.sapo.pt/internet/e-cliente-cgd-site-sem-servico-nao-permite-acesso-as-contas/",
-      "description": "O portal da Caixa Geral de Depósitos (CGD) está a apresentar problemas de acesso, impedindo os clientes de utilizarem normalmente os serviços de homebanking. Os constrangimentos estão a afetar o acesso à plataforma digital do banco, dificultando operações como a consulta de saldos, movimentos bancários e realização de ",
-      "date": "2026-12-18T08:44:00+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Pedro Simões",
-      "categories": [
-        "Google/YouTube",
-        "Internet",
-        "Gmail",
-        "Google"
-      ],
-      "title": "Gmail volta atrás à última hora! A função que todos temiam perder fica",
-      "url": "https://pplware.sapo.pt/internet/gmail-mantem-enviar-email-como-fim-gmailify-pop-2027/",
-      "description": "A Google recuou numa das mudanças mais contestadas previstas para o Gmail. Depois de meses de queixas acumuladas, a empresa confirmou que a opção Enviar e-mail como para endereços externos não vai desaparecer em janeiro de 2027. O alívio é imediato para quem centraliza contas de fora. Ainda assim, a limpeza anunciada h",
-      "date": "2026-12-18T08:30:07+00:00",
-      "source": "Pplware",
-      "language": "pt",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [
         "Technik & Digitales"
@@ -14736,25 +14757,6 @@
       "date": "2026-12-18T08:19:00+00:00",
       "source": "bild der wissenschaft",
       "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Vítor M.",
-      "categories": [
-        "Motores/Energia",
-        "Notícias",
-        "Land Cruiser",
-        "Muammar Kadhafi",
-        "toyota"
-      ],
-      "title": "Sabia que houve uma guerra que foi ganha com carrinhas Toyota?",
-      "url": "https://pplware.sapo.pt/motores/guerra-toyota-hilux-land-cruiser-chade-libia/",
-      "description": "A Toyota construiu, ao longo de décadas, uma reputação de robustez e fiabilidade. Contudo, poucos conhecem um dos episódios mais insólitos da história da marca japonesa. Em 1987, centenas das suas carrinhas ajudaram um país africano a derrotar um exército equipado com tanques e aviões de combate. A guerra que ficou con",
-      "date": "2026-12-18T08:00:00+00:00",
-      "source": "Pplware",
-      "language": "pt",
       "image": "",
       "kind": "magazine"
     },
@@ -16828,11 +16830,11 @@
     {
       "source": "Microsiervos",
       "kind": "magazine",
-      "ok": false,
-      "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2026-12-25T08:53:01.206393+00:00",
-      "success_at": "2026-12-24T09:29:13.895939+00:00",
-      "last_slot": "2026-12-24:magazine"
+      "ok": true,
+      "count": 15,
+      "updated_at": "2026-12-25T16:27:03.724406+00:00",
+      "success_at": "2026-12-25T16:27:03.724406+00:00",
+      "last_slot": "2026-12-25:magazine"
     },
     {
       "source": "Xataka",
@@ -16947,7 +16949,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-25T08:53:01.206393+00:00",
+      "updated_at": "2026-12-25T16:27:03.724406+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17028,7 +17030,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-25T08:53:01.206393+00:00",
+      "updated_at": "2026-12-25T16:27:03.724406+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17145,7 +17147,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-25T08:53:01.206393+00:00",
+      "updated_at": "2026-12-25T16:27:03.724406+00:00",
       "success_at": "2026-12-21T07:23:45.813252+00:00",
       "last_slot": "2026-12-21:8"
     },
@@ -17163,7 +17165,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2026-12-25T08:53:01.206393+00:00",
+      "updated_at": "2026-12-25T16:27:03.724406+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
@@ -17172,28 +17174,28 @@
       "kind": "magazine",
       "ok": true,
       "count": 47,
-      "updated_at": "2026-12-24T16:47:43.096454+00:00",
-      "success_at": "2026-12-24T16:47:43.096454+00:00",
-      "last_slot": "2026-12-24:magazine"
+      "updated_at": "2026-12-25T16:27:03.724406+00:00",
+      "success_at": "2026-12-25T16:27:03.724406+00:00",
+      "last_slot": "2026-12-25:magazine"
     },
     {
       "source": "Pplware",
       "kind": "magazine",
       "ok": true,
       "count": 12,
-      "updated_at": "2026-12-18T14:01:27.277510+00:00",
-      "success_at": "2026-12-18T14:01:27.277510+00:00",
-      "last_slot": "2026-12-18:magazine"
+      "updated_at": "2026-12-25T16:27:03.724406+00:00",
+      "success_at": "2026-12-25T16:27:03.724406+00:00",
+      "last_slot": "2026-12-25:magazine"
     },
     {
       "source": "Olhar Digital",
       "kind": "magazine",
       "ok": true,
       "count": 10,
-      "updated_at": "2026-12-18T14:01:27.277510+00:00",
-      "success_at": "2026-12-18T14:01:27.277510+00:00",
-      "last_slot": "2026-12-18:magazine"
+      "updated_at": "2026-12-25T16:27:03.724406+00:00",
+      "success_at": "2026-12-25T16:27:03.724406+00:00",
+      "last_slot": "2026-12-25:magazine"
     }
   ],
-  "refreshed_sources": 51
+  "refreshed_sources": 4
 }
