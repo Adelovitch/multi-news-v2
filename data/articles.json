@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:28:31.254150+00:00",
+  "updated_at": "2026-12-26T19:03:11.571913+00:00",
   "press_updated_at": "2026-12-26T14:28:31.254150+00:00",
   "articles": [
     {
@@ -11033,21 +11033,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Gesellschaft & Psychologie"
-      ],
-      "title": "Weihnachten: Woher kommen Ochs und Esel?",
-      "url": "https://wissenschaft.de/artikel/weihnachten-woher-kommen-ochs-und-esel",
-      "description": "In vielen Weihnachtsliedern und in fast allen Krippen-Darstellungen kommen Ochs und Esel vor. Aber woher kommt diese Szene? Ein Historiker geht dem nach.",
-      "date": "2026-12-24T08:00:00+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "عبدالرحمن محمد",
       "categories": [
         "شروحات"
@@ -11058,6 +11043,21 @@
       "date": "2026-12-24T08:00:00+00:00",
       "source": "تقني بلس",
       "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Gesellschaft & Psychologie"
+      ],
+      "title": "Weihnachten: Woher kommen Ochs und Esel?",
+      "url": "https://wissenschaft.de/artikel/weihnachten-woher-kommen-ochs-und-esel",
+      "description": "In vielen Weihnachtsliedern und in fast allen Krippen-Darstellungen kommen Ochs und Esel vor. Aber woher kommt diese Szene? Ein Historiker geht dem nach.",
+      "date": "2026-12-24T08:00:00+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
       "image": "",
       "kind": "magazine"
     },
@@ -16875,7 +16875,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2026-12-26T14:28:31.254150+00:00",
+      "updated_at": "2026-12-26T19:03:11.571913+00:00",
       "success_at": "2026-12-25T16:27:03.724406+00:00",
       "last_slot": "2026-12-25:magazine"
     },
@@ -16927,11 +16927,11 @@
     {
       "source": "bild der wissenschaft",
       "kind": "magazine",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "updated_at": "2026-12-26T14:28:31.254150+00:00",
-      "success_at": "2026-12-25T08:53:01.206393+00:00",
-      "last_slot": "2026-12-25:magazine"
+      "ok": true,
+      "count": 50,
+      "updated_at": "2026-12-26T19:03:11.571913+00:00",
+      "success_at": "2026-12-26T19:03:11.571913+00:00",
+      "last_slot": "2026-12-26:magazine"
     },
     {
       "source": "Quarks",
@@ -16992,7 +16992,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-26T14:28:31.254150+00:00",
+      "updated_at": "2026-12-26T19:03:11.571913+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17073,7 +17073,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-26T14:28:31.254150+00:00",
+      "updated_at": "2026-12-26T19:03:11.571913+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17190,7 +17190,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-26T14:28:31.254150+00:00",
+      "updated_at": "2026-12-26T19:03:11.571913+00:00",
       "success_at": "2026-12-21T07:23:45.813252+00:00",
       "last_slot": "2026-12-21:8"
     },
@@ -17208,7 +17208,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2026-12-26T14:28:31.254150+00:00",
+      "updated_at": "2026-12-26T19:03:11.571913+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
@@ -17240,5 +17240,5 @@
       "last_slot": "2026-12-25:magazine"
     }
   ],
-  "refreshed_sources": 21
+  "refreshed_sources": 1
 }
