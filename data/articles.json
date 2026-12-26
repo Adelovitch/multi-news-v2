@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:03:11.571913+00:00",
+  "updated_at": "2026-12-26T22:42:57.429225+00:00",
   "press_updated_at": "2026-12-26T14:28:31.254150+00:00",
   "articles": [
     {
@@ -469,6 +469,21 @@
       "language": "en",
       "image": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=140&quality=85&auto=format&fit=max&s=895ae95ce5070ac5e2bcfb10e6126678",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Ya está en marcha la reparación del sistema de refrigeración de la Estación Espacial Internacional",
+      "url": "http://www.microsiervos.com/archivo/espacio/ya-en-marcha-reparacion-sistema-refrigeracion-estacion-espacial-internacional.html",
+      "description": "En la tarde del 24 de diciembre el astronauta de la NASA Anil Menon y el astronauta de la CSA (Agencia Espacial Canadiense) Joshua Kutryk llevaron a cabo el primer paseo espacial destinado a sustituir la bomba de amoníaco averiada del circuito B del sistema de refrigeración de la Estación Espacial Internacional (EEI). ",
+      "date": "2026-12-26T13:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/EVA1ReparacionSistemaRefrigeracionEEI.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -4081,6 +4096,21 @@
       "language": "es",
       "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972692294719.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "Ciencia"
+      ],
+      "title": "La cúpula del telescopio más grande del mundo (el ELT) ya es capaz de girar 180° sus 6.000 toneladas",
+      "url": "http://www.microsiervos.com/archivo/ciencia/cupula-elt-gira-180-grados-6000-toneladas.html",
+      "description": "Hay algo hipnótico y tremendamente relajante en estas imágenes que ha publicado el Observatorio Europeo Austral (ESO). Muestran cómo la gigantesca cúpula del Telescopio Extremadamente Grande (ELT), en pleno desierto de Atacama (Chile), consigue girar por primera vez 180° utilizando sus propios motores eléctricos.\n\nEsta",
+      "date": "2026-12-25T23:17:04+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -12647,21 +12677,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "PLD Space hace una primera prueba de carga de propelentes de la primera etapa del Miura 5",
-      "url": "http://www.microsiervos.com/archivo/espacio/pld-space-primera-prueba-carga-primera-etapa-miura-5.html",
-      "description": "PLD Space ha dado otro paso más de cara al primer lanzamiento del Miura 5, en este caso con la primera prueba de carga de propelentes o Wet Dress Rehearsal (WDR) de una primera etapa del cohete en sus instalaciones de prueba de Teruel.\n\nLa WDR permite comprobar y validar todos los pasos necesarios para tener listo el c",
-      "date": "2026-12-22T16:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/PLDSpaceKourou.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Rachel Berkowitz",
       "categories": [
         "Physics"
@@ -12673,6 +12688,21 @@
       "source": "Science News",
       "language": "en",
       "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121026_RB_fish-laser-light_main.jpg?w=800",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "PLD Space hace una primera prueba de carga de propelentes de la primera etapa del Miura 5",
+      "url": "http://www.microsiervos.com/archivo/espacio/pld-space-primera-prueba-carga-primera-etapa-miura-5.html",
+      "description": "PLD Space ha dado otro paso más de cara al primer lanzamiento del Miura 5, en este caso con la primera prueba de carga de propelentes o Wet Dress Rehearsal (WDR) de una primera etapa del cohete en sus instalaciones de prueba de Teruel.\n\nLa WDR permite comprobar y validar todos los pasos necesarios para tener listo el c",
+      "date": "2026-12-22T16:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/PLDSpaceKourou.webp",
       "kind": "magazine"
     },
     {
@@ -13115,21 +13145,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Aerotrastorno"
-      ],
-      "title": "Emirates retira el Boeing 777X de su programación para 2027",
-      "url": "http://www.microsiervos.com/archivo/aerotrastorno/emirates-retira-boeing-777x-programacion-2027.html",
-      "description": "Impresión artística y por ahora casi de ciencia ficción de un Boeing 777X sobre Dubái – Boeing\n\nSegún cuentan en The Air Current el presidente de Emirates, Sir Tim Clark, les ha confirmado que la aerolínea ha retirado el Boeing 777X de su programación para 2027: \n\n«Seguimos teniendo paciencia con nuestros amigos de Boe",
-      "date": "2026-12-21T18:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/Boeing777XEmiratesDubai.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "La última despedida de Van Gogh: una foto arroja luz sobre su funeral",
@@ -13219,21 +13234,6 @@
       "source": "Genbeta",
       "language": "es",
       "image": "https://i.blogs.es/502752/dinero-vecinos/1024_2000.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "La tripulación Crew 13 mueve su cápsula a otro puerto para facilitar las cosas a la próxima Starliner",
-      "url": "http://www.microsiervos.com/archivo/espacio/tripulacion-crew-13-mueve-capsula-facilitar-llegada-proxima-starliner.html",
-      "description": "Este mediodía la tripulación Crew 13 movió la Crew Dragon Grace del puerto frontal del módulo Harmony de la Estación Espacial Internacional (EEI) al puerto superior del mismo módulo. El objetivo es facilitar las cosas para la llegada de la misión Starliner-1, ya que la aproximación a la EEI es más sencilla cuando vas a",
-      "date": "2026-12-21T16:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/ReubicacionCrew13.webp",
       "kind": "magazine"
     },
     {
@@ -16873,11 +16873,11 @@
     {
       "source": "Microsiervos",
       "kind": "magazine",
-      "ok": false,
-      "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2026-12-26T19:03:11.571913+00:00",
-      "success_at": "2026-12-25T16:27:03.724406+00:00",
-      "last_slot": "2026-12-25:magazine"
+      "ok": true,
+      "count": 15,
+      "updated_at": "2026-12-26T22:42:57.429225+00:00",
+      "success_at": "2026-12-26T22:42:57.429225+00:00",
+      "last_slot": "2026-12-26:magazine"
     },
     {
       "source": "Xataka",
@@ -16992,7 +16992,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-26T19:03:11.571913+00:00",
+      "updated_at": "2026-12-26T22:42:57.429225+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17073,7 +17073,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-26T19:03:11.571913+00:00",
+      "updated_at": "2026-12-26T22:42:57.429225+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17190,7 +17190,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-26T19:03:11.571913+00:00",
+      "updated_at": "2026-12-26T22:42:57.429225+00:00",
       "success_at": "2026-12-21T07:23:45.813252+00:00",
       "last_slot": "2026-12-21:8"
     },
@@ -17208,7 +17208,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2026-12-26T19:03:11.571913+00:00",
+      "updated_at": "2026-12-26T22:42:57.429225+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
