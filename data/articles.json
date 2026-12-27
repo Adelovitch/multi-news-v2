@@ -1,7 +1,26 @@
 {
-  "updated_at": "2026-12-27T08:38:48.759009+00:00",
+  "updated_at": "2026-12-27T15:43:02.958577+00:00",
   "press_updated_at": "2026-12-27T08:38:48.759009+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Sociedade",
+        "agência",
+        "Lixo",
+        "Meio Ambiente",
+        "plástico"
+      ],
+      "title": "67% dos plásticos que chegam às cooperativas de reciclagem vão para aterros ou lixões, aponta estudo",
+      "url": "https://super.abril.com.br/sociedade/67-dos-plasticos-que-chegam-as-cooperativas-de-reciclagem-vao-para-aterros-ou-lixoes-aponta-estudo/",
+      "description": "Falta de compradores, baixo valor de venda e embalagens de difícil reciclagem comprometem a renda dos catadores e geram custos para as cooperativas; levantamento analisou 50 organizações nas cinco regiões do país",
+      "date": "2026-12-27T13:00:37+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_plastico-aterro_site.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "",
@@ -4191,6 +4210,24 @@
     },
     {
       "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Sociedade",
+        "espaço",
+        "Fotografia",
+        "NASA"
+      ],
+      "title": "Natal no espaço? Veja as fotos divulgadas pela NASA nesta semana",
+      "url": "https://super.abril.com.br/sociedade/natal-no-espaco-veja-as-fotos-divulgadas-pela-nasa-nesta-semana/",
+      "description": "Astronautas com gorros de Papai Noel, a Grande Nuvem de Magalhães e o propulsor Super Heavy estão entre as imagens divulgadas pela agência espacial.",
+      "date": "2026-12-26T22:00:34+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/nasa-semana-festas-estacao-espacial.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "الجيش الإسرائيلي يؤكد اغتيال رئيس أركان حزب الله بلال أبو عيسى",
@@ -4417,6 +4454,25 @@
       "language": "fr",
       "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/26/f3278ad75b9eee2e3627d46522e29ed686a1b5f7324e73800fb8cfc35fe68590.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Mundo Estranho",
+        "Café",
+        "Cafeína",
+        "Redação Digital",
+        "site mundo estranho"
+      ],
+      "title": "O chá-mate tem mais cafeína do que o café? Especialistas explicam",
+      "url": "https://super.abril.com.br/mundo-estranho/o-cha-mate-tem-mais-cafeina-do-que-o-cafe-especialistas-explicam/",
+      "description": "Confira a quantidade da cafeína em bebidas como expresso e chimarrão.",
+      "date": "2026-12-26T21:00:05+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cha-mate-cafeina_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -4902,6 +4958,25 @@
       "language": "en",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Ciência",
+        "cérebro",
+        "Edição Impressa",
+        "Memória",
+        "NEUROCIÊNCIA"
+      ],
+      "title": "Neurotensina: a molécula que ajuda o cérebro a separar lembranças boas e ruins",
+      "url": "https://super.abril.com.br/ciencia/neurotensina-a-molecula-que-ajuda-o-cerebro-a-separar-lembrancas-boas-e-ruins/",
+      "description": "Em experimentos com ratos, cientistas identificaram uma molécula que define a valência emocional das memórias.",
+      "date": "2026-12-26T19:00:14+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cerebro-separa-lembrancas_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -5527,6 +5602,25 @@
       "language": "de",
       "image": "https://images.tagesschau.de/image/75828850-c87d-4584-af30-36ee6d2ecb7c/AAABorL7Qdc/AAABnSSvrFg/16x9-big/kataib-hisbollah-soldaten-waffen-100.jpg?width=1920",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Saúde",
+        "agência",
+        "Câncer",
+        "Câncer de Mama",
+        "GENE"
+      ],
+      "title": "Síndrome de Li‑Fraumeni: os mistérios de um câncer hereditário brasileiro",
+      "url": "https://super.abril.com.br/saude/sindrome-de-li-fraumeni-os-misterios-de-um-cancer-hereditario-brasileiro/",
+      "description": "O Brasil lidera o ranking mundial da síndrome de Li-Fraumeni, uma mutação hereditária que provoca vários tipos de câncer ao longo de gerações.",
+      "date": "2026-12-26T17:00:58+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Sindrome-de-Li-Fraumeni_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -6213,6 +6307,25 @@
       "language": "en",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Sociedade",
+        "Edição Impressa",
+        "Justiça",
+        "Política",
+        "Psicologia"
+      ],
+      "title": "Como funciona a constelação familiar e quais são suas regras teorizadas",
+      "url": "https://super.abril.com.br/sociedade/como-funciona-a-constelacao-familiar-e-quais-sao-suas-regras-teorizadas/",
+      "description": "Entenda as chamadas leis do amor criadas pelo alemão Bert Hellinger – e por que o Conselho Federal de Psicologia considera a prática incompatível com a profissão.",
+      "date": "2026-12-26T15:00:27+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2024/05/SI_463_Constelacao_site.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -12132,24 +12245,6 @@
     },
     {
       "audio_url": "",
-      "author": "Amanda Nascimento",
-      "categories": [
-        "Saúde",
-        "China",
-        "Covid-19",
-        "Vírus"
-      ],
-      "title": "Tudo que sabemos sobre o coronavírus MERS detectado na China",
-      "url": "https://super.abril.com.br/saude/tudo-que-sabemos-sobre-o-coronavirus-mers-detectado-na-china/",
-      "description": "Em Urumqi, capital da região de Xinjiang, foram registrados os três primeiros casos no país desde 2015.",
-      "date": "2026-12-23T21:00:41+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_coronavirus-MERS_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Stan Horaczek",
       "categories": [
         "Gear",
@@ -12214,24 +12309,6 @@
     },
     {
       "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Ciência",
-        "Aquecimento global",
-        "mudanças climáticas",
-        "nuvem"
-      ],
-      "title": "Cientistas descobrem efeito das nuvens que está aquecendo ainda mais o planeta",
-      "url": "https://super.abril.com.br/ciencia/cientistas-descobrem-efeito-das-nuvens-que-esta-aquecendo-ainda-mais-o-planeta/",
-      "description": "Nuvens que trocam o dia pela noite colaboram para o aumento das temperaturas na Terra – uma mudança provavelmente causada pelo próprio aquecimento global",
-      "date": "2026-12-23T19:00:52+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2024/12/3112-Nuvens-layout_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Andrew Paul",
       "categories": [
         "Technology",
@@ -12285,24 +12362,6 @@
       "source": "ScienceDaily",
       "language": "en",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "História",
-        "Ano Novo",
-        "comida",
-        "Natal"
-      ],
-      "title": "História do salpicão ajuda a entender a salada de influências do Natal brasileiro",
-      "url": "https://super.abril.com.br/historia/historia-do-salpicao-ajuda-a-entender-a-salada-de-influencias-do-natal-brasileiro/",
-      "description": "Mas é claro: cada região do País tem os seus próprios pratos típicos dessa época do ano.",
-      "date": "2026-12-23T17:00:44+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Ceia_de_Natal_3.jpg",
       "kind": "magazine"
     },
     {
@@ -12540,25 +12599,6 @@
     },
     {
       "audio_url": "",
-      "author": "Rafael Battaglia",
-      "categories": [
-        "História",
-        "Brasil",
-        "comida",
-        "Cultura",
-        "Europa"
-      ],
-      "title": "Rabanada: tradição de fritar pão existe desde o Império Romano",
-      "url": "https://super.abril.com.br/historia/rabanada-tradicao-de-fritar-pao-existe-desde-o-imperio-romano/",
-      "description": "Conheça a história do prato e suas variações locais.",
-      "date": "2026-12-23T14:00:03+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2016/12/rabanada-wikicommons.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "wicho@microsiervos.com (Wicho)",
       "categories": [
         "Ciencia"
@@ -12723,25 +12763,6 @@
       "source": "البوابة العربية للأخبار التقنية",
       "language": "ar",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Ciência",
-        "AVES",
-        "Jogos Vorazes",
-        "Literatura",
-        "Redação Digital"
-      ],
-      "title": "O que é um tordo? Conheça o pássaro real – que não é o mesmo de ‘Jogos Vorazes’",
-      "url": "https://super.abril.com.br/ciencia/o-que-e-um-tordo-conheca-o-passaro-real-que-nao-e-o-mesmo-de-jogos-vorazes/",
-      "description": "Até existe um pássaro chamado \"tordo\" na vida real, mas a ave símbolo de Jogos Vorazes mistura espécies. Entenda as diferenças.",
-      "date": "2026-12-23T10:00:47+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_o-que-e-um-tordo_site.jpg",
       "kind": "magazine"
     },
     {
@@ -13151,24 +13172,6 @@
       "source": "Microsiervos",
       "language": "es",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Ciência",
-        "CARDIOLOGIA",
-        "chimpanzé",
-        "Primatas"
-      ],
-      "title": "A história de Roger, o primeiro chimpanzé a receber um marcapasso",
-      "url": "https://super.abril.com.br/ciencia/a-historia-de-roger-o-primeiro-chimpanze-a-receber-um-marcapasso/",
-      "description": "O dispositivo controlou a arritmia causada por um bloqueio cardíaco detectado no chimpanzé de 35 anos, que vive em um santuário nos EUA",
-      "date": "2026-12-22T22:00:00+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_roger-chimpanze-marcapasso_site01.jpg",
       "kind": "magazine"
     },
     {
@@ -16934,7 +16937,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-27T08:38:48.759009+00:00",
+      "updated_at": "2026-12-27T15:43:02.958577+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17015,7 +17018,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-27T08:38:48.759009+00:00",
+      "updated_at": "2026-12-27T15:43:02.958577+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17132,7 +17135,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-27T08:38:48.759009+00:00",
+      "updated_at": "2026-12-27T15:43:02.958577+00:00",
       "success_at": "2026-12-21T07:23:45.813252+00:00",
       "last_slot": "2026-12-21:8"
     },
@@ -17150,7 +17153,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2026-12-27T08:38:48.759009+00:00",
+      "updated_at": "2026-12-27T15:43:02.958577+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
@@ -17158,10 +17161,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 45,
-      "updated_at": "2026-12-26T14:28:31.254150+00:00",
-      "success_at": "2026-12-26T14:28:31.254150+00:00",
-      "last_slot": "2026-12-26:magazine"
+      "count": 43,
+      "updated_at": "2026-12-27T15:43:02.958577+00:00",
+      "success_at": "2026-12-27T15:43:02.958577+00:00",
+      "last_slot": "2026-12-27:magazine"
     },
     {
       "source": "Pplware",
@@ -17182,5 +17185,5 @@
       "last_slot": "2026-12-25:magazine"
     }
   ],
-  "refreshed_sources": 48
+  "refreshed_sources": 1
 }
