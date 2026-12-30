@@ -1,7 +1,133 @@
 {
-  "updated_at": "2026-12-30T09:57:29.838878+00:00",
-  "press_updated_at": "2026-12-30T09:57:29.838878+00:00",
+  "updated_at": "2026-12-30T17:35:25.617269+00:00",
+  "press_updated_at": "2026-12-30T17:35:25.617269+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Estelle Pereira",
+      "categories": [],
+      "title": "« Une crise d'une rare violence » : les huîtres de l'étang de Thau interdites à la récolte et à la vente",
+      "url": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
+      "description": "La récolte de coquillages est interdite sur l'étang de Thau, dans l'Hérault, en raison d'une microalgue toxique. Face aux pollutions à répétition, les ostréiculteurs alertent sur la dégradation de l'eau. \nLoupian et Sète (Hérault), reportage \nEn cette matinée de décembre, l'étang de Thau est étrangement vide. À l'horiz",
+      "date": "2026-12-30T17:25:51+00:00",
+      "source": "Reporterre",
+      "language": "fr",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/huitres_thau_estellepereira-10-e982f.jpg?1798651552",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Ciência",
+        "chuva",
+        "metrô",
+        "Mobilidade urbana",
+        "mudanças climáticas"
+      ],
+      "title": "Como as estações de metrô não alagam quando chove forte?",
+      "url": "https://super.abril.com.br/coluna/oraculo/como-as-estacoes-de-metro-nao-alagam-quando-chove-forte/",
+      "description": "Entenda a engenharia por trás das estações",
+      "date": "2026-12-30T17:00:08+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Estacao_de_Metro.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Ciencia"
+      ],
+      "title": "Queda oficialmente inaugurado el Observatorio Vera C. Rubin",
+      "url": "http://www.microsiervos.com/archivo/ciencia/inaugurado-observatorio-vera-rubin.html",
+      "description": "Aunque llevaba ya casi medio año en funcionamiento y sus primeras imágenes fueron publicadas en junio de 2025 el pasado día 11 se llevó a cabo la ceremonia de inauguración del Observatorio Vera C. Rubin, antes conocido como Large Synoptic Survey Telescope (LSST, Gran Telescopio de Rastreo Sinóptico).\n\nEstá situado a 2.",
+      "date": "2026-12-30T15:30:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Adrien Marotte, Emmanuel Clévenot, Marion Esnault",
+      "categories": [],
+      "title": "« El Niño Godzilla » sème inondations et sécheresses à travers le monde",
+      "url": "https://reporterre.net/El-Nino-Godzilla-seme-inondations-et-secheresses-a-travers-le-monde",
+      "description": "Pluies diluviennes combinées aux grandes sécheresses, jusqu'aux épidémies de dengue : de l'Amérique du Sud à l'Afrique en passant par l'Asie, le phénomène météorologique El Niño, amplifié par le réchauffement climatique, emporte beaucoup sur son passage.  Une fin d'année noircie par El Niño. Le 22 décembre, 35 mineurs ",
+      "date": "2026-12-30T14:44:04+00:00",
+      "source": "Reporterre",
+      "language": "fr",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__e2vt4au__v1__highres__paraguayclimateweatherfloodelnino-e622c.jpg?1798648745",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Hervé Kempf , Mathieu Génon",
+      "categories": [],
+      "title": "Laurent Gaudé, écrivain : « C'est l'époque qui pousse à l'engagement »",
+      "url": "https://reporterre.net/Laurent-Gaude-C-est-l-epoque-qui-pousse-a-l-engagement",
+      "description": "Et si la réponse au chaos écologique était la lutte armée ? L'écrivain Laurent Gaudé, auteur du roman dystopique « Chien 51 », explore cette possibilité dans son dernier livre « Au nom des arbres ». « La question écologique est l'un des soucis majeurs de l'humanité et pousse à l'engagement », affirme-t-il.  Laurent Gau",
+      "date": "2026-12-30T14:10:34+00:00",
+      "source": "Reporterre",
+      "language": "fr",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/202612068_reporterre_laurent_gaude_016-642e1.jpg?1798648745",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "História",
+        "China",
+        "ENCICLOPÉDIA",
+        "escrita",
+        "línguas"
+      ],
+      "title": "É verdade que os chineses dividiam enciclopédias por rima em vez da ordem alfabética?",
+      "url": "https://super.abril.com.br/coluna/oraculo/e-verdade-que-os-chineses-dividiam-enciclopedias-por-rima-em-vez-da-ordem-alfabetica/",
+      "description": "Na China não há abecedário, então eles tinham que organizar as palavras de alguma outra forma.",
+      "date": "2026-12-30T14:00:28+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Enciclopedia_chinesa_Yongle.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Boeing comienza la carga de propelentes de la próxima Starliner que irá a la Estación Espacial Internacional",
+      "url": "http://www.microsiervos.com/archivo/espacio/boeing-comienza-carga-propelentes-proxima-starliner-estacion-espacial.html",
+      "description": "El personal de Boeing ha comenzado la carga de propelentes en la próxima Starliner que irá a la Estación Espacial Internacional (EEI) en sus Instalaciones de procesamiento de tripulación y carga comercial (Commercial Crew and Cargo Processing Facility, C3PF) en el centro Espacial Kennedy (KSC).\n\nEs una operación muy de",
+      "date": "2026-12-30T11:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/AtlasVStarliner.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Tecnologia",
+        "agência",
+        "AUTOMAÇÃO",
+        "Economia",
+        "futuro"
+      ],
+      "title": "Para onde a IA vai em 2027? As tendências que podem marcar o ano que se aproxima",
+      "url": "https://super.abril.com.br/tecnologia/para-onde-a-ia-vai-em-2027-as-tendencias-que-podem-marcar-o-ano-que-se-aproxima/",
+      "description": "Quatro apostas de um pesquisador para o ano em que a IA pode ganhar mais poder – e causar mais estragos.",
+      "date": "2026-12-30T10:00:49+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2024/09/2309-inteligencia-artificial-super-site.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "",
@@ -6260,6 +6386,25 @@
     },
     {
       "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "História",
+        "COLONIALISMO",
+        "Cuba",
+        "Donald Trump",
+        "EUA"
+      ],
+      "title": "Há 128 anos, os EUA apoiaram a independência de Cuba",
+      "url": "https://super.abril.com.br/historia/ha-128-anos-os-eua-apoiaram-a-independencia-de-cuba/",
+      "description": "Os Estados Unidos passaram a apoiar Cuba na luta contra os espanhóis em 1898, depois de uma explosão no mesmo porto que Donald Trump atacou.",
+      "date": "2026-12-29T22:00:43+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_eua-apoiou-cuba_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Associated Press",
       "categories": [
         "Donald Trump",
@@ -6510,6 +6655,25 @@
     },
     {
       "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Cultura",
+        "leitura",
+        "Livro",
+        "Música",
+        "Quadrinhos"
+      ],
+      "title": "9 dicas da Super para ler, ouvir e assistir nesta virada de ano",
+      "url": "https://super.abril.com.br/cultura/9-dicas-da-super-para-ler-ouvir-e-assistir-nesta-virada-de-ano/",
+      "description": "Tem a saga Duna, HQs, rock baiano e até uma peça sobre a língua portuguesa. Veja o que a nossa equipe indica para o fim de ano.",
+      "date": "2026-12-29T21:00:56+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_indicacoes-do-ano_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Cécile GALLUCCIO",
       "categories": [
         "Les clés de l'info"
@@ -6680,6 +6844,21 @@
     },
     {
       "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "El sistema de refrigeración de la Estación Espacial Internacional ya vuelve a funcionar a pleno rendimiento",
+      "url": "http://www.microsiervos.com/archivo/espacio/sistema-refrigeracion-espacial-vuelve-funcionar-pleno-rendimiento.html",
+      "description": "Los astronautas Anil Menon de la NASA y Joshua Kutryk de la CSA (Agencia Espacial Canadiense) han llevado a cabo esta tarde un paseo espacial de seis horas y 27 minutos durante el que han vuelto a dejar en funcionamiento a pleno rendimiento el sistema de refrigeración de la Estación Espacial Internacional (EEI).\n\nEl pa",
+      "date": "2026-12-29T19:37:07+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/EVA2ReparacionSistemaRefrigeracionEEI.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "FRANCE24",
       "categories": [],
       "title": "هل يمكن لروسيا والصين مدّ يد العون لكوبا في مواجهة الهجوم الأمريكي؟",
@@ -6806,6 +6985,25 @@
     },
     {
       "audio_url": "",
+      "author": "Bela Lobato",
+      "categories": [
+        "Tecnologia",
+        "Apple",
+        "Capitalismo",
+        "celular",
+        "computadores"
+      ],
+      "title": "O que é obsolescência programada?",
+      "url": "https://super.abril.com.br/tecnologia/o-que-e-obsolescencia-programada-e-como-ela-afeta-o-seu-bolso/",
+      "description": "Entenda como funciona a prática industrial que reduz a vida útil de eletrônicos para estimular o consumo constante.",
+      "date": "2026-12-29T19:00:04+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_obsolecencia-programada_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "L'Europe prévoit 5 satellites pour installer Internet sur la Lune, SpaceX en veut 605 avec \"Lunarlink\"",
@@ -6872,6 +7070,21 @@
       "language": "fr",
       "image": "https://www.radiofrance.fr/pikapi/images/0895789d-555a-421d-a778-2bb3ea99898f/720x405?webp=false",
       "kind": "radio"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "La sonda Hera de la ESA visitará el casi desconocido asteroide Benguella en un viaje de ida y vuelta",
+      "url": "http://www.microsiervos.com/archivo/espacio/sonda-hera-esa-visitara-asteroide-benguella-mision-extendida.html",
+      "description": "Fases de la misión extendida de Hera – ESA\n\nDado que la sonda Hera está funcionando muy bien y que tiene propelentes de sobra la Agencia Espacial Europea ha decidido extender su misión con una visita –fugaz– al casi desconocido asteroide Benguella.\n\nLa idea es que a mediados de septiembre de 2027, una vez completada su",
+      "date": "2026-12-29T18:30:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/HeraBenguella.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -7409,6 +7622,21 @@
     },
     {
       "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "General"
+      ],
+      "title": "19 cosas raras que aprendí en 2026",
+      "url": "http://www.microsiervos.com/archivo/general/19-cosas-raras-que-aprendi-en-2026.html",
+      "description": "De mis apuntes y cronología en Bluesky (@Alvy.bsky.social) he recopilado aquí los TIL que compartí durante todo este año ya fuera por su rareza, interés o, como dice la definición, simplemente porque no los conocía y los aprendí. En ocasiones esos TIL forman parte de las propias anotaciones del blog (los calificamos co",
+      "date": "2026-12-29T17:26:12+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/Setun.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Jusqu’au 31 décembre, ce code promo efface 13 mois de frais sur le badge télépéage Fulli Nomade",
@@ -7599,6 +7827,25 @@
       "language": "en",
       "image": "https://s.france24.com/media/display/0b816658-03a9-11f2-9256-c96e65c7c051/w:1024/p:16x9/EN-20261228-190338-191220-CS.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Vaiano",
+      "categories": [
+        "Ciência",
+        "Energia nuclear",
+        "física",
+        "FUSÃO NUCLEAR",
+        "Sol"
+      ],
+      "title": "O que é fusão a frio?",
+      "url": "https://super.abril.com.br/coluna/oraculo/o-que-e-fusao-a-frio/",
+      "description": "Entenda o que é esse processo físico hipotético",
+      "date": "2026-12-29T17:00:50+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Fusao_a_frio.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -11264,6 +11511,19 @@
     },
     {
       "audio_url": "",
+      "author": "Redacción de Genbeta",
+      "categories": [],
+      "title": "Juan José Ebenezer, mecánico: “Cuando enciendas el coche, espera entre 30 y 40 segundos mientras te pones el cinturón o haces otra cosa. Esos segundos pueden marcar la diferencia entre que el motor se desgaste más o menos”",
+      "url": "https://www.genbeta.com/protagonista/juan-jose-ebenezer-mecanico-cuando-enciendas-coche-espera-30-40-segundos-te-pones-cinturon-haces-otra-cosa-esos-segundos-pueden-marcar-diferencia-que-motor-se-desgaste",
+      "description": "Se suele pensar que, al arrancar el coche y salir lentamente del parking, se está haciendo lo correcto para proteger el motor durante esos primeros metros. Sin embargo, según el mecánico Juan José Ebenezer, vale la pena esperar un poco más antes de ponerse en marcha: dejar que funcione durante 30-40 segundos al ralentí",
+      "date": "2026-12-27T19:00:26+00:00",
+      "source": "Genbeta",
+      "language": "es",
+      "image": "https://i.blogs.es/be37de/mecanico-juan-jose-ebenezer/1024_2000.jpeg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Bela Lobato",
       "categories": [
         "Ciência",
@@ -11279,19 +11539,6 @@
       "source": "Superinteressante",
       "language": "pt",
       "image": "https://super.abril.com.br/wp-content/uploads/2026/12/pimentas-cultivadas-estacao-espacial-internacional.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Redacción de Genbeta",
-      "categories": [],
-      "title": "Juan José Ebenezer, mecánico: “Cuando enciendas el coche, espera entre 30 y 40 segundos mientras te pones el cinturón o haces otra cosa. Esos segundos pueden marcar la diferencia entre que el motor se desgaste más o menos”",
-      "url": "https://www.genbeta.com/protagonista/juan-jose-ebenezer-mecanico-cuando-enciendas-coche-espera-30-40-segundos-te-pones-cinturon-haces-otra-cosa-esos-segundos-pueden-marcar-diferencia-que-motor-se-desgaste",
-      "description": "Se suele pensar que, al arrancar el coche y salir lentamente del parking, se está haciendo lo correcto para proteger el motor durante esos primeros metros. Sin embargo, según el mecánico Juan José Ebenezer, vale la pena esperar un poco más antes de ponerse en marcha: dejar que funcione durante 30-40 segundos al ralentí",
-      "date": "2026-12-27T19:00:26+00:00",
-      "source": "Genbeta",
-      "language": "es",
-      "image": "https://i.blogs.es/be37de/mecanico-juan-jose-ebenezer/1024_2000.jpeg",
       "kind": "magazine"
     },
     {
@@ -11387,21 +11634,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Aerotrastorno"
-      ],
-      "title": "Se confirma que la NASA está buscando piezas de Blackbird SR-71 en museos",
-      "url": "http://www.microsiervos.com/archivo/aerotrastorno/confirmado-nasa-busca-piezas-blackbird-sr-71-museos.html",
-      "description": "Uno de los SR-71 de la NASA en el Centro de Investigación de Vuelo de Dryden cuando aún estaban en servicio con la agencia – NASA\n\nEl pasado mes de mayo un Lockheed SR-71 «Blackbird» que llevaba décadas expuesto en el exterior del Centro Armstrong de Investigaciones de Vuelo desapareció de ese lugar. La gente de TWZ fu",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/SR71NASABis.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Andrew Paul",
       "categories": [
         "Technology",
@@ -11429,6 +11661,21 @@
       "source": "تقني بلس",
       "language": "ar",
       "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Aerotrastorno"
+      ],
+      "title": "Se confirma que la NASA está buscando piezas de Blackbird SR-71 en museos",
+      "url": "http://www.microsiervos.com/archivo/aerotrastorno/confirmado-nasa-busca-piezas-blackbird-sr-71-museos.html",
+      "description": "Uno de los SR-71 de la NASA en el Centro de Investigación de Vuelo de Dryden cuando aún estaban en servicio con la agencia – NASA\n\nEl pasado mes de mayo un Lockheed SR-71 «Blackbird» que llevaba décadas expuesto en el exterior del Centro Armstrong de Investigaciones de Vuelo desapareció de ese lugar. La gente de TWZ fu",
+      "date": "2026-12-27T16:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/SR71NASABis.webp",
       "kind": "magazine"
     },
     {
@@ -11528,25 +11775,6 @@
       "source": "Journal du Geek – Espace",
       "language": "fr",
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/Shenlong-1280x853.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Sociedade",
-        "agência",
-        "Lixo",
-        "Meio Ambiente",
-        "plástico"
-      ],
-      "title": "67% dos plásticos que chegam às cooperativas de reciclagem vão para aterros ou lixões, aponta estudo",
-      "url": "https://super.abril.com.br/sociedade/67-dos-plasticos-que-chegam-as-cooperativas-de-reciclagem-vao-para-aterros-ou-lixoes-aponta-estudo/",
-      "description": "Falta de compradores, baixo valor de venda e embalagens de difícil reciclagem comprometem a renda dos catadores e geram custos para as cooperativas; levantamento analisou 50 organizações nas cinco regiões do país",
-      "date": "2026-12-27T13:00:37+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_plastico-aterro_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11657,43 +11885,6 @@
     },
     {
       "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Sociedade",
-        "espaço",
-        "Fotografia",
-        "NASA"
-      ],
-      "title": "Natal no espaço? Veja as fotos divulgadas pela NASA nesta semana",
-      "url": "https://super.abril.com.br/sociedade/natal-no-espaco-veja-as-fotos-divulgadas-pela-nasa-nesta-semana/",
-      "description": "Astronautas com gorros de Papai Noel, a Grande Nuvem de Magalhães e o propulsor Super Heavy estão entre as imagens divulgadas pela agência espacial.",
-      "date": "2026-12-26T22:00:34+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/nasa-semana-festas-estacao-espacial.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Mundo Estranho",
-        "Café",
-        "Cafeína",
-        "Redação Digital",
-        "site mundo estranho"
-      ],
-      "title": "O chá-mate tem mais cafeína do que o café? Especialistas explicam",
-      "url": "https://super.abril.com.br/mundo-estranho/o-cha-mate-tem-mais-cafeina-do-que-o-cafe-especialistas-explicam/",
-      "description": "Confira a quantidade da cafeína em bebidas como expresso e chimarrão.",
-      "date": "2026-12-26T21:00:05+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cha-mate-cafeina_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "فريق عرب هاردوير",
       "categories": [
         "تقنية"
@@ -11705,25 +11896,6 @@
       "source": "عرب هاردوير",
       "language": "ar",
       "image": "https://arabhardware.net/storage/media/2026/12/img-33ded782777d-M4PU2J8C.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Maria Clara Rossini",
-      "categories": [
-        "Ciência",
-        "cérebro",
-        "Edição Impressa",
-        "Memória",
-        "NEUROCIÊNCIA"
-      ],
-      "title": "Neurotensina: a molécula que ajuda o cérebro a separar lembranças boas e ruins",
-      "url": "https://super.abril.com.br/ciencia/neurotensina-a-molecula-que-ajuda-o-cerebro-a-separar-lembrancas-boas-e-ruins/",
-      "description": "Em experimentos com ratos, cientistas identificaram uma molécula que define a valência emocional das memórias.",
-      "date": "2026-12-26T19:00:14+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_cerebro-separa-lembrancas_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11740,25 +11912,6 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/12/00-header_2c127e.jpg?quality=85",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Saúde",
-        "agência",
-        "Câncer",
-        "Câncer de Mama",
-        "GENE"
-      ],
-      "title": "Síndrome de Li‑Fraumeni: os mistérios de um câncer hereditário brasileiro",
-      "url": "https://super.abril.com.br/saude/sindrome-de-li-fraumeni-os-misterios-de-um-cancer-hereditario-brasileiro/",
-      "description": "O Brasil lidera o ranking mundial da síndrome de Li-Fraumeni, uma mutação hereditária que provoca vários tipos de câncer ao longo de gerações.",
-      "date": "2026-12-26T17:00:58+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Sindrome-de-Li-Fraumeni_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11821,25 +11974,6 @@
       "source": "Popular Science",
       "language": "en",
       "image": "https://www.popsci.com/wp-content/uploads/2026/12/juvenile-lake-sturgeon.png?quality=85",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Sociedade",
-        "Edição Impressa",
-        "Justiça",
-        "Política",
-        "Psicologia"
-      ],
-      "title": "Como funciona a constelação familiar e quais são suas regras teorizadas",
-      "url": "https://super.abril.com.br/sociedade/como-funciona-a-constelacao-familiar-e-quais-sao-suas-regras-teorizadas/",
-      "description": "Entenda as chamadas leis do amor criadas pelo alemão Bert Hellinger – e por que o Conselho Federal de Psicologia considera a prática incompatível com a profissão.",
-      "date": "2026-12-26T15:00:27+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2024/05/SI_463_Constelacao_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11985,24 +12119,6 @@
       "source": "عرب هاردوير",
       "language": "ar",
       "image": "https://arabhardware.net/storage/media/2026/12/hrvce5kdedxykgwynwzktb-lb3cjBOe.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Ciência",
-        "Mundo Estranho",
-        "Redação Digital",
-        "site mundo estranho"
-      ],
-      "title": "Heterocromia: por que algumas pessoas têm olhos de cores diferentes?",
-      "url": "https://super.abril.com.br/mundo-estranho/heterocromia-por-que-algumas-pessoas-tem-olhos-de-cores-diferentes/",
-      "description": "Rara e fascinante, a heterocromia atinge menos de 1% da população mundial e pode ter origem genética ou surgir após lesões e doenças.",
-      "date": "2026-12-26T11:00:26+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_cor-dos-olhos-diferentes_site.jpg",
       "kind": "magazine"
     },
     {
@@ -13759,21 +13875,6 @@
     },
     {
       "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Juegos y Diversión"
-      ],
-      "title": "Squareword: un Wordle en el que hay que encontrar diez palabras cruzadas",
-      "url": "http://www.microsiervos.com/archivo/juegos-y-diversion/squareword-wordle-diez-palabras-cruzadas.html",
-      "description": "Squareword es una ingeniosa variación del Wordle que surgió hace años, cuando parecía que ya se habían agotado todas las formas de complicar el jueguecito, y que no conocía hasta ahora. Consiste en descubrir las 25 letras de diez palabras en una cuadrícula de 5×5 casillas (las palabras en inglés). Hay cinco en horizont",
-      "date": "2026-12-24T08:15:33+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/squareword.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [
         "Gesellschaft & Psychologie"
@@ -14023,21 +14124,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Ciencia"
-      ],
-      "title": "La Voyager 1 vuelve a enviar datos de sus instrumentos",
-      "url": "http://www.microsiervos.com/archivo/ciencia/voyager-1-vuelve-enviar-datos-instrumentos.html",
-      "description": "Impresión artística de una de la Voyager 1 – NASA/JPL-Caltech\n\nComo un regalo de Navidad adelantado para quienes somos del ramo del espaciotrastorno la NASA ha confirmado hace unas horas que la Voyager 1 vuelve a enviar datos de sus instrumentos después de aproximadamente un mes sin hacerlo.\n\nLa sonda dejó de enviar da",
-      "date": "2026-12-23T14:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2025/VoyagerZoombandoPorElEspacio.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
@@ -14096,21 +14182,6 @@
       "source": "GEO Natur",
       "language": "de",
       "image": "https://image.geo.de/38738080/t/R9/v3/w1440/r1.7778/-/tyrannosaurus-und-triceratops.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Aerotrastorno"
-      ],
-      "title": "Lufthansa también retira el Boeing 777X de su programación para 2027",
-      "url": "http://www.microsiervos.com/archivo/aerotrastorno/lufthansa-retira-boeing-777x-programacion-2027.html",
-      "description": "Impresión artística de u Boeing 777X de Lufthansa en vuelo – Boeing\n\nPrimero fue Emirates pero ahora también Lufthansa ha retirado el Boeing 777X de su programación para 2027. La causa, la misma, la incertidumbre acerca de la fecha de entrega de los aviones ahora que General Electric tiene que rediseñar un componente f",
-      "date": "2026-12-23T10:30:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/Boeing777xLufthansa.webp",
       "kind": "magazine"
     },
     {
@@ -14180,21 +14251,6 @@
       "source": "البوابة العربية للأخبار التقنية",
       "language": "ar",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "La NASA programa al menos dos paseos espaciales para reparar el sistema de refrigeración de la Estación Espacial Internacional",
-      "url": "http://www.microsiervos.com/archivo/espacio/nasa-programa-paseos-espaciales-reparacion-sistema-refrigeracion-estacion-espacial-internacional.html",
-      "description": "Mike Hopkins llevando la una bomba de amoníaco nueva a su sitio en 2013 – NASA TV\n\nComo era previsible la NASA ha programado al menos dos paseos espaciales para sustituir la bomba de amoníaco del circuito de refrigeración B de la Estación Espacial Internacional (EEI) que falló este lunes. Se llevarán a cabo tan pronto ",
-      "date": "2026-12-23T09:30:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/ReparacionBombaAmoniacoEEI.png.webp",
       "kind": "magazine"
     },
     {
@@ -14324,21 +14380,6 @@
       "date": "2026-12-22T23:42:31+00:00",
       "source": "bild der wissenschaft",
       "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Inteligencia artificial"
-      ],
-      "title": "Cómo sería el mundo si a Marie Curie, Einstein o los Hermanos Wright les hubieran prohibido investigar sus «temáticas prohibidas»",
-      "url": "http://www.microsiervos.com/archivo/ia/madame-curie-einstein-wright-prohibicion-investigacion-ia.html",
-      "description": "We're supposed to be terrified of what 8 billion people might do with AI.\n\nWe're vastly more concerned about what a handful of people might do if they control access to the most vital technology ever invented.\n\nHelp us fight: https://t.co/2ZvlQPR7XR https://t.co/SermQgHWtR— Alliance for the Future (@aftfuture) December",
-      "date": "2026-12-22T22:07:48+00:00",
-      "source": "Microsiervos",
-      "language": "es",
       "image": "",
       "kind": "magazine"
     },
@@ -14626,7 +14667,7 @@
       "date": "2026-12-21T06:10:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/xr2026-45bf6.jpg?1797833401",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/xr2026-45bf6.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -14639,7 +14680,7 @@
       "date": "2026-12-21T06:05:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261203_rptr_caisse_alsacienne_de_l_alimentation-5-61f0a.jpg?1797833102",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261203_rptr_caisse_alsacienne_de_l_alimentation-5-61f0a.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -14671,6 +14712,19 @@
       "language": "de",
       "image": "",
       "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Alexandre-Reza Kokabi",
+      "categories": [],
+      "title": "Pourquoi la lutte contre le racisme est une lutte écologiste",
+      "url": "https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste",
+      "description": "Dans une série d'articles, Reporterre décortique de grandes questions de l'écologie politique. Ici : pourquoi la lutte écologiste et la lutte contre le racisme sont intimement liées.  « Nous sommes nombreux·ses à avoir découvert la mission de notre génération : travailler à un projet écologiste où l'égale dignité humai",
+      "date": "2026-12-21T06:00:00+00:00",
+      "source": "Reporterre",
+      "language": "fr",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/autochtone_climat_repoterre-2-1f189.jpg?1798648746",
+      "kind": "presse"
     },
     {
       "audio_url": "",
@@ -14773,7 +14827,7 @@
       "date": "2026-12-20T06:00:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261210-19-0866c.jpg?1797746401",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261210-19-0866c.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -14846,20 +14900,20 @@
       "date": "2026-12-19T06:10:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1797660602",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1798648746",
       "kind": "presse"
     },
     {
       "audio_url": "",
       "author": "Antoine Berlioz, Justin Carrette",
       "categories": [],
-      "title": "Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées",
+      "title": "Pour cohabiter avec l'ours, ils plantent des arbres fruitiers",
       "url": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
       "description": "En Ariège, des bénévoles de l'association Ferus plantent des arbres fruitiers pour tenter de construire une cohabitation plus apaisée entre l'ours, majoritairement végétarien, et les éleveurs. \nLe Couserans (Ariège), reportage \nIl faut grimper jusqu'au col d'Ayens, à près de 1 000 mètres d'altitude, pour rejoindre le p",
       "date": "2026-12-19T06:05:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/14-aberlioz-2026-11-27-ae201.jpg?1797660303",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/14-aberlioz-2026-11-27-ae201.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -14872,7 +14926,7 @@
       "date": "2026-12-19T06:00:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH525/afp__20261117__hl_lcanguilhem_3393049__v1__highres__franceyellowvestsprotestblockeds-588e9.jpg?1797660000",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH525/afp__20261117__hl_lcanguilhem_3393049__v1__highres__franceyellowvestsprotestblockeds-588e9.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -14900,7 +14954,7 @@
       "date": "2026-12-18T16:57:27+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__hl_xbouzas_3425116__v1__highres__francepoliticsnationalassemblynoconf-d8aee.jpg?1797613082",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__hl_xbouzas_3425116__v1__highres__francepoliticsnationalassemblynoconf-d8aee.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -14913,7 +14967,7 @@
       "date": "2026-12-18T16:34:13+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261105__d6km466__v1__highres__turkeyenviromentclimatecoalenergy_1_-e90d1.jpg?1797611656",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261105__d6km466__v1__highres__turkeyenviromentclimatecoalenergy_1_-e90d1.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -14968,13 +15022,13 @@
       "audio_url": "",
       "author": "Jeanne Cassard",
       "categories": [],
-      "title": "« Il a tenté » : le départ d'António Guterres laisse l'ONU sans boussole pour le climat",
+      "title": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
       "url": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
       "description": "Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nations unies sur un constat d'échec. Dix ans après son arrivée, le multilatéralisme climatique est à bout de souffle.  Il part « sans se faire aucune illusion sur l'état du monde ». Le discours d'a",
       "date": "2026-12-18T15:37:34+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2q46j6__v1__highres__usundiplomacyguterres_1_-82888.jpg?1797608258",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2q46j6__v1__highres__usundiplomacyguterres_1_-82888.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -15067,7 +15121,7 @@
       "date": "2026-12-18T12:11:48+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261116__hl_fscheiber_3391425__v1__highres__francesecuritypolicenationale_1_-0e911.jpg?1797595910",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261116__hl_fscheiber_3391425__v1__highres__francesecuritypolicenationale_1_-0e911.jpg?1798648746",
       "kind": "presse"
     },
     {
@@ -15095,7 +15149,7 @@
       "date": "2026-12-18T10:54:58+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20230723__hl_mcohen_2116953__v1__highres__franceillustrationvendee_1_-2-bd41d.jpg?1797591303",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20230723__hl_mcohen_2116953__v1__highres__franceillustrationvendee_1_-2-bd41d.jpg?1798648747",
       "kind": "presse"
     },
     {
@@ -15212,7 +15266,7 @@
       "date": "2026-12-18T06:05:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/capture_d_e_cran_2026-12-18_a_16.14_44-b3ed3.png?1797606894",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/capture_d_e_cran_2026-12-18_a_16.14_44-b3ed3.png?1798648747",
       "kind": "presse"
     },
     {
@@ -15225,7 +15279,7 @@
       "date": "2026-12-18T06:00:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/fubdown-1abc9.jpg?1797573600",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/fubdown-1abc9.jpg?1798648747",
       "kind": "presse"
     },
     {
@@ -15238,7 +15292,7 @@
       "date": "2026-12-18T05:30:00+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/mallepandore_v3-2c4cb.jpg?1797571801",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/mallepandore_v3-2c4cb.jpg?1798648747",
       "kind": "presse"
     },
     {
@@ -15270,7 +15324,7 @@
       "date": "2026-12-17T16:41:46+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261202__d98z6nb__v1__highres__franceconstructioninfrastructuredigitaldata-f7e3d.jpg?1797525706",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261202__d98z6nb__v1__highres__franceconstructioninfrastructuredigitaldata-f7e3d.jpg?1798648747",
       "kind": "presse"
     },
     {
@@ -15283,7 +15337,7 @@
       "date": "2026-12-17T16:21:10+00:00",
       "source": "Reporterre",
       "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241028__36ky4bf__v1__highres__franceenergynucleargreenpeacedemo_1_-2f9e6.jpg?1797524470",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241028__36ky4bf__v1__highres__franceenergynucleargreenpeacedemo_1_-2f9e6.jpg?1798648747",
       "kind": "presse"
     },
     {
@@ -15300,19 +15354,6 @@
       "language": "en",
       "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121526_KH_AI-meeting_main.jpg?w=800",
       "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "La rédaction de Reporterre",
-      "categories": [],
-      "title": "Entassés dans des cages et blessés : une ONG réclame l'interdiction de la vente de saumon norvégien",
-      "url": "https://reporterre.net/Entasses-dans-des-cages-et-blesses-une-ONG-reclame-l-interdiction-de-la-vente-de-saumon-norvegien",
-      "description": "À l'approche des fêtes de fin d'année, l'ONG européenne de défense des consommateurs Foodwatch appelle à retirer des rayons des supermarchés le saumon provenant de Norvège. Elle a rendu publiques le 15 décembre des vidéos, affirmant qu'elles ont été filmées dans trois élevages piscicoles norvégiens appartenant au group",
-      "date": "2026-12-17T14:58:18+00:00",
-      "source": "Reporterre",
-      "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/saumonsbreve-aceff.jpg?1797519502",
-      "kind": "presse"
     },
     {
       "audio_url": "",
@@ -15347,45 +15388,6 @@
       "language": "en",
       "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/0127_tech-fic_main.jpg?w=800",
       "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Ludovic Clerima",
-      "categories": [],
-      "title": "Le RN fait semblant d'être écolo pour séduire les électeurs guadeloupéens",
-      "url": "https://reporterre.net/Le-RN-se-repeint-en-vert-en-Guadeloupe-100-communication-zero-action",
-      "description": "Accès à l'eau, algues, agriculture... Le parti d'extrême droite mise sur les sujets environnementaux pour attirer la population. Mais cette opération séduction cache souvent des discours vides et des choix antiécologiques.  Plus question de nier la réalité du changement climatique au Rassemblement national. En Guadelou",
-      "date": "2026-12-17T13:55:28+00:00",
-      "source": "Reporterre",
-      "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/collage_-_format_site_web_3_-4-53d75.png?1797515735",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "La rédaction de Reporterre",
-      "categories": [],
-      "title": "« Une profanation » : David Lisnard baptise un engin de chantier sous le nom de la militante écolo Rachel Carson",
-      "url": "https://reporterre.net/Une-profanation-David-Lisnard-baptise-un-engin-de-chantier-sous-le-nom-de-la-militante-ecolo-Rachel-Carson",
-      "description": "David Lisnard fait décidément parler de lui. Le maire de Cannes (Alpes-Maritimes) et candidat à l'élection présidentielle pour son parti libéral-conservateur Nouvelle Énergie a inauguré dans sa ville, le 30 novembre, un microtunnelier baptisé « Rachel ». Ce prénom fait référence à la biologiste américaine Rachel Carson",
-      "date": "2026-12-17T13:46:52+00:00",
-      "source": "Reporterre",
-      "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/bapte_me-microtunnelier-rachel-4_640x960-28af3.jpg?1797515217",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "La rédaction de Reporterre",
-      "categories": [],
-      "title": "Le glyphosate réautorisé pour les sept prochaines années",
-      "url": "https://reporterre.net/Le-glyphosate-reautorise-pour-les-sept-prochaines-annees",
-      "description": "Le glyphosate reste autorisé jusqu'en 2033, a appris France Inter. Depuis 2015, l'herbicide est classé comme « cancérogène probable » par le Centre international de recherche sur le cancer (CIRC). \nL'avocate des associations environnementales qui contestaient ce renouvellement et ex-ministre de l'Environnement Corinne ",
-      "date": "2026-12-17T12:43:11+00:00",
-      "source": "Reporterre",
-      "language": "fr",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH451/capture_d_e_cran_2026-12-17_a_12.53_42-fbf45.png?1797511535",
-      "kind": "presse"
     },
     {
       "audio_url": "",
@@ -16846,11 +16848,11 @@
     {
       "source": "Microsiervos",
       "kind": "magazine",
-      "ok": false,
-      "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2026-12-30T09:57:29.838878+00:00",
-      "success_at": "2026-12-29T15:59:05.158494+00:00",
-      "last_slot": "2026-12-29:magazine"
+      "ok": true,
+      "count": 15,
+      "updated_at": "2026-12-30T17:35:25.617269+00:00",
+      "success_at": "2026-12-30T17:35:25.617269+00:00",
+      "last_slot": "2026-12-30:magazine"
     },
     {
       "source": "Xataka",
@@ -16901,8 +16903,8 @@
       "source": "bild der wissenschaft",
       "kind": "magazine",
       "ok": false,
-      "error": "<urlopen error timed out>",
-      "updated_at": "2026-12-30T09:57:29.838878+00:00",
+      "error": "HTTP Error 503: Service Unavailable",
+      "updated_at": "2026-12-30T17:35:25.617269+00:00",
       "success_at": "2026-12-29T15:59:05.158494+00:00",
       "last_slot": "2026-12-29:magazine"
     },
@@ -16965,7 +16967,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-30T09:57:29.838878+00:00",
+      "updated_at": "2026-12-30T17:35:25.617269+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17046,7 +17048,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-30T09:57:29.838878+00:00",
+      "updated_at": "2026-12-30T17:35:25.617269+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17161,11 +17163,11 @@
     {
       "source": "Reporterre",
       "kind": "presse",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-30T09:57:29.838878+00:00",
-      "success_at": "2026-12-21T07:23:45.813252+00:00",
-      "last_slot": "2026-12-21:8"
+      "ok": true,
+      "count": 27,
+      "updated_at": "2026-12-30T17:35:25.617269+00:00",
+      "success_at": "2026-12-30T17:35:25.617269+00:00",
+      "last_slot": "2026-12-30:8"
     },
     {
       "source": "BBC Global News Podcast",
@@ -17181,7 +17183,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2026-12-30T09:57:29.838878+00:00",
+      "updated_at": "2026-12-30T17:35:25.617269+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
@@ -17189,10 +17191,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 41,
-      "updated_at": "2026-12-29T15:59:05.158494+00:00",
-      "success_at": "2026-12-29T15:59:05.158494+00:00",
-      "last_slot": "2026-12-29:magazine"
+      "count": 42,
+      "updated_at": "2026-12-30T17:35:25.617269+00:00",
+      "success_at": "2026-12-30T17:35:25.617269+00:00",
+      "last_slot": "2026-12-30:magazine"
     },
     {
       "source": "Pplware",
@@ -17213,5 +17215,5 @@
       "last_slot": "2026-12-25:magazine"
     }
   ],
-  "refreshed_sources": 46
+  "refreshed_sources": 3
 }
