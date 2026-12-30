@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:35:25.617269+00:00",
+  "updated_at": "2026-12-30T22:55:33.320811+00:00",
   "press_updated_at": "2026-12-30T17:35:25.617269+00:00",
   "articles": [
     {
@@ -4747,6 +4747,51 @@
     },
     {
       "audio_url": "",
+      "author": "",
+      "categories": [
+        "Gesellschaft & Psychologie"
+      ],
+      "title": "Was sich die Deutschen fürs Neue Jahr vornehmen",
+      "url": "https://wissenschaft.de/artikel/was-sich-die-deutschen-fuers-neue-jahr-vornehmen",
+      "description": "Weniger Stress, mehr Sport und mehr Zeit mit Familie und Freunden stehen ganz oben auf der Liste der guten Vorsätze, zeigt eine Umfrage.",
+      "date": "2026-12-30T05:31:21+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Gesellschaft & Psychologie"
+      ],
+      "title": "Verschwörungsdenken in Deutschland: Wo Demokratie an Grenzen stößt",
+      "url": "https://wissenschaft.de/artikel/verschwoerungsdenken-in-deutschland-wo-demokratie-an-grenzen-stoesst",
+      "description": "Verschwörungsdenken in Deutschland: Wo Demokratie an Grenzen stößt",
+      "date": "2026-12-30T05:31:11+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Astronomie & Physik"
+      ],
+      "title": "Überschall im Flaschenhals: Warum Sektkorken knallen",
+      "url": "https://wissenschaft.de/artikel/ueberschall-im-flaschenhals-warum-sektkorken-knallen",
+      "description": "Überschall im Flaschenhals: Warum Sektkorken knallen",
+      "date": "2026-12-30T05:30:58+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "فرانس24",
       "categories": [
         "الشرق الأوسط"
@@ -7459,6 +7504,21 @@
       "language": "en",
       "image": "https://s.france24.com/media/display/dba69c12-02d8-11f2-aaee-216aed18483f/w:1024/p:16x9/cuba-drones.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Gesundheit & Medizin"
+      ],
+      "title": "Zufallsfund mit Tiefenwirkung: So weckt Minoxidil ruhende Haarfollikel",
+      "url": "https://wissenschaft.de/artikel/zufallsfund-mit-tiefenwirkung-so-weckt-minoxidil-ruhende-haarfollikel",
+      "description": "Moderne Wirkstoffe zeigen, dass die Pharmakologie helfen kann, auch wenn die vollständige Regeneration des menschlichen Haars wohl ein Geheimnis bleiben wird.",
+      "date": "2026-12-29T17:51:25+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
+      "image": "",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -13875,21 +13935,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Gesellschaft & Psychologie"
-      ],
-      "title": "Weihnachten: Woher kommen Ochs und Esel?",
-      "url": "https://wissenschaft.de/artikel/weihnachten-woher-kommen-ochs-und-esel",
-      "description": "In vielen Weihnachtsliedern und in fast allen Krippen-Darstellungen kommen Ochs und Esel vor. Aber woher kommt diese Szene? Ein Historiker geht dem nach.",
-      "date": "2026-12-24T08:00:00+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "عبدالرحمن محمد",
       "categories": [
         "شروحات"
@@ -13900,6 +13945,21 @@
       "date": "2026-12-24T08:00:00+00:00",
       "source": "تقني بلس",
       "language": "ar",
+      "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Gesellschaft & Psychologie"
+      ],
+      "title": "Weihnachten: Woher kommen Ochs und Esel?",
+      "url": "https://wissenschaft.de/artikel/weihnachten-woher-kommen-ochs-und-esel",
+      "description": "In vielen Weihnachtsliedern und in fast allen Krippen-Darstellungen kommen Ochs und Esel vor. Aber woher kommt diese Szene? Ein Historiker geht dem nach.",
+      "date": "2026-12-24T08:00:00+00:00",
+      "source": "bild der wissenschaft",
+      "language": "de",
       "image": "",
       "kind": "magazine"
     },
@@ -14700,21 +14760,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Gesellschaft & Psychologie"
-      ],
-      "title": "Warum nicht alle Kinder gleich früh sprechen lernen",
-      "url": "https://wissenschaft.de/artikel/warum-nicht-alle-kinder-gleich-frueh-sprechen-lernen",
-      "description": "Manche Kleinkinder entwickeln früh einen großen Wortschatz, andere brauchen länger. Eine Studie zeigt nun Unterschiede zwischen den verschiedenen Lerntypen auf.",
-      "date": "2026-12-21T06:00:56+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Alexandre-Reza Kokabi",
       "categories": [],
       "title": "Pourquoi la lutte contre le racisme est une lutte écologiste",
@@ -14725,21 +14770,6 @@
       "language": "fr",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/autochtone_climat_repoterre-2-1f189.jpg?1798648746",
       "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Astronomie & Physik"
-      ],
-      "title": "Fakt oder Mythos: Gab es den Stern von Bethlehem?",
-      "url": "https://wissenschaft.de/artikel/fakt-oder-mythos-gab-es-den-stern-von-bethlehem",
-      "description": "In der Weihnachtsgeschichte leitete ein Stern die drei Weisen zum Jesuskind. Ob dieser Stern existiert haben kann, hat ein Physiker erneut untersucht.",
-      "date": "2026-12-21T05:31:02+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
     },
     {
       "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvbfpr.mp3",
@@ -14856,36 +14886,6 @@
       "description": "Der Beitrag Weihnachten ohne Geschenke, was dann? erschien zuerst auf Quarks.",
       "date": "2026-12-19T08:26:41+00:00",
       "source": "Quarks",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Gesundheit & Medizin"
-      ],
-      "title": "Aktuelle Studienlage: Der Zusammenhang zwischen PEA und Entzündungsprozessen",
-      "url": "https://wissenschaft.de/artikel/aktuelle-studienlage-der-zusammenhang-zwischen-pea-und",
-      "description": "PEA zeigt, wie der Körper Entzündungen selbst regulieren kann und ist daher Gegenstand umfangreicher Grundlagenforschungen.",
-      "date": "2026-12-19T08:00:00+00:00",
-      "source": "bild der wissenschaft",
-      "language": "de",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Technik & Digitales"
-      ],
-      "title": "Möglichkeiten und Grenzen von KI in der Finanzmarktanalyse",
-      "url": "https://wissenschaft.de/artikel/moeglichkeiten-und-grenzen-von-ki-in-der-finanzmarktanalyse",
-      "description": "KI kann die Finanzmarktanalyse sinnvoll unterstützen, aber liefert sie verlässliche Kursprognosen?",
-      "date": "2026-12-19T08:00:00+00:00",
-      "source": "bild der wissenschaft",
       "language": "de",
       "image": "",
       "kind": "magazine"
@@ -16902,11 +16902,11 @@
     {
       "source": "bild der wissenschaft",
       "kind": "magazine",
-      "ok": false,
-      "error": "HTTP Error 503: Service Unavailable",
-      "updated_at": "2026-12-30T17:35:25.617269+00:00",
-      "success_at": "2026-12-29T15:59:05.158494+00:00",
-      "last_slot": "2026-12-29:magazine"
+      "ok": true,
+      "count": 50,
+      "updated_at": "2026-12-30T22:55:33.320811+00:00",
+      "success_at": "2026-12-30T22:55:33.320811+00:00",
+      "last_slot": "2026-12-30:magazine"
     },
     {
       "source": "Quarks",
@@ -16967,7 +16967,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-30T17:35:25.617269+00:00",
+      "updated_at": "2026-12-30T22:55:33.320811+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17048,7 +17048,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-30T17:35:25.617269+00:00",
+      "updated_at": "2026-12-30T22:55:33.320811+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17183,7 +17183,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2026-12-30T17:35:25.617269+00:00",
+      "updated_at": "2026-12-30T22:55:33.320811+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
@@ -17215,5 +17215,5 @@
       "last_slot": "2026-12-25:magazine"
     }
   ],
-  "refreshed_sources": 3
+  "refreshed_sources": 1
 }
