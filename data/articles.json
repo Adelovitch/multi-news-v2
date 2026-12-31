@@ -1,7 +1,83 @@
 {
-  "updated_at": "2026-12-31T11:31:28.781210+00:00",
+  "updated_at": "2026-12-31T18:58:10.457507+00:00",
   "press_updated_at": "2026-12-31T11:31:28.781210+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "Redação Superinteressante",
+      "categories": [
+        "Mundo Estranho",
+        "Ano Novo",
+        "mundo",
+        "oceania",
+        "pacífico"
+      ],
+      "title": "Qual é o primeiro lugar a comemorar o Ano-Novo?",
+      "url": "https://super.abril.com.br/mundo-estranho/qual-e-o-primeiro-lugar-a-comemorar-o-ano-novo/",
+      "description": "Adeus, ano velho...",
+      "date": "2026-12-31T17:00:38+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2020/12/d-1.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Bruno Vaiano",
+      "categories": [
+        "Ciência",
+        "árvores",
+        "Clonagem",
+        "Genética",
+        "plantas"
+      ],
+      "title": "Duas árvores clonadas teriam galhos idênticos?",
+      "url": "https://super.abril.com.br/coluna/oraculo/duas-arvores-clonadas-teriam-galhos-identicos/",
+      "description": "Irmãos gêmeos têm a mesma digital?",
+      "date": "2026-12-31T15:01:41+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Arvore_clonada.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "História",
+        "Bebidas",
+        "Bebidas alcóolicas",
+        "champanhe",
+        "comida"
+      ],
+      "title": "Champanhe: conheça a história da bebida que pisca",
+      "url": "https://super.abril.com.br/historia/champanhe-conheca-a-historia-da-bebida-que-pisca/",
+      "description": "A origem acidental. As aventuras de Dom Pérignon e da Viúva Clicquot. Os segredos da produção. E um brinde ao vinho com gosto de estrelas.",
+      "date": "2026-12-31T13:00:56+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2020/12/SI_422_Champanhe_Abre.png",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Rafael Battaglia",
+      "categories": [
+        "Sociedade",
+        "Ano Novo",
+        "BRANCO /COR/",
+        "Brasil",
+        "comida"
+      ],
+      "title": "Roupa branca e comer lentilha: qual a origem dessas tradições de Ano-Novo?",
+      "url": "https://super.abril.com.br/sociedade/roupa-branca-e-comer-lentilha-qual-a-origem-dessas-tradicoes-de-ano-novo/",
+      "description": "Supostos costumes da Roma Antiga e uma estratégia para combater a intolerância religiosa estão por trás de alguns dos costumes do réveillon brasileiro.",
+      "date": "2026-12-31T12:02:24+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_supersticao-ano-novo_site.jpg",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "",
@@ -2268,6 +2344,25 @@
       "language": "fr",
       "image": "https://s.france24.com/media/display/feed8d76-04fd-11f2-881d-c96e65c7c051/w:1024/p:16x9/FR-20261231-100115-100445-CS.jpg",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Ciência",
+        "agência",
+        "animais",
+        "evolução",
+        "fóssil"
+      ],
+      "title": "Artrópodes gigantes do Carbonífero teriam surgido por falta de predadores, não por excesso de oxigênio",
+      "url": "https://super.abril.com.br/ciencia/artropodes-gigantes-do-carbonifero-teriam-surgido-por-falta-de-predadores-nao-por-excesso-de-oxigenio/",
+      "description": "Estudo da UFSCar contesta a hipótese mais aceita até então para o gigantismo de invertebrados que viviam entre 360 e 300 milhões de anos atrás.",
+      "date": "2026-12-31T10:00:55+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/Arthropleura_Reconstruction.jpg",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -7014,6 +7109,25 @@
     },
     {
       "audio_url": "",
+      "author": "Amanda Nascimento",
+      "categories": [
+        "Tecnologia",
+        "ATAQUE",
+        "Google",
+        "hacker",
+        "Inteligência artificial"
+      ],
+      "title": "Google confirma ataque hacker e roubo de códigos de dois modelos de IA. O que isso significa?",
+      "url": "https://super.abril.com.br/tecnologia/google-confirma-ataque-hacker-e-roubo-de-codigos-de-dois-modelos-de-ia-o-que-isso-significa/",
+      "description": "Em nota, a empresa explica que invasor usou credencial de funcionário para acessar códigos do Gemini 4: o Carbon e o Hydrogen.",
+      "date": "2026-12-30T22:00:58+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_-ataque-hacker-google_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Georja CALVIN-SMITH",
       "categories": [
         "Eye on Africa"
@@ -7559,6 +7673,25 @@
     },
     {
       "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Ciência",
+        "apollo",
+        "Artemis",
+        "NASA",
+        "Programa Artemis"
+      ],
+      "title": "Os dois maiores planos da NASA para 2027",
+      "url": "https://super.abril.com.br/ciencia/os-dois-maiores-planos-da-nasa-para-2027/",
+      "description": "A agência pretende reviver a cápsula que deixou astronautas presos na Estação Espacial Internacional e fazer um voo preparatório para o retorno do humano à Lua",
+      "date": "2026-12-30T19:00:01+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_missoes-nasa-2027_site.jpg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "تقرير يكشف طرق تهريب السلاح وتجنيد فلول الأسد لصالح حزب الله",
@@ -7779,6 +7912,25 @@
       "source": "Applesfera",
       "language": "es",
       "image": "https://i.blogs.es/b18c18/fotos-27.3/1024_2000.jpeg",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "Maria Clara Rossini",
+      "categories": [
+        "Saúde",
+        "agência",
+        "calor",
+        "Corpo humano",
+        "Corrida"
+      ],
+      "title": "Intensidade do exercício influencia na recuperação do corpo em dias de calor",
+      "url": "https://super.abril.com.br/saude/intensidade-do-exercicio-influencia-na-recuperacao-do-corpo-em-dias-de-calor/",
+      "description": "Diante das ondas de calor previstas para o verão, especialistas recomendam planejar as atividades já considerando a necessidade de resfriamento do corpo",
+      "date": "2026-12-30T18:00:21+00:00",
+      "source": "Superinteressante",
+      "language": "pt",
+      "image": "https://super.abril.com.br/wp-content/uploads/2025/12/2912-calor-layout_site.jpg",
       "kind": "magazine"
     },
     {
@@ -11489,23 +11641,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Tecnologia",
-        "Inteligência artificial",
-        "Robôs"
-      ],
-      "title": "Centro de treinamento de robôs tem aspecto sinistro – e 400 humanoides aprendendo a lavar louça",
-      "url": "https://super.abril.com.br/coluna/bruno-garattoni/centro-de-treinamento-de-robos-tem-aspecto-sinistro-e-400-humanoides-aprendendo-a-lavar-louca/",
-      "description": "Empresa pretende treinar autômatos para realizar tarefas simples do dia a dia, mas resultado é visualmente perturbador; veja vídeo",
-      "date": "2026-12-28T19:00:43+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_robos-lavando-louca_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Putin admits Russian missile crossed into Finland",
@@ -11626,25 +11761,6 @@
       "source": "Muy Interesante",
       "language": "es",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Saúde",
-        "Diabetes",
-        "EMAGRECIMENTO",
-        "mounjaro",
-        "Ozempic"
-      ],
-      "title": "Caneta emagrecedora pode causar cegueira súbita",
-      "url": "https://super.abril.com.br/saude/caneta-emagrecedora-pode-causar-cegueira-subita/",
-      "description": "FDA determina que esses medicamentos deverão trazer uma alerta a respeito na bula.",
-      "date": "2026-12-28T17:00:54+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Novas_Caneta_emagrecedora.jpg",
       "kind": "magazine"
     },
     {
@@ -11925,24 +12041,6 @@
     },
     {
       "audio_url": "",
-      "author": "Bruno Garattoni",
-      "categories": [
-        "Ciência",
-        "Aquecimento global",
-        "El Niño",
-        "mudanças climáticas"
-      ],
-      "title": "O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta",
-      "url": "https://super.abril.com.br/ciencia/o-que-alimentou-as-tempestades-e-o-calor-extraordinarios-de-2026-o-el-nino-e-apenas-parte-da-resposta/",
-      "description": "As emissões de CO2 também foram determinantes. Entenda porque este ano pode ser um vislumbre do nosso futuro climático.",
-      "date": "2026-12-28T12:00:41+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_o-que-esperar-el-nino_site.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "christianperez",
       "categories": [
         "Naturaleza",
@@ -11972,23 +12070,6 @@
       "source": "Muy Interesante",
       "language": "es",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Mundo Estranho",
-        "Redação Digital",
-        "site mundo estranho"
-      ],
-      "title": "O que era a Indochina? Entenda a história da região",
-      "url": "https://super.abril.com.br/mundo-estranho/o-que-era-a-indochina-entenda-a-historia-da-regiao/",
-      "description": "Composta por Vietnã, Laos e Camboja, essa colônia foi marcada pelo domínio francês e por guerras no século 20.",
-      "date": "2026-12-28T09:00:13+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2018/07/578d0cbe0e21634575204f4aindochina_map1.png",
       "kind": "magazine"
     },
     {
@@ -12078,42 +12159,6 @@
       "kind": "radio"
     },
     {
-      "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Ciência",
-        "Edição Impressa",
-        "Vírus",
-        "Vírus - Doenças"
-      ],
-      "title": "O que são os vírus gigantes e como eles desafiam a biologia tradicional",
-      "url": "https://super.abril.com.br/ciencia/o-que-sao-os-virus-gigantes-e-como-eles-desafiam-a-biologia-tradicional/",
-      "description": "Descobertas de genomas com milhares de genes e partículas visíveis reorganizaram os conceitos sobre o que define a vida.",
-      "date": "2026-12-27T23:00:20+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/04/SI_486_Virus_gigantes.jpg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bruno Carbinatto",
-      "categories": [
-        "Sociedade",
-        "Economia",
-        "Edição Impressa",
-        "RENDA"
-      ],
-      "title": "Como funciona o programa de Renda Básica Universal adotado nas Ilhas Marshall",
-      "url": "https://super.abril.com.br/sociedade/como-funciona-o-programa-de-renda-basica-universal-adotado-nas-ilhas-marshall/",
-      "description": "Pequeno arquipélago no Oceano Pacífico se tornou a primeira nação a pagar transferência incondicional de dinheiro a todos os seus moradores.",
-      "date": "2026-12-27T21:02:48+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/09/SI_491_Renda_basica_universal_1.jpg",
-      "kind": "magazine"
-    },
-    {
       "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvysfh.mp3",
       "author": "",
       "categories": [],
@@ -12125,25 +12170,6 @@
       "language": "en",
       "image": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pty2jp.jpg",
       "kind": "radio"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Ciência",
-        "agência",
-        "AGRICULTURA",
-        "alimentos",
-        "Exploração espacial"
-      ],
-      "title": "Cultivar alimentos na Lua ou em Marte pode ser bem mais difícil do que se pensa",
-      "url": "https://super.abril.com.br/ciencia/cultivar-alimentos-na-lua-ou-em-marte-pode-ser-bem-mais-dificil-do-que-se-pensa/",
-      "description": "O desafio não é só se as plantas podem crescer no espaço, mas se podemos construir sistemas agrícolas que possam realmente sustentar a vida humana fora da Terra.",
-      "date": "2026-12-27T19:00:26+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2026/12/pimentas-cultivadas-estacao-espacial-internacional.jpg",
-      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -12173,25 +12199,6 @@
       "source": "Microsiervos",
       "language": "es",
       "image": "https://img.microsiervos.com/images2026/CdC121.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "Bela Lobato",
-      "categories": [
-        "Saúde",
-        "agência",
-        "água-viva",
-        "aranhas",
-        "cobras"
-      ],
-      "title": "Verão eleva risco de picada por animal peçonhento; saiba o que fazer",
-      "url": "https://super.abril.com.br/saude/verao-eleva-risco-de-picada-por-animal-peconhento-saiba-o-que-fazer/",
-      "description": "A combinação de calor, chuvas e férias propicia o contato com escorpiões, cobras, aranhas e animais marinhos; veja os primeiros socorros caso haja acidentes",
-      "date": "2026-12-27T16:00:33+00:00",
-      "source": "Superinteressante",
-      "language": "pt",
-      "image": "https://super.abril.com.br/wp-content/uploads/2000/01/escorpiao.png",
       "kind": "magazine"
     },
     {
@@ -16805,7 +16812,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2026-12-31T11:31:28.781210+00:00",
+      "updated_at": "2026-12-31T18:58:10.457507+00:00",
       "success_at": "2026-12-30T17:35:25.617269+00:00",
       "last_slot": "2026-12-30:magazine"
     },
@@ -16859,7 +16866,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "<urlopen error timed out>",
-      "updated_at": "2026-12-31T11:31:28.781210+00:00",
+      "updated_at": "2026-12-31T18:58:10.457507+00:00",
       "success_at": "2026-12-30T22:55:33.320811+00:00",
       "last_slot": "2026-12-30:magazine"
     },
@@ -16922,7 +16929,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-31T11:31:28.781210+00:00",
+      "updated_at": "2026-12-31T18:58:10.457507+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -17003,7 +17010,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2026-12-31T11:31:28.781210+00:00",
+      "updated_at": "2026-12-31T18:58:10.457507+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17138,7 +17145,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2026-12-31T11:31:28.781210+00:00",
+      "updated_at": "2026-12-31T18:58:10.457507+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
@@ -17146,10 +17153,10 @@
       "source": "Superinteressante",
       "kind": "magazine",
       "ok": true,
-      "count": 42,
-      "updated_at": "2026-12-30T17:35:25.617269+00:00",
-      "success_at": "2026-12-30T17:35:25.617269+00:00",
-      "last_slot": "2026-12-30:magazine"
+      "count": 44,
+      "updated_at": "2026-12-31T18:58:10.457507+00:00",
+      "success_at": "2026-12-31T18:58:10.457507+00:00",
+      "last_slot": "2026-12-31:magazine"
     },
     {
       "source": "Pplware",
@@ -17170,5 +17177,5 @@
       "last_slot": "2026-12-25:magazine"
     }
   ],
-  "refreshed_sources": 48
+  "refreshed_sources": 1
 }
