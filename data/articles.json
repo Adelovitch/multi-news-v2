@@ -1,7 +1,307 @@
 {
-  "updated_at": "2026-12-30T22:55:33.320811+00:00",
-  "press_updated_at": "2026-12-30T17:35:25.617269+00:00",
+  "updated_at": "2026-12-31T03:36:27.221250+00:00",
+  "press_updated_at": "2026-12-31T03:36:27.221250+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "description": "Israeli President, Isaac Herzog, condemned racist attacks against  Palestinian citizens of Israel.",
+      "date": "2026-12-31T03:05:58+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "description": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+      "date": "2026-12-31T03:03:33+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News Analysis"
+      ],
+      "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "description": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+      "date": "2026-12-31T02:33:12+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "description": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+      "date": "2026-12-31T02:27:02+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+      "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+      "description": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.",
+      "date": "2026-12-31T02:26:07+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+      "description": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "date": "2026-12-31T02:25:41+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+      "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+      "description": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+      "date": "2026-12-31T01:25:51+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "description": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "date": "2026-12-31T00:45:45+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "description": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
+      "date": "2026-12-31T00:40:46+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "California hit with record breaking storm, impacting millions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "description": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+      "date": "2026-12-31T00:30:02+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "description": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "date": "2026-12-31T00:06:23+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Hong Kong lights up skies with its largest-ever drone show",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+      "description": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+      "date": "2026-12-31T00:00:45+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "description": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "description": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+      "date": "2026-12-30T23:29:19+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Sport"
+      ],
+      "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "description": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
+      "date": "2026-12-30T22:46:57+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News Analysis"
+      ],
+      "title": "How are Cubans reacting to the US attack on Havana?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "description": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+      "date": "2026-12-30T22:42:02+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "Show Types"
+      ],
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "description": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "date": "2026-12-30T21:48:32+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "description": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "date": "2026-12-30T21:02:50+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "TV Shows"
+      ],
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "description": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "date": "2026-12-30T21:00:10+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "",
+      "categories": [
+        "News"
+      ],
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "description": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "date": "2026-12-30T20:55:39+00:00",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "image": "",
+      "kind": "presse"
+    },
     {
       "audio_url": "",
       "author": "Estelle Pereira",
@@ -1019,21 +1319,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-      "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-      "description": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-      "date": "2026-12-30T09:16:55+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Rádio Observador",
       "categories": [
         "Rádio Observador",
@@ -1094,21 +1379,6 @@
       "source": "France 24",
       "language": "fr",
       "image": "https://s.france24.com/media/display/595d5570-38b6-11ed-a881-005056bfa79e/w:1024/p:16x9/aede7c7923cea5e5a943c4453ae7056ac0157926.jpg",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-      "description": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
-      "date": "2026-12-30T09:10:03+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -1331,21 +1601,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-      "description": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
-      "date": "2026-12-30T09:00:49+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Réveillon du Nouvel an : les Français prévoient de boire moins d’alcool qu’en 2025, sauf ceux qui prendront le volant",
       "url": "https://www.ouest-france.fr/societe/alcool/reveillon-du-nouvel-an-les-francais-prevoient-de-boire-moins-dalcool-quen-2025-sauf-ceux-qui-prendront-le-volant-258b3d4c-0379-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1444,21 +1699,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Opinions"
-      ],
-      "title": "From Saddam to Khamenei, the US has learned little about regime change",
-      "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
-      "description": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
-      "date": "2026-12-30T09:00:00+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Olivier Monod",
       "categories": [],
       "title": "A l’Archipel des Coustètes, la démocratie en actes",
@@ -1553,21 +1793,6 @@
       "date": "2026-12-30T08:58:05+00:00",
       "source": "Tagesschau",
       "language": "de",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-      "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-      "description": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
-      "date": "2026-12-30T08:56:02+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
       "image": "",
       "kind": "presse"
     },
@@ -1905,21 +2130,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Two fighter jets collide on airport runway",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
-      "description": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
-      "date": "2026-12-30T08:43:10+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Des milliers de porteurs de torches lancent le Hogmanay à Édimbourg",
       "url": "https://fr.euronews.com/video/2026/12/30/des-milliers-de-porteurs-de-torches-lancent-le-hogmanay-a-edimbourg",
@@ -2247,21 +2457,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Sport"
-      ],
-      "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-      "description": "Top women's players talk to Al Jazeera about the pressures and rivalries that will shape the 2027 season",
-      "date": "2026-12-30T08:23:15+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Libération ., AFP .",
       "categories": [],
       "title": "Chez Meta, le patron de la branche IA qualifie les humains d’«attardés» qui seront remplacés par l’IA",
@@ -2444,21 +2639,6 @@
       "audio_url": "",
       "author": "",
       "categories": [
-        "Opinions"
-      ],
-      "title": "In 2026, everyone could block and no one could build",
-      "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
-      "description": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
-      "date": "2026-12-30T08:09:45+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
         "Economia"
       ],
       "title": "Moçambique concessiona terminal de cargas perigosas para quase um milhão de toneladas/ano",
@@ -2506,21 +2686,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
-      "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-      "description": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
-      "date": "2026-12-30T08:07:37+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "publico@publico.pt",
       "categories": [
         "Alemanha"
@@ -2531,21 +2696,6 @@
       "date": "2026-12-30T08:07:14+00:00",
       "source": "Público",
       "language": "pt",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-      "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-      "description": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
-      "date": "2026-12-30T08:06:36+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
       "image": "",
       "kind": "presse"
     },
@@ -2828,21 +2978,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Israel considers 427 new settlement homes in occupied West Bank",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-      "description": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
-      "date": "2026-12-30T07:59:31+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Matthieu Fabris",
       "categories": [
         "Jeux Vidéo",
@@ -3071,21 +3206,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "US mother arrested for leaving baby alone in car while shopping",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
-      "description": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
-      "date": "2026-12-30T07:40:23+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "Libération ., AFP ., Reuters .",
       "categories": [],
       "title": "Allemagne : l’effondrement d’un immeuble fait au moins huit morts, la police soupçonne un acte criminel",
@@ -3221,21 +3341,6 @@
     },
     {
       "audio_url": "",
-      "author": "",
-      "categories": [
-        "Features"
-      ],
-      "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
-      "description": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
-      "date": "2026-12-30T07:29:05+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
       "author": "FRANCE 24",
       "categories": [
         "France"
@@ -3259,21 +3364,6 @@
       "date": "2026-12-30T07:24:12+00:00",
       "source": "Libération",
       "language": "fr",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-      "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-      "description": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-      "date": "2026-12-30T07:24:08+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
       "image": "",
       "kind": "presse"
     },
@@ -3328,36 +3418,6 @@
       "source": "Numerama",
       "language": "fr",
       "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2023/04/snapchat.jpg?resize=1200,675&key=72cb1a81",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Peru deploys helicopters to rescue people amid record El Nino rains",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
-      "description": "Peru has deployed helicopters to rescue people stranded by weeks of heavy rain and flooding linked to El Nino.",
-      "date": "2026-12-30T07:20:31+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "Show Types"
-      ],
-      "title": "Vikings lead traditional torchlight procession in Scotland",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-      "description": "Thousands gathered in Edinburgh to watch some 15,000 torchbearers march through the city’s streets.",
-      "date": "2026-12-30T07:19:56+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -3757,21 +3817,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "Sport"
-      ],
-      "title": "New Zealand denied historic Test series win over Australia by rain",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
-      "description": "The Kiwis, leading the four-Test clash 1-0 after a win in Adelaide, have not won a series in Australia since 1985-86.",
-      "date": "2026-12-30T06:56:51+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "Surconsommation, déconnexion, discours trop lisses... 2026, l’année du ras-le-bol pour les influenceurs",
       "url": "https://www.radiofrance.fr/franceinfo/podcasts/l-oeil-de-marion/l-oeil-de-marion-du-mercredi-30-decembre-2026-5445659",
@@ -4099,21 +4144,6 @@
       "audio_url": "",
       "author": "",
       "categories": [
-        "Sport"
-      ],
-      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
-      "description": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
-      "date": "2026-12-30T06:28:42+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
         "Tech & Web"
       ],
       "title": "«Les humains sont vraiment des attardés» : le patron de l’IA chez Meta s’excuse après des propos polémiques",
@@ -4411,21 +4441,6 @@
     {
       "audio_url": "",
       "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-      "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-      "description": "Delhi-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to islands.",
-      "date": "2026-12-30T06:05:55+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
       "categories": [],
       "title": "'The space mission that's kept me awake at night'",
       "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
@@ -4453,21 +4468,6 @@
       "source": "The Guardian",
       "language": "en",
       "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
-      "kind": "presse"
-    },
-    {
-      "audio_url": "",
-      "author": "",
-      "categories": [
-        "News"
-      ],
-      "title": "Google says hackers stole code from Gemini AI models",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-      "description": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
-      "date": "2026-12-30T06:03:52+00:00",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "image": "",
       "kind": "presse"
     },
     {
@@ -16670,9 +16670,9 @@
       "kind": "presse",
       "ok": true,
       "count": 25,
-      "updated_at": "2026-12-30T09:57:29.838878+00:00",
-      "success_at": "2026-12-30T09:57:29.838878+00:00",
-      "last_slot": "2026-12-30:8"
+      "updated_at": "2026-12-31T03:36:27.221250+00:00",
+      "success_at": "2026-12-31T03:36:27.221250+00:00",
+      "last_slot": "2026-12-31:6"
     },
     {
       "source": "France 24 English",
