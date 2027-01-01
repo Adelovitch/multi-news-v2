@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T15:53:56.421673+00:00",
+  "updated_at": "2027-01-01T22:06:02.508674+00:00",
   "press_updated_at": "2027-01-01T15:53:56.421673+00:00",
   "articles": [
+    {
+      "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "Robots"
+      ],
+      "title": "Los robots humanoides Optimus Gen 3 de Tesla progresan adecuadamente",
+      "url": "http://www.microsiervos.com/archivo/robots/tesla-optimus-gen-3-robots-humanoides-progresan.html",
+      "description": "Para estrenar con buen pie 2027 Tesla ha publicado un vídeo de sus robots humanoides Optimus Gen 3 realizando diversas tareas, entre ellas jugando al fútbol, caminando por el campus de la compañía, y trabajando en un almacén clasificando objetos en estanterías, recogiéndolos del suelo e incluso transportando un pesado ",
+      "date": "2027-01-01T19:05:26+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "",
+      "kind": "magazine"
+    },
     {
       "audio_url": "",
       "author": "Rachel Savage",
@@ -4894,6 +4909,21 @@
     },
     {
       "audio_url": "",
+      "author": "geekcrew@microsiervos.com (Microsiervos)",
+      "categories": [
+        "General"
+      ],
+      "title": "Feliz 2027",
+      "url": "http://www.microsiervos.com/archivo/general/feliz-2027.html",
+      "description": "Igual que seguimos esperando los coches voladores y las mochilas cohete que durante décadas nos prometieron para el año 2000 en 2026 tampoco hemos visto como los Optimus empezaban a colonizar Marte llegando allí a bordo de cinco Starship. De hecho ahora la idea es construir una ciudad autosuficiente en la Luna. Que tam",
+      "date": "2026-12-31T23:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2027/Eclipse.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [
         "Politique"
@@ -6345,6 +6375,21 @@
     },
     {
       "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "General"
+      ],
+      "title": "El Recap 2026 de mis anotaciones favoritas (y las de los lectores de Microsiervos) que he escrito este año",
+      "url": "http://www.microsiervos.com/archivo/general/recap-2026-anotaciones-favoritas.html",
+      "description": "He estado revisando las 649 anotaciones sobre diversos temas que he escrito este año en el blog para recordar cuáles eran las que más me gustaron. Así que ahí va una selección de las que son personalmente mis favoritas (sin ninguna preferencia en particular; están de más recientes a más antiguas):\n\n\nDiez tecnologías en",
+      "date": "2026-12-31T17:32:45+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/cinco-posts-hero.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "حنين يونس",
       "categories": [
         "الشرق الأوسط"
@@ -7331,6 +7376,21 @@
       "source": "تقني بلس",
       "language": "ar",
       "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Ciencia"
+      ],
+      "title": "Los cinco libros que más me han gustado este año",
+      "url": "http://www.microsiervos.com/archivo/ciencia/los-cinco-libros-que-mas-me-han-gustado-este-ano.html",
+      "description": "Este año he leído menos de lo que me gustaría pero dejo aquí los cinco libros que más me han gustado por si sirven de sugerencia para «algo». Van por el orden en el que los leí, no de preferencia ni nada parecido, lo que además sería complicado porque en general tienen temáticas muy diferentes:\n\n\nThe Cruel Sea [Reseña]",
+      "date": "2026-12-31T16:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/PortadasLibrosRecomendados2026.webp",
       "kind": "magazine"
     },
     {
@@ -8410,6 +8470,21 @@
     },
     {
       "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "Películas / TV"
+      ],
+      "title": "En «You Can See Everything» puedes verlo todo, incluyendo lo difícil de distinguir las mentiras de la verdad en el caso de Elizabeth Holmes",
+      "url": "http://www.microsiervos.com/archivo/peliculas-tv/you-can-see-everything-elizabeth-holmes-puedes-verlo-todo.html",
+      "description": "Tuve la oportunidad de ver el documental You Can See Everything (Nathan Fielder y Lance Oppenheim, 2026) en un preestreno masivo hace más de un mes, y ahora que se ha estrenado oficialmente he aprovechado para repasarlo, porque sus casi tres horas dan para mucho y el tema es interesante: la realidad de la personalidad ",
+      "date": "2026-12-31T14:03:08+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/puedes-verlo-todo-liz-holmes.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Jennifer BEN BRAHIM",
       "categories": [
         "The 51%"
@@ -9172,6 +9247,21 @@
     },
     {
       "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Core dump temático sobre el Programa Artemisa de la NASA",
+      "url": "http://www.microsiervos.com/archivo/espacio/core-dump-tematico-programa-artemisa.html",
+      "description": "Concepto artístico de la Artemis Base Camp – NASA\n\nLa colección de enlaces que voy guardando en Raindrop es como La pila, inabarcable, continuamente en crecimiento, y tendente de forma asintótica hacia el infinito. Así que antes de coger todos aquellos que no he utilizado este año y pasarlos a la carpeta que he llamado",
+      "date": "2026-12-31T12:15:03+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/ArtemisBaseCamp.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Impots.gouv.fr, le cadastre et les demandes de permis de conduire sont inaccessibles après une vague de cyberattaques contre l'État",
@@ -9750,6 +9840,21 @@
     },
     {
       "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Ya no puede uno ni esconder un avión espacial «secreto» en órbita, HOYGA",
+      "url": "http://www.microsiervos.com/archivo/espacio/imagenes-vehiculos-orbita-vantor.html",
+      "description": "Diferencias entre dos ejemplares del avión espacial chino – Vantor/Eureka\n\nMe tienen fascinado las imágenes que va publicando Vantor de satélites y otros vehículos en órbita baja terrestre, entre ellos el avión espacial chino reutilizable obtenidas con sus satélites WorldView.\n\nEl el caso del más o menos secreto avión ",
+      "date": "2026-12-31T10:30:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/AvionEspacialChinoVantorEureka.webp",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
       "author": "Vincent Lucchese",
       "categories": [],
       "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
@@ -10064,6 +10169,21 @@
       "language": "fr",
       "image": "https://img.20mn.fr/lUqWoJHbQpmgS36hIHS_gyk/1200x768_vues-de-la-tour-eiffel-lors-du-feux-d-artifice-du-14-juillet-2023-a-paris-france-le-14-07-2023-vues-de-la-tour-eiffel-pendant-les-feux-d-artifice-d-un-14-juillet-annuel-a-paris-france-le-14-juillet-2023-revelli-beaumont-sipa-02131-credit-revelli-beaumont-sipa-2307151110",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Rocket Lab termina otro año de récord con 26 lanzamientos",
+      "url": "http://www.microsiervos.com/archivo/espacio/rocket-lab-otro-ano-record-con-26-lanzamientos.html",
+      "description": "Despegue de la última misión del año de la empresa – Rocket Lab\n\nLa misión The Fast And The Curious de Rocket Lab, en la que puso en órbita una carga confidencial para un cliente confidencial ha sido la número 26 de este año para la empresa, que por quinto año consecutivo consigue batir su récord de lanzamientos anuale",
+      "date": "2026-12-31T09:30:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/RocketLabFastcurious.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -10721,6 +10841,21 @@
       "language": "fr",
       "image": "",
       "kind": "presse"
+    },
+    {
+      "audio_url": "",
+      "author": "alvy@microsiervos.com (Alvy)",
+      "categories": [
+        "Inteligencia artificial"
+      ],
+      "title": "La IA local que cabe en un portátil avanza a toda velocidad, pero la nube no espera",
+      "url": "http://www.microsiervos.com/archivo/ia/ia-local-portatil-velocidad-nube.html",
+      "description": "Modelos abiertos locales vs. servidores de IA en la nube. En esto de usar la inteligencia artificial hay diversas escuelas. Por un lado están quienes se compran equipos supervitaminados como MacBooks, Mac mini o Mac Studios a tope de RAM y GPUs, frente a los que dejan eso a los centros de datos donde están los grandes ",
+      "date": "2026-12-30T22:38:15+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/laptop-sized-open-models.webp",
+      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -11949,21 +12084,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "Boeing comienza la carga de propelentes de la próxima Starliner que irá a la Estación Espacial Internacional",
-      "url": "http://www.microsiervos.com/archivo/espacio/boeing-comienza-carga-propelentes-proxima-starliner-estacion-espacial.html",
-      "description": "El personal de Boeing ha comenzado la carga de propelentes en la próxima Starliner que irá a la Estación Espacial Internacional (EEI) en sus Instalaciones de procesamiento de tripulación y carga comercial (Commercial Crew and Cargo Processing Facility, C3PF) en el centro Espacial Kennedy (KSC).\n\nEs una operación muy de",
-      "date": "2026-12-30T11:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/AtlasVStarliner.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "Álvaro García M.",
       "categories": [],
       "title": "Tres iPhone están a punto de presentarse. Y ya se ha filtrado una pista del iPhone Air 2",
@@ -11992,6 +12112,21 @@
       "source": "Spektrum der Wissenschaft",
       "language": "de",
       "image": "",
+      "kind": "magazine"
+    },
+    {
+      "audio_url": "",
+      "author": "wicho@microsiervos.com (Wicho)",
+      "categories": [
+        "Espacio"
+      ],
+      "title": "Boeing comienza la carga de propelentes de la próxima Starliner que irá a la Estación Espacial Internacional",
+      "url": "http://www.microsiervos.com/archivo/espacio/boeing-comienza-carga-propelentes-proxima-starliner-estacion-espacial.html",
+      "description": "El personal de Boeing ha comenzado la carga de propelentes en la próxima Starliner que irá a la Estación Espacial Internacional (EEI) en sus Instalaciones de procesamiento de tripulación y carga comercial (Commercial Crew and Cargo Processing Facility, C3PF) en el centro Espacial Kennedy (KSC).\n\nEs una operación muy de",
+      "date": "2026-12-30T11:00:00+00:00",
+      "source": "Microsiervos",
+      "language": "es",
+      "image": "https://img.microsiervos.com/images2026/AtlasVStarliner.webp",
       "kind": "magazine"
     },
     {
@@ -13203,21 +13338,6 @@
     },
     {
       "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Internet"
-      ],
-      "title": "Geolocalización a la vieja usanza: cómo usar la velocidad de la luz y unos pings para ubicarse en el mapa",
-      "url": "http://www.microsiervos.com/archivo/internet/geolocalizacion-velocidad-luz-pings.html",
-      "description": "En Roughly Here («Más o menos por aquí») Gage Berghoff ha diseñado un curioso experimento para saber en qué lugar del planeta te encuentras según la física, sin necesidad de utilizar el GPS ni consultar una base de datos de direcciones IP. ¿La técnica? Utilizar la latencia de las conexiones a diversos puntos de interne",
-      "date": "2026-12-28T21:13:49+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/resumen-roughly-here.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Más que döner: 65 años de gastronomía turca en Alemania",
@@ -13274,21 +13394,6 @@
       "source": "Muy Interesante",
       "language": "es",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Ciencia"
-      ],
-      "title": "La Solar Orbiter de la ESA  hace su quinto sobrevuelo de Venus para elevarse aún más sobre el Sol",
-      "url": "http://www.microsiervos.com/archivo/ciencia/solar-orniter-es-quinto-sobrevuelo-venus.html",
-      "description": "Impresión artística de la Solar Orbiter haciendo un sobrevuelo de Venus – ESA/ATG medialab\n\nNo é sen tempo, que decimos en mi tierra, pero por fin la Agencia Espacial Europea (ESA) ha confirmado que el sobrevuelo de Venus que llevó cabo la Solar Orbiter salió según lo previsto.\n\nEl momento de aproximación máxima a la s",
-      "date": "2026-12-28T18:30:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/SolarOrbviterQuintoSobrevueloVenus.webp",
       "kind": "magazine"
     },
     {
@@ -13654,51 +13759,6 @@
     },
     {
       "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "La reparación del sistema de refrigeración de la Estación Espacial Internacional progresa adecuadamente",
-      "url": "http://www.microsiervos.com/archivo/espacio/reparacion-sistema-refrigeracion-estacion-espacial-progresa-adecuadamente.html",
-      "description": "Esta tarde Anil Menon de la NASA y Joshua Kutryk de la Agencia Espacial Canadiense (CSA) llevaron a cabo un segundo paseo espacial para sustituir la bomba de amoníaco estropeada del circuito de refrigeración B de la Estación Espacial Internacional.\n\nLa bomba del circuito B falló el pasado lunes. La Estación tiene otro ",
-      "date": "2026-12-27T19:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/EVA2ReparacionSistemaRefrigeracionEEI.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Gadgets"
-      ],
-      "title": "Cruce de cables: la epidemia de brechas de seguridad",
-      "url": "http://www.microsiervos.com/archivo/gadgets/cruce-cables-121-epidemia-agujeros-seguridad.html",
-      "description": "Esta semana era casi inevitable hablar en Cruce de cables de RNE de la epidemia de brechas de seguridad que en las últimas semanas está afectando a empresas e instituciones de todo tipo.\n\nEl audio está en RTVE Play:\n\n\nCruce de cables: brechas de seguridad  [20:15]\n\n\nY es que llevamos un tiempo en el que prácticamente a",
-      "date": "2026-12-27T17:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/CdC121.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Aerotrastorno"
-      ],
-      "title": "Se confirma que la NASA está buscando piezas de Blackbird SR-71 en museos",
-      "url": "http://www.microsiervos.com/archivo/aerotrastorno/confirmado-nasa-busca-piezas-blackbird-sr-71-museos.html",
-      "description": "Uno de los SR-71 de la NASA en el Centro de Investigación de Vuelo de Dryden cuando aún estaban en servicio con la agencia – NASA\n\nEl pasado mes de mayo un Lockheed SR-71 «Blackbird» que llevaba décadas expuesto en el exterior del Centro Armstrong de Investigaciones de Vuelo desapareció de ese lugar. La gente de TWZ fu",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/SR71NASABis.webp",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "عبدالرحمن محمد",
       "categories": [
         "تطبيقات"
@@ -13710,21 +13770,6 @@
       "source": "تقني بلس",
       "language": "ar",
       "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Aerotrastorno"
-      ],
-      "title": "La empresa que pretendía fabricar la aeronave híbrida Airlander 10 entra en concurso de acreedores",
-      "url": "http://www.microsiervos.com/archivo/aerotrastorno/empresa-aeronave-hibrida-airlander-10-concurso-acreedores.html",
-      "description": "Impresión artística de un Airlander 10 con la librea de Air Nostrum, que iba a ser su cliente de lanzamiento, en vuelo – Hybrid Air Vehicles\n\nHacía tiempo que no teníamos noticias de ella pero ahora la notica es que Hybrid Air Vehicles (HAV), La empresa fabricante de la aeronave híbrida Airlander 10 ha entrado en concu",
-      "date": "2026-12-27T15:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2022/Airlander10AirnOstrum.jpg",
       "kind": "magazine"
     },
     {
@@ -13841,21 +13886,6 @@
       "source": "Heise Wissenschaft",
       "language": "de",
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/3/2/shutterstock_1812967390-41e53ac2d09414f6.jpeg",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "Ya está en marcha la reparación del sistema de refrigeración de la Estación Espacial Internacional",
-      "url": "http://www.microsiervos.com/archivo/espacio/ya-en-marcha-reparacion-sistema-refrigeracion-estacion-espacial-internacional.html",
-      "description": "En la tarde del 24 de diciembre el astronauta de la NASA Anil Menon y el astronauta de la CSA (Agencia Espacial Canadiense) Joshua Kutryk llevaron a cabo el primer paseo espacial destinado a sustituir la bomba de amoníaco averiada del circuito B del sistema de refrigeración de la Estación Espacial Internacional (EEI). ",
-      "date": "2026-12-26T13:00:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/EVA1ReparacionSistemaRefrigeracionEEI.webp",
       "kind": "magazine"
     },
     {
@@ -14160,21 +14190,6 @@
     },
     {
       "audio_url": "",
-      "author": "alvy@microsiervos.com (Alvy)",
-      "categories": [
-        "Ciencia"
-      ],
-      "title": "La cúpula del telescopio más grande del mundo (el ELT) ya es capaz de girar 180° sus 6.000 toneladas",
-      "url": "http://www.microsiervos.com/archivo/ciencia/cupula-elt-gira-180-grados-6000-toneladas.html",
-      "description": "Hay algo hipnótico y tremendamente relajante en estas imágenes que ha publicado el Observatorio Europeo Austral (ESO). Muestran cómo la gigantesca cúpula del Telescopio Extremadamente Grande (ELT), en pleno desierto de Atacama (Chile), consigue girar por primera vez 180° utilizando sus propios motores eléctricos.\n\nEsta",
-      "date": "2026-12-25T23:17:04+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "",
-      "kind": "magazine"
-    },
-    {
-      "audio_url": "",
       "author": "",
       "categories": [],
       "title": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
@@ -14387,21 +14402,6 @@
       "language": "en",
       "image": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pw06mk.jpg",
       "kind": "radio"
-    },
-    {
-      "audio_url": "",
-      "author": "wicho@microsiervos.com (Wicho)",
-      "categories": [
-        "Espacio"
-      ],
-      "title": "Curiosity se convierte en la misión que más tiempo ha durado en activo sobre la superficie de Marte",
-      "url": "http://www.microsiervos.com/archivo/espacio/curiosity-mision-mas-tiempo-activa-superficie-marte.html",
-      "description": "Selfie de Curiosity tomado el pasado día 17 en el Valle Grande – NASA/JPL-Caltech/MSSS\n\nCuenta la NASA que ayer mismo, miércoles 23 de diciembre de 2026, Curiosity se ha convertido en la misión que más tiempo ha durado en activo sobre la superficie de Marte.\n\nDesde que aterrizó en el cráter Gale en 2012 Curiosity acumu",
-      "date": "2026-12-24T10:45:00+00:00",
-      "source": "Microsiervos",
-      "language": "es",
-      "image": "https://img.microsiervos.com/images2026/CuriositySelfieRecordDuracion.webp",
-      "kind": "magazine"
     },
     {
       "audio_url": "",
@@ -16744,11 +16744,11 @@
     {
       "source": "Microsiervos",
       "kind": "magazine",
-      "ok": false,
-      "error": "mismatched tag: line 93, column 2",
-      "updated_at": "2027-01-01T15:53:56.421673+00:00",
-      "success_at": "2026-12-30T17:35:25.617269+00:00",
-      "last_slot": "2026-12-30:magazine"
+      "ok": true,
+      "count": 15,
+      "updated_at": "2027-01-01T22:06:02.508674+00:00",
+      "success_at": "2027-01-01T22:06:02.508674+00:00",
+      "last_slot": "2027-01-01:magazine"
     },
     {
       "source": "Xataka",
@@ -16798,11 +16798,11 @@
     {
       "source": "bild der wissenschaft",
       "kind": "magazine",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "updated_at": "2027-01-01T15:53:56.421673+00:00",
-      "success_at": "2026-12-30T22:55:33.320811+00:00",
-      "last_slot": "2026-12-30:magazine"
+      "ok": true,
+      "count": 50,
+      "updated_at": "2027-01-01T22:06:02.508674+00:00",
+      "success_at": "2027-01-01T22:06:02.508674+00:00",
+      "last_slot": "2027-01-01:magazine"
     },
     {
       "source": "Quarks",
@@ -16863,7 +16863,7 @@
       "kind": "magazine",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2027-01-01T15:53:56.421673+00:00",
+      "updated_at": "2027-01-01T22:06:02.508674+00:00",
       "success_at": "2026-11-13T08:48:27.549895+00:00",
       "last_slot": "2026-11-13:magazine"
     },
@@ -16944,7 +16944,7 @@
       "kind": "presse",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "updated_at": "2027-01-01T15:53:56.421673+00:00",
+      "updated_at": "2027-01-01T22:06:02.508674+00:00",
       "success_at": null,
       "last_slot": null
     },
@@ -17079,7 +17079,7 @@
       "kind": "radio",
       "ok": false,
       "error": "Feed yielded no recent articles",
-      "updated_at": "2027-01-01T15:53:56.421673+00:00",
+      "updated_at": "2027-01-01T22:06:02.508674+00:00",
       "success_at": "2026-12-23T10:46:46.445648+00:00",
       "last_slot": "2026-12-23:8"
     },
@@ -17111,5 +17111,5 @@
       "last_slot": "2027-01-01:magazine"
     }
   ],
-  "refreshed_sources": 27
+  "refreshed_sources": 2
 }
